@@ -1,0 +1,20 @@
+# Ne publier que l'application frontend actuelle et ses scripts de construction.
+/*
+!.gitignore
+!deployment/
+deployment/*
+!deployment/frontend/
+!deployment/build_frontend.py
+!deployment/build_frontend_bundle.py
+!deployment/package_frontend.py
+
+# Exclure les archives, dépendances, secrets et données locales.
+deployment/frontend/*.zip
+**/node_modules/
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.log
+**/.tmp-*
+**/.DS_Store
