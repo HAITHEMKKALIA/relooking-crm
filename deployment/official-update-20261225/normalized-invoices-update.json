@@ -1,0 +1,2322 @@
+{
+  "count": 7,
+  "invoices": [
+    {
+      "officialUid": 905,
+      "number": "857",
+      "sourceRef": "OFF:905",
+      "statusLabel": "Soldée",
+      "issuedAt": "2026-09-15",
+      "modifiedAt": "2026-11-10",
+      "employeeName": "FAT Fat",
+      "client": {
+        "civility": "",
+        "lastName": "ABDENNADHER",
+        "firstName": "Ons",
+        "phone": "",
+        "officialId": 1121,
+        "displayName": "ABDENNADHER Ons"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 1500.0,
+      "paidTtc": 1500.0,
+      "remainingTtc": 0.0,
+      "internalComment": "1ere avance",
+      "listItems": "Prestations Bilan + soin offre gratuite privilège (x1) Cure minceur 3 taille 15 kg (x1) 10 séances offertes (x1)",
+      "subtotalHt": 1260.5,
+      "taxAmount": 239.5,
+      "globalDiscount": 0.0,
+      "discountTotal": 460.0,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "sessions": 1.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 2,
+          "label": "Minceur - Cure Minceur 3 taille 15 Kg",
+          "sessions": 25.0,
+          "quantity": 1.0,
+          "discountText": "460,00 DT",
+          "taxRate": 19.0,
+          "unitPriceHt": 1647.06,
+          "totalTtc": 1500.0,
+          "unitPriceTtc": 1500.0
+        },
+        {
+          "position": 3,
+          "label": "Minceur - 10 séances offertes",
+          "sessions": 10.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "460,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,50 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,00 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 857 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-09-15",
+          "paidAtLabel": "15/09/2026",
+          "amountTtc": 500.0
+        },
+        {
+          "position": 2,
+          "label": "Facture 857 - Règlement n° 2",
+          "method": "Espèce",
+          "paidAt": "2026-09-26",
+          "paidAtLabel": "26/09/2026",
+          "amountTtc": 400.0
+        },
+        {
+          "position": 3,
+          "label": "Facture 857 - Règlement n° 3",
+          "method": "Espèce",
+          "paidAt": "2026-10-13",
+          "paidAtLabel": "13/10/2026",
+          "amountTtc": 300.0
+        },
+        {
+          "position": 4,
+          "label": "Facture 857 - Règlement n° 4",
+          "method": "Espèce",
+          "paidAt": "2026-10-29",
+          "paidAtLabel": "29/10/2026",
+          "amountTtc": 200.0
+        },
+        {
+          "position": 5,
+          "label": "Facture 857 - Règlement n° 5",
+          "method": "Espèce",
+          "paidAt": "2026-11-10",
+          "paidAtLabel": "10/11/2026",
+          "amountTtc": 100.0
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "1 500,00 DT"
+        ],
+        [
+          "Total règlements",
+          "1 500,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Bilan + soin offre gratuite privilège",
+          "startsAt": "2026-09-15 11:45:00",
+          "startsAtLabel": "15/09/2026 - 11:45",
+          "room": "4 en 1"
+        },
+        {
+          "position": 2,
+          "sessionNumber": 1,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-15 12:45:00",
+          "startsAtLabel": "15/09/2026 - 12:45",
+          "room": "4 en 1"
+        },
+        {
+          "position": 3,
+          "sessionNumber": 2,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-16 14:00:00",
+          "startsAtLabel": "16/09/2026 - 14:00",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 4,
+          "sessionNumber": 3,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-17 10:30:00",
+          "startsAtLabel": "17/09/2026 - 10:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 5,
+          "sessionNumber": 4,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-17 11:30:00",
+          "startsAtLabel": "17/09/2026 - 11:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 6,
+          "sessionNumber": 5,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-18 11:00:00",
+          "startsAtLabel": "18/09/2026 - 11:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 7,
+          "sessionNumber": 6,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-19 09:45:00",
+          "startsAtLabel": "19/09/2026 - 09:45",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 8,
+          "sessionNumber": 7,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-19 10:45:00",
+          "startsAtLabel": "19/09/2026 - 10:45",
+          "room": "Presso"
+        },
+        {
+          "position": 9,
+          "sessionNumber": 8,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-22 16:30:00",
+          "startsAtLabel": "22/09/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 10,
+          "sessionNumber": 9,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-22 17:30:00",
+          "startsAtLabel": "22/09/2026 - 17:30",
+          "room": "Presso"
+        },
+        {
+          "position": 11,
+          "sessionNumber": 10,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-26 11:15:00",
+          "startsAtLabel": "26/09/2026 - 11:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 12,
+          "sessionNumber": 11,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-28 16:30:00",
+          "startsAtLabel": "28/09/2026 - 16:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 13,
+          "sessionNumber": 12,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-09-28 17:30:00",
+          "startsAtLabel": "28/09/2026 - 17:30",
+          "room": "Presso"
+        },
+        {
+          "position": 14,
+          "sessionNumber": 13,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-01 16:30:00",
+          "startsAtLabel": "01/10/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 15,
+          "sessionNumber": 14,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-03 10:30:00",
+          "startsAtLabel": "03/10/2026 - 10:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 16,
+          "sessionNumber": 15,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-03 11:30:00",
+          "startsAtLabel": "03/10/2026 - 11:30",
+          "room": "Presso"
+        },
+        {
+          "position": 17,
+          "sessionNumber": 16,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-10 11:15:00",
+          "startsAtLabel": "10/10/2026 - 11:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 18,
+          "sessionNumber": 17,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-10 12:15:00",
+          "startsAtLabel": "10/10/2026 - 12:15",
+          "room": "Presso"
+        },
+        {
+          "position": 19,
+          "sessionNumber": 18,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-13 16:30:00",
+          "startsAtLabel": "13/10/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 20,
+          "sessionNumber": 19,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-16 16:00:00",
+          "startsAtLabel": "16/10/2026 - 16:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 21,
+          "sessionNumber": 20,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-19 16:30:00",
+          "startsAtLabel": "19/10/2026 - 16:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 22,
+          "sessionNumber": 21,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-20 15:30:00",
+          "startsAtLabel": "20/10/2026 - 15:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 23,
+          "sessionNumber": 22,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-27 16:30:00",
+          "startsAtLabel": "27/10/2026 - 16:30",
+          "room": "Presso"
+        },
+        {
+          "position": 24,
+          "sessionNumber": 23,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-10-30 16:30:00",
+          "startsAtLabel": "30/10/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 25,
+          "sessionNumber": 24,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-11-10 16:15:00",
+          "startsAtLabel": "10/11/2026 - 16:15",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 26,
+          "sessionNumber": 25,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-11-11 16:30:00",
+          "startsAtLabel": "11/11/2026 - 16:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 27,
+          "sessionNumber": 1,
+          "label": "10 séances offertes",
+          "startsAt": "2026-11-13 16:30:00",
+          "startsAtLabel": "13/11/2026 - 16:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 28,
+          "sessionNumber": 2,
+          "label": "10 séances offertes",
+          "startsAt": "2026-11-17 16:30:00",
+          "startsAtLabel": "17/11/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 29,
+          "sessionNumber": 3,
+          "label": "10 séances offertes",
+          "startsAt": "2026-11-18 16:45:00",
+          "startsAtLabel": "18/11/2026 - 16:45",
+          "room": "Presso"
+        },
+        {
+          "position": 30,
+          "sessionNumber": 4,
+          "label": "10 séances offertes",
+          "startsAt": "2026-11-27 15:30:00",
+          "startsAtLabel": "27/11/2026 - 15:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 31,
+          "sessionNumber": 5,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-01 16:30:00",
+          "startsAtLabel": "01/12/2026 - 16:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 32,
+          "sessionNumber": 6,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-02 16:30:00",
+          "startsAtLabel": "02/12/2026 - 16:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 33,
+          "sessionNumber": 7,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-16 15:30:00",
+          "startsAtLabel": "16/12/2026 - 15:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 34,
+          "sessionNumber": 8,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-18 16:30:00",
+          "startsAtLabel": "18/12/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 35,
+          "sessionNumber": 9,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-23 16:15:00",
+          "startsAtLabel": "23/12/2026 - 16:15",
+          "room": "Presso"
+        },
+        {
+          "position": 36,
+          "sessionNumber": 10,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-25 09:30:00",
+          "startsAtLabel": "25/12/2026 - 09:30",
+          "room": "4 en 1"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "15 Sept. 2026 14:56:43",
+          "1 000,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "26 Sept. 2026 13:53:31",
+          "600,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "13 Oct. 2026 18:18:56",
+          "300,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "29 Oct. 2026 16:47:41",
+          "100,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "JENDOUBI Raoua",
+          "10 Nov. 2026 16:28:26",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : avance"
+        ],
+        [
+          "10 Nov. 2026 16:28:17",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "100,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "10 Nov. 2026 16:28:08",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "29 Oct. 2026 16:47:33",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "13 Oct. 2026 18:18:38",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "26 Sept. 2026 13:53:26",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "400,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "26 Sept. 2026 13:53:18",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "officialUid": 909,
+      "number": "861",
+      "sourceRef": "OFF:909",
+      "statusLabel": "Soldée",
+      "issuedAt": "2026-09-19",
+      "modifiedAt": "2026-12-14",
+      "employeeName": "FAT Fat",
+      "client": {
+        "civility": "Mme",
+        "lastName": "FAZZENI",
+        "firstName": "Chaima",
+        "phone": "",
+        "officialId": 1123,
+        "displayName": "Mme FAZZENI Chaima"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 1999.99,
+      "paidTtc": 1999.99,
+      "remainingTtc": 0.0,
+      "internalComment": "1ere avance",
+      "listItems": "Prestations Bilan + soin offre gratuite privilège (x1) 10 séances offertes (x1) 2 séances offertes (x1) Cure minceur 4 tailles 20 kg (x1)",
+      "subtotalHt": 1680.67,
+      "taxAmount": 319.33,
+      "globalDiscount": 0.0,
+      "discountTotal": 400.01,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "sessions": 1.0,
+          "quantity": 1.0,
+          "discountText": "16,67%",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 2,
+          "label": "Minceur - 10 séances offertes",
+          "sessions": 10.0,
+          "quantity": 1.0,
+          "discountText": "16,67%",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 3,
+          "label": "Minceur - 2 séances offertes",
+          "sessions": 2.0,
+          "quantity": 1.0,
+          "discountText": "16,67%",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 4,
+          "label": "Minceur - cure minceur 4 tailles 20 kg",
+          "sessions": 35.0,
+          "quantity": 1.0,
+          "discountText": "16,67%",
+          "taxRate": 19.0,
+          "unitPriceHt": 2016.81,
+          "totalTtc": 1999.99,
+          "unitPriceTtc": 1999.99
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "2 400,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "400,01 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 680,67 DT"
+        ],
+        [
+          "Total Tva",
+          "319,33 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 999,99 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 861 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-09-19",
+          "paidAtLabel": "19/09/2026",
+          "amountTtc": 100.0
+        },
+        {
+          "position": 2,
+          "label": "Facture 861 - Règlement n° 2",
+          "method": "Espèce",
+          "paidAt": "2026-09-21",
+          "paidAtLabel": "21/09/2026",
+          "amountTtc": 500.0
+        },
+        {
+          "position": 3,
+          "label": "Facture 861 - Règlement n° 3",
+          "method": "Espèce",
+          "paidAt": "2026-10-19",
+          "paidAtLabel": "19/10/2026",
+          "amountTtc": 500.0
+        },
+        {
+          "position": 4,
+          "label": "Facture 861 - Règlement n° 4",
+          "method": "Espèce",
+          "paidAt": "2026-11-14",
+          "paidAtLabel": "14/11/2026",
+          "amountTtc": 300.0
+        },
+        {
+          "position": 5,
+          "label": "Facture 861 - Règlement n° 5",
+          "method": "Espèce",
+          "paidAt": "2026-12-04",
+          "paidAtLabel": "04/12/2026",
+          "amountTtc": 300.0
+        },
+        {
+          "position": 6,
+          "label": "Facture 861 - Règlement n° 6",
+          "method": "Espèce",
+          "paidAt": "2026-12-14",
+          "paidAtLabel": "14/12/2026",
+          "amountTtc": 299.99
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "1 999,99 DT"
+        ],
+        [
+          "Total règlements",
+          "1 999,99 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Bilan + soin offre gratuite privilège",
+          "startsAt": "2026-09-19 10:00:00",
+          "startsAtLabel": "19/09/2026 - 10:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 2,
+          "sessionNumber": 1,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-14 17:30:00",
+          "startsAtLabel": "14/12/2026 - 17:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 3,
+          "sessionNumber": 2,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-16 17:30:00",
+          "startsAtLabel": "16/12/2026 - 17:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 4,
+          "sessionNumber": 3,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-19 12:00:00",
+          "startsAtLabel": "19/12/2026 - 12:00",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 5,
+          "sessionNumber": 5,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-23 11:00:00",
+          "startsAtLabel": "23/12/2026 - 11:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 6,
+          "sessionNumber": 6,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-21 14:15:00",
+          "startsAtLabel": "21/12/2026 - 14:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 7,
+          "sessionNumber": 6,
+          "label": "10 séances offertes",
+          "startsAt": "2026-12-25 10:00:00",
+          "startsAtLabel": "25/12/2026 - 10:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 8,
+          "sessionNumber": 7,
+          "label": "10 séances offertes",
+          "startsAt": "2027-01-05 17:30:00",
+          "startsAtLabel": "05/01/2027 - 17:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 9,
+          "sessionNumber": 8,
+          "label": "10 séances offertes",
+          "startsAt": "2027-01-07 17:30:00",
+          "startsAtLabel": "07/01/2027 - 17:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 10,
+          "sessionNumber": 9,
+          "label": "10 séances offertes",
+          "startsAt": "2027-01-09 09:30:00",
+          "startsAtLabel": "09/01/2027 - 09:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 11,
+          "sessionNumber": 1,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-09-21 16:45:00",
+          "startsAtLabel": "21/09/2026 - 16:45",
+          "room": "4 en 1"
+        },
+        {
+          "position": 12,
+          "sessionNumber": 2,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-09-23 17:00:00",
+          "startsAtLabel": "23/09/2026 - 17:00",
+          "room": "Presso"
+        },
+        {
+          "position": 13,
+          "sessionNumber": 3,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-09-25 16:30:00",
+          "startsAtLabel": "25/09/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 14,
+          "sessionNumber": 4,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-09-28 16:45:00",
+          "startsAtLabel": "28/09/2026 - 16:45",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 15,
+          "sessionNumber": 5,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-09-30 16:30:00",
+          "startsAtLabel": "30/09/2026 - 16:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 16,
+          "sessionNumber": 6,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-03 10:00:00",
+          "startsAtLabel": "03/10/2026 - 10:00",
+          "room": "Presso"
+        },
+        {
+          "position": 17,
+          "sessionNumber": 7,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-05 16:30:00",
+          "startsAtLabel": "05/10/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 18,
+          "sessionNumber": 8,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-07 16:30:00",
+          "startsAtLabel": "07/10/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 19,
+          "sessionNumber": 9,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-09 12:00:00",
+          "startsAtLabel": "09/10/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 20,
+          "sessionNumber": 10,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-16 13:30:00",
+          "startsAtLabel": "16/10/2026 - 13:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 21,
+          "sessionNumber": 11,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-19 16:30:00",
+          "startsAtLabel": "19/10/2026 - 16:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 22,
+          "sessionNumber": 12,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-21 16:45:00",
+          "startsAtLabel": "21/10/2026 - 16:45",
+          "room": "4 en 1"
+        },
+        {
+          "position": 23,
+          "sessionNumber": 13,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-24 11:00:00",
+          "startsAtLabel": "24/10/2026 - 11:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 24,
+          "sessionNumber": 14,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-27 17:30:00",
+          "startsAtLabel": "27/10/2026 - 17:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 25,
+          "sessionNumber": 15,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-29 17:30:00",
+          "startsAtLabel": "29/10/2026 - 17:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 26,
+          "sessionNumber": 16,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-10-31 10:30:00",
+          "startsAtLabel": "31/10/2026 - 10:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 27,
+          "sessionNumber": 17,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-02 17:45:00",
+          "startsAtLabel": "02/11/2026 - 17:45",
+          "room": "4 en 1"
+        },
+        {
+          "position": 28,
+          "sessionNumber": 18,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-04 17:30:00",
+          "startsAtLabel": "04/11/2026 - 17:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 29,
+          "sessionNumber": 19,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-07 09:00:00",
+          "startsAtLabel": "07/11/2026 - 09:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 30,
+          "sessionNumber": 20,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-07 10:00:00",
+          "startsAtLabel": "07/11/2026 - 10:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 31,
+          "sessionNumber": 21,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-09 17:30:00",
+          "startsAtLabel": "09/11/2026 - 17:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 32,
+          "sessionNumber": 22,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-11 17:30:00",
+          "startsAtLabel": "11/11/2026 - 17:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 33,
+          "sessionNumber": 23,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-14 09:15:00",
+          "startsAtLabel": "14/11/2026 - 09:15",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 34,
+          "sessionNumber": 24,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-16 14:15:00",
+          "startsAtLabel": "16/11/2026 - 14:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 35,
+          "sessionNumber": 25,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-18 18:00:00",
+          "startsAtLabel": "18/11/2026 - 18:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 36,
+          "sessionNumber": 26,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-21 12:00:00",
+          "startsAtLabel": "21/11/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 37,
+          "sessionNumber": 27,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-24 17:45:00",
+          "startsAtLabel": "24/11/2026 - 17:45",
+          "room": "Presso"
+        },
+        {
+          "position": 38,
+          "sessionNumber": 28,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-26 17:30:00",
+          "startsAtLabel": "26/11/2026 - 17:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 39,
+          "sessionNumber": 29,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-28 09:30:00",
+          "startsAtLabel": "28/11/2026 - 09:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 40,
+          "sessionNumber": 30,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-11-30 17:30:00",
+          "startsAtLabel": "30/11/2026 - 17:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 41,
+          "sessionNumber": 31,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-12-02 17:30:00",
+          "startsAtLabel": "02/12/2026 - 17:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 42,
+          "sessionNumber": 32,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-12-04 10:00:00",
+          "startsAtLabel": "04/12/2026 - 10:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 43,
+          "sessionNumber": 33,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-12-07 17:30:00",
+          "startsAtLabel": "07/12/2026 - 17:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 44,
+          "sessionNumber": 34,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-12-10 18:00:00",
+          "startsAtLabel": "10/12/2026 - 18:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 45,
+          "sessionNumber": 35,
+          "label": "Cure minceur 4 tailles 20 kg",
+          "startsAt": "2026-12-12 12:30:00",
+          "startsAtLabel": "12/12/2026 - 12:30",
+          "room": "4 en 1"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "19 Sept. 2026 13:50:17",
+          "1 900,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "21 Sept. 2026 18:48:35",
+          "1 399,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "19 Oct. 2026 18:20:16",
+          "899,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "14 Nov. 2026 10:25:24",
+          "599,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "4 Déc. 2026 11:03:59",
+          "299,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "FAT Fat",
+          "14 Déc. 2026 18:46:54",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : payé"
+        ],
+        [
+          "14 Déc. 2026 18:46:47",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "299,99 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "14 Déc. 2026 18:46:38",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "4 Déc. 2026 11:03:50",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "4 Déc. 2026 11:03:42",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "14 Nov. 2026 10:25:08",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "14 Nov. 2026 10:25:00",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "21 Sept. 2026 18:48:26",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "500,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "21 Sept. 2026 18:48:19",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "officialUid": 934,
+      "number": "886",
+      "sourceRef": "OFF:934",
+      "statusLabel": "Soldée",
+      "issuedAt": "2026-11-19",
+      "modifiedAt": "2026-12-07",
+      "employeeName": "FAT Fat",
+      "client": {
+        "civility": "Mme",
+        "lastName": "JEMMI",
+        "firstName": "Ghofrane",
+        "phone": "",
+        "officialId": 1151,
+        "displayName": "Mme JEMMI Ghofrane"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 850.0,
+      "paidTtc": 850.0,
+      "remainingTtc": 0.0,
+      "internalComment": "",
+      "listItems": "Prestations Bilan + soin offre gratuite privilège (x1) Bf pack2 (x1)",
+      "subtotalHt": 714.29,
+      "taxAmount": 135.71,
+      "globalDiscount": 0.0,
+      "discountTotal": 0.0,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "sessions": 1.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 2,
+          "label": "Minceur - BF pack2",
+          "sessions": 20.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 714.29,
+          "totalTtc": 850.0,
+          "unitPriceTtc": 850.0
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "850,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "714,29 DT"
+        ],
+        [
+          "Total Tva",
+          "135,71 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "850,00 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 886 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-11-19",
+          "paidAtLabel": "19/11/2026",
+          "amountTtc": 450.0
+        },
+        {
+          "position": 2,
+          "label": "Facture 886 - Règlement n° 2",
+          "method": "Espèce",
+          "paidAt": "2026-12-07",
+          "paidAtLabel": "07/12/2026",
+          "amountTtc": 400.0
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "850,00 DT"
+        ],
+        [
+          "Total règlements",
+          "850,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Bilan + soin offre gratuite privilège",
+          "startsAt": "2026-11-19 10:00:00",
+          "startsAtLabel": "19/11/2026 - 10:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 2,
+          "sessionNumber": 1,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-20 09:15:00",
+          "startsAtLabel": "20/11/2026 - 09:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 3,
+          "sessionNumber": 2,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-21 13:00:00",
+          "startsAtLabel": "21/11/2026 - 13:00",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 4,
+          "sessionNumber": 3,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-24 12:00:00",
+          "startsAtLabel": "24/11/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 5,
+          "sessionNumber": 4,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-24 13:00:00",
+          "startsAtLabel": "24/11/2026 - 13:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 6,
+          "sessionNumber": 5,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-25 10:45:00",
+          "startsAtLabel": "25/11/2026 - 10:45",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 7,
+          "sessionNumber": 6,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-28 10:30:00",
+          "startsAtLabel": "28/11/2026 - 10:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 8,
+          "sessionNumber": 7,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-28 11:30:00",
+          "startsAtLabel": "28/11/2026 - 11:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 9,
+          "sessionNumber": 8,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-05 11:30:00",
+          "startsAtLabel": "05/12/2026 - 11:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 10,
+          "sessionNumber": 9,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-07 16:30:00",
+          "startsAtLabel": "07/12/2026 - 16:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 11,
+          "sessionNumber": 10,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-10 14:00:00",
+          "startsAtLabel": "10/12/2026 - 14:00",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 12,
+          "sessionNumber": 11,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-11 10:00:00",
+          "startsAtLabel": "11/12/2026 - 10:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 13,
+          "sessionNumber": 12,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-14 10:45:00",
+          "startsAtLabel": "14/12/2026 - 10:45",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 14,
+          "sessionNumber": 13,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-16 10:00:00",
+          "startsAtLabel": "16/12/2026 - 10:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 15,
+          "sessionNumber": 14,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-17 10:00:00",
+          "startsAtLabel": "17/12/2026 - 10:00",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 16,
+          "sessionNumber": 15,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-18 09:30:00",
+          "startsAtLabel": "18/12/2026 - 09:30",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 17,
+          "sessionNumber": 16,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-21 11:00:00",
+          "startsAtLabel": "21/12/2026 - 11:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 18,
+          "sessionNumber": 17,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-25 13:30:00",
+          "startsAtLabel": "25/12/2026 - 13:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 19,
+          "sessionNumber": 18,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-28 11:00:00",
+          "startsAtLabel": "28/12/2026 - 11:00",
+          "room": "Cryo + bilan"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "19 Nov. 2026 11:37:55",
+          "850,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "19 Nov. 2026 11:46:27",
+          "400,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "FAT Fat",
+          "7 Déc. 2026 17:43:07",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : paiement"
+        ],
+        [
+          "7 Déc. 2026 17:42:33",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "400,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "7 Déc. 2026 17:42:25",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : 1ere avance"
+        ],
+        [
+          "19 Nov. 2026 11:46:18",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "450,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "19 Nov. 2026 11:46:12",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "officialUid": 935,
+      "number": "887",
+      "sourceRef": "OFF:935",
+      "statusLabel": "Non soldée",
+      "issuedAt": "2026-11-23",
+      "modifiedAt": "2026-12-08",
+      "employeeName": "FAT Fat",
+      "client": {
+        "civility": "Mme",
+        "lastName": "AMRI",
+        "firstName": "Hasna",
+        "phone": "",
+        "officialId": 1153,
+        "displayName": "Mme AMRI Hasna"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 850.0,
+      "paidTtc": 650.0,
+      "remainingTtc": 200.0,
+      "internalComment": "1ere avance",
+      "listItems": "Prestations Bilan + soin offre gratuite privilège (x1) Bf pack2 (x1)",
+      "subtotalHt": 714.29,
+      "taxAmount": 135.71,
+      "globalDiscount": 0.0,
+      "discountTotal": 0.0,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "sessions": 1.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 2,
+          "label": "Minceur - BF pack2",
+          "sessions": 20.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 714.29,
+          "totalTtc": 850.0,
+          "unitPriceTtc": 850.0
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "850,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "714,29 DT"
+        ],
+        [
+          "Total Tva",
+          "135,71 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "850,00 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 887 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-11-23",
+          "paidAtLabel": "23/11/2026",
+          "amountTtc": 50.0
+        },
+        {
+          "position": 2,
+          "label": "Facture 887 - Règlement n° 2",
+          "method": "Espèce",
+          "paidAt": "2026-11-25",
+          "paidAtLabel": "25/11/2026",
+          "amountTtc": 300.0
+        },
+        {
+          "position": 3,
+          "label": "Facture 887 - Règlement n° 3",
+          "method": "Espèce",
+          "paidAt": "2026-12-08",
+          "paidAtLabel": "08/12/2026",
+          "amountTtc": 300.0
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "650,00 DT"
+        ],
+        [
+          "Total règlements",
+          "650,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "200,00 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-23 11:00:00",
+          "startsAtLabel": "23/11/2026 - 11:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 2,
+          "sessionNumber": 2,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-25 12:30:00",
+          "startsAtLabel": "25/11/2026 - 12:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 3,
+          "sessionNumber": 3,
+          "label": "Bf pack2",
+          "startsAt": "2026-11-27 12:30:00",
+          "startsAtLabel": "27/11/2026 - 12:30",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 4,
+          "sessionNumber": 4,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-02 12:00:00",
+          "startsAtLabel": "02/12/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 5,
+          "sessionNumber": 5,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-04 12:00:00",
+          "startsAtLabel": "04/12/2026 - 12:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 6,
+          "sessionNumber": 6,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-08 11:15:00",
+          "startsAtLabel": "08/12/2026 - 11:15",
+          "room": "Cryo + bilan"
+        },
+        {
+          "position": 7,
+          "sessionNumber": 7,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-10 12:00:00",
+          "startsAtLabel": "10/12/2026 - 12:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 8,
+          "sessionNumber": 8,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-14 12:00:00",
+          "startsAtLabel": "14/12/2026 - 12:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 9,
+          "sessionNumber": 9,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-16 12:00:00",
+          "startsAtLabel": "16/12/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 10,
+          "sessionNumber": 10,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-21 12:00:00",
+          "startsAtLabel": "21/12/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 11,
+          "sessionNumber": 11,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-23 12:15:00",
+          "startsAtLabel": "23/12/2026 - 12:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 12,
+          "sessionNumber": 12,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-25 12:00:00",
+          "startsAtLabel": "25/12/2026 - 12:00",
+          "room": "Presso"
+        },
+        {
+          "position": 13,
+          "sessionNumber": 13,
+          "label": "Bf pack2",
+          "startsAt": "2026-12-28 12:00:00",
+          "startsAtLabel": "28/12/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "23 Nov. 2026 11:54:37",
+          "800,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "25 Nov. 2026 12:54:43",
+          "500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "8 Déc. 2026 12:01:38",
+          "200,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : avance"
+        ],
+        [
+          "8 Déc. 2026 12:01:32",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "8 Déc. 2026 12:01:23",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : 2eme avance"
+        ],
+        [
+          "25 Nov. 2026 12:54:34",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "25 Nov. 2026 12:54:28",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "officialUid": 950,
+      "number": "902",
+      "sourceRef": "OFF:950",
+      "statusLabel": "Non soldée",
+      "issuedAt": "2026-12-22",
+      "modifiedAt": "2026-12-25",
+      "employeeName": "FAT Fat",
+      "client": {
+        "civility": "Mr",
+        "lastName": "BARHOUMI",
+        "firstName": "Radhouene",
+        "phone": "",
+        "officialId": 1165,
+        "displayName": "Mr BARHOUMI Radhouene"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 1500.0,
+      "paidTtc": 200.0,
+      "remainingTtc": 1300.0,
+      "internalComment": "pas d'avance",
+      "listItems": "Prestations Bilan + soin offre gratuite privilège (x1) Cure minceur 3 taille 15 kg (x1) 10 séances offertes (x1)",
+      "subtotalHt": 1260.5,
+      "taxAmount": 239.5,
+      "globalDiscount": 0.0,
+      "discountTotal": 460.0,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "sessions": 1.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 2,
+          "label": "Minceur - Cure Minceur 3 taille 15 Kg",
+          "sessions": 25.0,
+          "quantity": 1.0,
+          "discountText": "460,00 DT",
+          "taxRate": 19.0,
+          "unitPriceHt": 1647.06,
+          "totalTtc": 1500.0,
+          "unitPriceTtc": 1500.0
+        },
+        {
+          "position": 3,
+          "label": "Minceur - 10 séances offertes",
+          "sessions": 10.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "460,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,50 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,00 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 902 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-12-25",
+          "paidAtLabel": "25/12/2026",
+          "amountTtc": 200.0
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "200,00 DT"
+        ],
+        [
+          "Total règlements",
+          "200,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "1 300,00 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Bilan + soin offre gratuite privilège",
+          "startsAt": "2026-12-22 12:00:00",
+          "startsAtLabel": "22/12/2026 - 12:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 2,
+          "sessionNumber": 1,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-12-24 12:00:00",
+          "startsAtLabel": "24/12/2026 - 12:00",
+          "room": "4 en 1"
+        },
+        {
+          "position": 3,
+          "sessionNumber": 2,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-12-25 12:00:00",
+          "startsAtLabel": "25/12/2026 - 12:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "position": 4,
+          "sessionNumber": 3,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-12-28 12:00:00",
+          "startsAtLabel": "28/12/2026 - 12:00",
+          "room": "Presso"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "22 Déc. 2026 12:46:02",
+          "1 500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "25 Déc. 2026 13:10:11",
+          "1 300,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : avance"
+        ],
+        [
+          "25 Déc. 2026 13:09:59",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "25 Déc. 2026 13:09:49",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "officialUid": 951,
+      "number": "903",
+      "sourceRef": "OFF:951",
+      "statusLabel": "Non soldée",
+      "issuedAt": "2026-12-25",
+      "modifiedAt": null,
+      "employeeName": "FAT Fat",
+      "client": {
+        "civility": "",
+        "lastName": "ABED",
+        "firstName": "ELHAK Maryem",
+        "phone": "",
+        "officialId": 1168,
+        "displayName": "ABED ELHAK Maryem"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 1500.01,
+      "paidTtc": 160.0,
+      "remainingTtc": 1340.01,
+      "internalComment": "Ouverture facture",
+      "listItems": "Prestations Bilan + soin offre gratuite privilège (x1) Cure minceur 3 taille 15 kg (x1) 10 séances offertes (x1)",
+      "subtotalHt": 1260.51,
+      "taxAmount": 239.5,
+      "globalDiscount": 0.0,
+      "discountTotal": 459.99,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "sessions": 1.0,
+          "quantity": 1.0,
+          "discountText": "23,47%",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        },
+        {
+          "position": 2,
+          "label": "Minceur - Cure Minceur 3 taille 15 Kg",
+          "sessions": 25.0,
+          "quantity": 1.0,
+          "discountText": "23,47%",
+          "taxRate": 19.0,
+          "unitPriceHt": 1647.06,
+          "totalTtc": 1500.01,
+          "unitPriceTtc": 1500.01
+        },
+        {
+          "position": 3,
+          "label": "Minceur - 10 séances offertes",
+          "sessions": 10.0,
+          "quantity": 1.0,
+          "discountText": "23,47%",
+          "taxRate": 19.0,
+          "unitPriceHt": 0.0,
+          "totalTtc": 0.0,
+          "unitPriceTtc": 0.0
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "459,99 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,51 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,01 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 903 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-12-25",
+          "paidAtLabel": "25/12/2026",
+          "amountTtc": 160.0
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "160,00 DT"
+        ],
+        [
+          "Total règlements",
+          "160,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "1 340,01 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Bilan + soin offre gratuite privilège",
+          "startsAt": "2026-12-24 13:15:00",
+          "startsAtLabel": "24/12/2026 - 13:15",
+          "room": "4 en 1"
+        },
+        {
+          "position": 2,
+          "sessionNumber": 1,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-12-25 10:30:00",
+          "startsAtLabel": "25/12/2026 - 10:30",
+          "room": "4 en 1"
+        },
+        {
+          "position": 3,
+          "sessionNumber": 2,
+          "label": "Cure minceur 3 taille 15 kg",
+          "startsAt": "2026-12-28 09:00:00",
+          "startsAtLabel": "28/12/2026 - 09:00",
+          "room": "Cryo + bilan"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "25 Déc. 2026 13:05:21",
+          "1 500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "25 Déc. 2026 13:09:20",
+          "1 340,01 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : avance"
+        ],
+        [
+          "25 Déc. 2026 13:09:12",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "160,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "25 Déc. 2026 13:09:01",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "officialUid": 952,
+      "number": "904",
+      "sourceRef": "OFF:952",
+      "statusLabel": "Non soldée",
+      "issuedAt": "2026-12-25",
+      "modifiedAt": null,
+      "employeeName": "JENDOUBI Raoua",
+      "client": {
+        "civility": "Mr",
+        "lastName": "HAMMOUDI",
+        "firstName": "Sofiene",
+        "phone": "",
+        "officialId": 1159,
+        "displayName": "Mr HAMMOUDI Sofiene"
+      },
+      "paymentMode": "Espèce",
+      "totalTtc": 600.0,
+      "paidTtc": 100.0,
+      "remainingTtc": 500.0,
+      "internalComment": "Ouverture",
+      "listItems": "Prestations Pack radiofrequence visage (x1)",
+      "subtotalHt": 504.2,
+      "taxAmount": 95.8,
+      "globalDiscount": 0.0,
+      "discountTotal": 0.0,
+      "creditTotal": 0.0,
+      "lines": [
+        {
+          "position": 1,
+          "label": "Visage - pack radiofrequence visage",
+          "sessions": 6.0,
+          "quantity": 1.0,
+          "discountText": "-",
+          "taxRate": 19.0,
+          "unitPriceHt": 504.2,
+          "totalTtc": 600.0,
+          "unitPriceTtc": 600.0
+        }
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "600,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "504,20 DT"
+        ],
+        [
+          "Total Tva",
+          "95,80 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "600,00 DT"
+        ]
+      ],
+      "payments": [
+        {
+          "position": 1,
+          "label": "Facture 904 - Règlement n° 1",
+          "method": "Espèce",
+          "paidAt": "2026-12-25",
+          "paidAtLabel": "25/12/2026",
+          "amountTtc": 100.0
+        }
+      ],
+      "paymentTotals": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "100,00 DT"
+        ],
+        [
+          "Total règlements",
+          "100,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "500,00 DT"
+        ]
+      ],
+      "sessions": [
+        {
+          "position": 1,
+          "sessionNumber": 1,
+          "label": "Pack radiofrequence visage",
+          "startsAt": "2026-12-25 15:00:00",
+          "startsAtLabel": "25/12/2026 - 15:00",
+          "room": "Depil / radio fréquence/ cavitation"
+        }
+      ],
+      "vouchers": [],
+      "invoiceHistory": [
+        [
+          "Non",
+          "FAT Fat",
+          "25 Déc. 2026 16:58:15",
+          "600,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "25 Déc. 2026 16:59:40",
+          "500,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Justification : avance"
+        ],
+        [
+          "25 Déc. 2026 16:59:34",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "100,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "25 Déc. 2026 16:59:25",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    }
+  ]
+}

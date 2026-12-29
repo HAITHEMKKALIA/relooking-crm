@@ -1,0 +1,205 @@
+{
+  "ok": true,
+  "checks": {
+    "login": true,
+    "sync": {
+      "count": 869,
+      "sessions": 8749,
+      "payments": 2007
+    },
+    "listRows": 869,
+    "list882": [
+      "✔ Créer le :12/11/2026Modifier le :16/12/2026 882 FATFat MAAMERLilya Prestations1. Bilan + soin Offre Gratuite Privilège (x1)2. pack tonification 1 mois promo (x1) Mixte 700,00 DT 1ere avanceModifier ⌕✎✕❐⎙✉"
+    ],
+    "maamerBeforeFilter": 1,
+    "clientFilterDebug": {
+      "visible": 1,
+      "samples": [
+        "✔ Créer le :12/11/2026Modifier le :16/12/2026 882 FATFat MAAMERLilya Prestations1. Bilan + soin Offre Gratuite Privilège (x1)2. pack tonification 1 mois promo (x1) Mixte 700,00 DT 1ere avanceModifier ⌕✎✕❐⎙✉"
+      ],
+      "input": "MAAMER"
+    },
+    "filterDomDebug": {
+      "grids": 1,
+      "size": 10,
+      "index": 209,
+      "computedColumns": "36px 78px 40px 58px 112px 761px 60px 74px 150px 160px",
+      "gridDisplay": "grid",
+      "filterSource": "function applyFilters() {\n    var root = document.querySelector('.v.on') || document;\n    var fs = $$('[data-audit-filter]', root);\n    if (!fs.length) return;\n    var f = {};\n    fs.forEach(function (x) { f[x.getAttribute('data-audit-filter')] = (x.value || '').trim(); });\n\n    var rows = [];\n    var table = root.querySelector('table');\n    if (table) {\n      $$('tbody tr', table).forEach(function (tr) { rows.push({ text: tr.innerText || '', els: [tr] }); });\n    } else {\n      var grid = $$('.gt', root).sort(function (a, b) { return b.children.length - a.children.length; })[0];\n      if (!grid) return;\n      var kids = [].slice.call(grid.children);\n      var headerCols = kids.filter(function (cell) { return cell.tagName === 'B'; }).length;\n      var cols = headerCols || getComputedStyle(grid).gridTemplateColumns.split(/\\s+/).filter(Boolean).length || 1;\n      for (var i = cols; i + cols <= kids.length + 0; i += cols) {\n        var cells = kids.slice(i, i + cols);\n        rows.push({ text: cells.map(function (c) { return c.textContent || ''; }).join(' | '), els: cells });\n      }\n    }\n\n    var q1 = norm(f.invoice), q2 = norm(f.invoice2), emp = norm(f.employee), pay = norm(f.payment), cli = norm(f.client);\n    var st = norm(f.status), dEq = f.date || '', dFrom = f.from || '', dTo = f.to || '';\n    var matched = [], hasFilters = Object.keys(f).some(function (key) { return !!f[key]; });\n    rows.forEach(function (r, index) {\n      var t = norm(r.text), ok = true;\n      if (q1 && t.indexOf(q1) < 0) ok = false;\n      if (q2 && t.indexOf(q2) < 0) ok = false;\n      if (emp && t.indexOf(emp) < 0) ok = false;\n      if (pay && t.indexOf(pay) < 0) ok = false;\n      if (cli && t.indexOf(cli) < 0) ok = false;\n      if (st) {\n        var solde = r.text.indexOf('✔') > -1 || /sold[eé]e?\\b|pay[ée]e/i.test(r.text);\n        var impaye = r.text.indexOf('⊗') > -1 || /impay/i.test(r.text);\n        if (/^sold/.test(st) && !(solde && !impaye)) ok = false;\n        else if (/^impay/.test(s",
+      "text": "✔ Créer le :12/11/2026Modifier le :16/12/2026 882 FATFat MAAMERLilya Prestations1. Bilan + soin Offre Gratuite Privilège (x1)2. pack tonification 1 mois promo (x1) Mixte 700,00 DT 1ere avanceModifier ⌕✎✕❐⎙✉",
+      "displays": [
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block"
+      ],
+      "filters": [
+        [
+          "invoice",
+          "MAAMER"
+        ],
+        [
+          "employee",
+          ""
+        ],
+        [
+          "payment",
+          ""
+        ],
+        [
+          "status",
+          ""
+        ],
+        [
+          "invoice2",
+          ""
+        ]
+      ],
+      "activeView": "v-lf"
+    },
+    "manualFilterDebug": {
+      "normalizedIncludes": true,
+      "before": [
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block"
+      ],
+      "after": [
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block"
+      ],
+      "inline": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "afterManualClear": [
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block"
+      ],
+      "afterExplicitBlock": [
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block",
+        "block"
+      ],
+      "connected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "classes": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "gridDisplay": "grid",
+      "viewDisplay": "block"
+    },
+    "clientFilterRows": 1,
+    "referenceFilterRows": 1,
+    "dateFilterRows": 1,
+    "detailVisibleText": "FACTURE N° 882\nFAIRE UN AVOIR / ANNULER LA FACTURE\nAJOUTER/MODIFIER PAIEMENTS\nMAAMER Lilya\n☎ 99365959\nTUNISIE\nDate\n12/11/2026\nFacture n°\n882\nType de paiement\nMixte\nEmployé\nFAT Fat\nPRESTATIONS\nLIBELLÉ\nSÉANCES\nQTÉ\nREMISE\nTVA\nUHT\nTTC REMISÉ\nMinceur - Bilan + soin Offre Gratuite Privilège\n1.00\n1\n-\n19,00%\n0,00 DT\n0,00 DT\nMinceur - pack tonification 1 mois promo\n14.00\n1\n-\n19,00%\n588,24 DT\n700,00 DT\nTotal commande\n700,00 DT\nRemise globale\n0 €\nTotal Remise\n0,00 DT\nTotal HT remisé\n588,24 DT\nTotal Tva\n111,76 DT\nTotal TTC remisé\n700,00 DT\nPAIEMENT EN 3 FOIS\nRÈGLEMENTS\nTYPE DE PAIEMENT\nDATE\nMONTANT\nFacture 882 - Règlement n° 1\nEspèce\n12/11/2026\n200,00 DT\nFacture 882 - Règlement n° 2\nEspèce\n18/11/2026\n200,00 DT\nFacture 882 - Règlement n° 3\nChèque\n16/12/2026\n300,00 DT\nTotal Avoir comptable\n0,00 DT\nTotal paiement\n700,00 DT\nTotal règlements\n700,00 DT\nReste à payer\n0,00 DT\n🖨 GÉNÉRER LA FACTURE PDF\n✉ ENVOYER PAR WHATSAPP\nSÉANCES CORRESPONDANTES À CETTE FACTURE\nN°\nLIBÉLLÉ\nDATE ET HEURE\nCABINE\n1\nBilan + soin offre gratuite privilège\n12/11/2026 - 11:30\n4 en 1\n1\nPack tonification 1 mois promo\n13/11/2026 - 08:45\nDepil / radio fréquence/ cavitation\n2\nPack tonification 1 mois promo\n16/11/2026 - 13:00\nPresso\n3\nPack tonification 1 mois promo\n18/11/2026 - 12:00\n4 en 1\n4\nPack tonification 1 mois promo\n20/11/2026 - 13:00\nDepil / radio fréquence/ cavitation\n5\nPack tonification 1 mois promo\n23/11/2026 - 12:00\nDepil / radio fréquence/ cavitation\n6\nPack tonification 1 mois promo\n25/11/2026 - 12:15\nDepil / radio fréquence/ cavitation\n7\nPack tonification 1 mois promo\n07/12/2026 - 12:00\nDepil / radio fréquence/ cavitation\n8\nPack tonification 1 mois promo\n09/12/2026 - 12:00\n4 en 1\n9\nPack tonification 1 mois promo\n11/12/2026 - 12:00\nDepil / radio fréquence/ cavitation\n10\nPack tonification 1 mois promo\n14/12/2026 - 11:45\nPresso\n11\nPack tonification 1 mois promo\n16/12/2026 - 12:00\n4 en 1\n12\nPack tonification 1 mois promo\n21/12/2026 - 12:00\n4 en 1\n13\nPack tonification 1 mois promo\n23/12/2026 - 12:15\nDepil / radio fréquence/ cavitation\n14\nPack tonification 1 mois promo\n06/01/2027 - 13:00\n4 en 1\nBONS CORRESPONDANTS À CETTE FACTURE\nN°\nPRESTATION\nMONTANT RESTANT\nBÉNÉFICIAIRE\nDATE UTILISÉ\nCOMMENTAIRE\nAucune donnée\nHISTORIQUE DE MODIFICATION DE CETTE FACTURE\nSOLDÉ\nMODIFIÉ PAR\nDERNIÈRE MODIFICATION\nNET À PAYER\nACTION\n⊗\nFAT Fat\n12 Nov. 2026 12:25:10\n500,00 DT\n⬇\n⊗\nFAT Fat\n18 Nov. 2026 12:05:04\n300,00 DT\n⬇\n✔\nFAT Fat\n16 Déc. 2026 13:08:46\n0,00 DT\n⬇\n✔\nFAT Fat\n16 Déc. 2026 15:34:03\n0,00 DT\n⬇\nHISTORIQUE DE MOD",
+    "detailHeadings": [
+      "Facture n° 882Faire un avoir / annuler la factureAjouter/Modifier paiements",
+      "Séances correspondantes à cette facture",
+      "Bons correspondants à cette facture",
+      "Historique de modification de cette facture",
+      "Historique de modification des paiements"
+    ],
+    "sideDisplay": {
+      "display": "grid",
+      "text": "Séances correspondantes à cette factureN°LibélléDate et heureCabine1Bilan + soin offre gratuite privilège12/11/2026 - 11:304 en 11Pack tonification 1 mois promo13/11/2026 - 08:45Depil / radio fréquence/ cavitation2Pack tonification 1 mois promo16/11/2026 - 13:00Presso3Pack tonification 1 mois promo18/11/2026 - 12:004 en 14Pack tonification 1 mois promo20/11/2026 - 13:00Depil / radio fréquence/ cavitation5Pack tonification 1 mois promo23/11/2026 - 12:00Depil / radio fréquence/ cavitation6Pack ton"
+    },
+    "invoice882": {
+      "ref": "882",
+      "lines": 2,
+      "sessions": 15,
+      "payments": [
+        {
+          "amount": 200,
+          "method": "Espèce",
+          "date": "12/11/2026"
+        },
+        {
+          "amount": 200,
+          "method": "Espèce",
+          "date": "18/11/2026"
+        },
+        {
+          "amount": 300,
+          "method": "Chèque",
+          "date": "16/12/2026"
+        }
+      ],
+      "historyRows": 12,
+      "total": 700,
+      "paid": 700
+    },
+    "screenshotBytes": 312843,
+    "pdf": {
+      "filename": "Facture_882.pdf",
+      "bytes": 14153
+    }
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "httpErrors": []
+}

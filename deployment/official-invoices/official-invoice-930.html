@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="fr-TN" dir="ltr" data-date-format="dd/MM/YYYY">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhonalpcom Logiciel : Gérer votre centre</title>
+<meta name="author" content="franckysolo - franckysolo-productions" >
+<meta name="robots" content="noindex,nofollow" >
+<link href="https://belvedere.crm.easy-beaute.com/favicon.ico" rel="favicon" type="image/ico" >
+<link href="https://belvedere.crm.easy-beaute.com/css/api.min.css" media="all" rel="stylesheet" type="text/css" id="css-design" >
+<link href="https://belvedere.crm.easy-beaute.com/css/print.min.css" media="print" rel="stylesheet" type="text/css" id="css-print" >
+<style>
+body {
+color:#383937;
+}
+/* Profile CSS dynamique  */
+.form-control:-webkit-input-placeholder { color:#919491; }
+.form-control:-moz-placeholder { color:#919491; } /* firefox 19+ */
+.form-control:-ms-input-placeholder {color:#919491;} /* ie */
+input:-moz-placeholder { color:#919491; }
+.form-control:-moz-placeholder { color:#919491; }
+
+thead {
+    background-color: #383937;
+    color: #fff;
+}
+thead a,
+thead a:hover {
+    color: #fff;
+}
+.table > tbody > tr.warning > td,
+.table > tbody > tr.warning > th,
+.table > tbody > tr > td.warning,
+.table > tbody > tr > th.warning,
+.table > tfoot > tr.warning > td,
+.table > tfoot > tr.warning > th,
+.table > tfoot > tr > td.warning,
+.table > tfoot > tr > th.warning,
+.table > thead > tr.warning > td,
+.table > thead > tr.warning > th,
+.table > thead > tr > td.warning,
+.table > thead > tr > th.warning {
+    background-color: #077e8b;
+    color: #fff;
+}
+.table-hover > tbody > tr.warning:hover > td,
+.table-hover > tbody > tr.warning:hover > th,
+.table-hover > tbody > tr:hover > .warning,
+.table-hover > tbody > tr > td.warning:hover,
+.table-hover > tbody > tr > th.warning:hover {
+    color: #077e8b;
+}
+.table > thead > tr.warning:hover > td,
+.table > thead > tr.warning:hover > th {
+    background-color: #077e8b;
+}
+.table > tbody > tr.bg-black,
+.panel-custom > .panel-heading,
+#bill-total .panel-heading.bg-black {
+    background: #383937;
+    color: #fff;
+}
+.table > tbody > tr.stock-end {
+    background: #a94442;
+    color: #fff;
+}
+
+.panel.panel-default > .panel-heading,
+.panel.panel-default > .panel-footer {
+    background: #383937;
+    color: #fff;
+}
+
+.panel.panel-default > .panel-footer.panel-cash {
+    background: #077e8b;
+    color: #fff;
+}
+.panel.panel-default > .panel-footer.panel-stat,
+tr.stat-total {
+    background: #be1d74;
+    color: #fff;
+}
+.panel.panel-default > .panel-footer a {
+    color: #fff;
+}
+.panel-footer a span {
+    color: #be1d74;
+}
+#nav, #welcome-nav {
+    background: #383937;
+    color: #fff;
+    border: none;
+}
+#nav-footer {
+    background: #383937;
+    color: #fff;
+}
+#nav-footer a, #nav-footer strong {
+   color: #eea2c7;
+}
+#nav-footer .btn-pink,
+#nav-footer .btn-default {
+    background: #eea2c7;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.navbar-default .navbar-nav > li > a > .circle > .icon,
+.navbar-default .navbar-nav > li > a > .circle > .r-icon,
+.navbar-default .navbar-nav > li > a > .circle > .glyphicon {
+    color: #be1d74;
+}
+.navbar-default .navbar-nav > li > a:hover {
+     color: #eea2c7;
+}
+
+.nav-tabs.menu-arrow li.active a {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+    color: #fff;
+
+}
+.nav-tabs.menu-arrow li.active::after {
+	border-top-color: #077e8b;  /* arrow down */
+}
+.dropdown-menu-special::before {
+    border-bottom: 15px solid #006370; /* arrow up */
+}
+.navbar .navbar-nav .dropdown-menu > li > a:focus,
+.navbar .navbar-nav .dropdown-menu > li > a:hover {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+    color: #fff;
+}
+.dropdown-menu-special ,
+.navbar-nav > li.dropdown.open > a,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar-default .navbar-nav > .active > a:hover {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+    color: #fff;
+}
+
+.navbar .navbar-nav .dropdown-menu > .active > a,
+.navbar .navbar-nav .dropdown-menu > .active > a:focus,
+.navbar .navbar-nav .dropdown-menu > .active > a:hover {
+    background-color: #f5f5f5;
+    color: #be1d74;
+}
+
+.dropdown-menu-special .btn-default {
+    background-color: #fff;
+    color: #00727f;
+}
+.navbar .navbar-nav .dropdown-menu > li.active > a:focus,
+.navbar .navbar-nav .dropdown-menu > li.active > a:hover,
+.navbar .navbar-nav .dropdown-menu > li > a:focus > .icon,
+.navbar .navbar-nav .dropdown-menu > li > a:focus > .glyphicon,
+.navbar .navbar-nav .dropdown-menu > li > a:hover > .glyphicon,
+.navbar .navbar-nav .dropdown-menu > li > a:hover > .icon {
+    color:#fff;
+}
+.navbar .navbar-nav .pagination > li a {
+    color: #006370;
+}
+@media (min-width: 1280px) {
+    #nav .navbar-nav > li.dropdown:first-child {
+        border-left: 1px solid #2c2c2c;
+        border-bottom: none;
+    }
+    #nav .navbar-nav > li.dropdown {
+        border-right: 1px solid #2c2c2c;
+        border-bottom: none;
+   }
+}
+
+.navbar-nav > li.dropdown > a:hover,
+.navbar-nav > li.dropdown > a:focus {
+    background-color: #2c2c2c;
+
+}
+.navbar-nav > li.dropdown > a:hover > .circle,
+.navbar-nav > li.dropdown > a:focus > .circle {
+    background-color: #fff;
+}
+.navbar-nav > li.dropdown.open > a > b {
+    color: #fff;
+}
+
+.navbar-nav > li.dropdown.active.open > a > b {
+    color: #fff;
+}
+.navbar-nav > li.dropdown.active.open > a > .icon,
+.navbar-nav > li.dropdown.active.open > a > .glyphicon {
+    color: #be1d74;
+}
+
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:focus,
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:focus,
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:hover,
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:hover {
+    color:#fff;
+}
+
+.navbar-nav > li.dropdown.active > a:hover > .circle > .icon,
+.navbar-nav > li.dropdown.active > a:focus > .circle > .icon,
+.navbar-nav > li.dropdown.active > a:hover > .circle > .glyphicon,
+.navbar-nav > li.dropdown.active > a:focus > .circle > .glyphicon {
+    color: #be1d74;
+}
+
+.navbar.navbar-control .navbar-brand {
+    background: #be1d74 none repeat scroll 0 0;
+    border: 1px solid #be1d74;
+    color: #fff;
+    font-weight: bold;
+}
+.navbar-nav > li > a > span {
+	border:1px solid #5d5f5d;
+	background-color: #2c2c2c;
+}
+.list-group-item.active,
+.list-group-item.active:focus,
+.list-group-item.active:hover,
+.list-group-item.active:active,
+.list-group-item.active:nth-child(2n+1),
+.list-group-item.active:nth-child(2n),
+.pagination > .active > a,
+.pagination > .active > a:focus,
+.pagination > .active > a:hover,
+.pagination > .active > span,
+.pagination > .active > span:focus,
+.pagination > .active > span:hover {
+    background-color: #077e8b;
+    border-color: #00727f;
+    color: #fff;
+}
+.btn {
+text-transform:uppercase;
+font-weight:bold;
+}
+.btn-primary,
+.label-success,
+#form-articles .panel-heading {
+    background-color: #00727f;
+    border-color: #006370;
+    color: #fff;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #006370;
+    color: #fff;
+}
+.btn-record,
+.row-btn {
+    background-color: #9f005b;
+    border-color: #be1d74;
+    color: #fff;
+}
+
+.table-striped > tbody > tr.pre-stat-total {
+  background-color: #9f005b;
+  color: #fff;
+}
+.table-striped > tbody > tr.final-stat-total,
+th.blue {
+  background-color: #00727f;
+  color: #fff;
+  text-transform:uppercase;
+}
+.btn-stats {
+    background-color: #2c2c2c;
+    border-color: #383937;
+    color: #fff;
+    text-transform:uppercase;
+}
+.btn-stats:hover  {
+    background-color: #383937;
+    border-color: #5d5f5d;
+    color: #fff;
+}
+.btn-pdf {
+background-color: #bf0101;
+border-color: #bf0101;
+color: #fff;
+}
+.btn-excel {
+background-color: #217446;
+border-color: #217446;
+color: #fff;
+}
+
+.btn-record:hover,
+.input-group-addon-danger,
+.row-date .lead-date,
+.row-btn:hover {
+    background-color: #be1d74;
+    color: #fff;
+}
+
+.btn-default {
+    background-color: #077e8b;
+    border-color: #00727f;
+    color: #fff;
+}
+
+.btn-default:hover {
+    background-color: #00727f;
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: #a94442;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #8b292b;
+    color: #fff;
+}
+
+.input-group-addon.bg-success {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+}
+
+.input-group-addon.bg-success a {
+    color: #fff;
+}
+
+.form-row > div.bg-pink-dark,
+.label-danger {
+    background-color: #be1d74;
+}
+
+#form-search .input-group-addon-danger {
+font-weight: bold;
+}
+
+#bill-user-label, .input-group-addon.bg-black {
+    background-color: #383937;
+    color: #fff;
+    padding: 10.5px 1px;
+    vertical-align: middle;
+    text-align: center;
+    font-size: 20px;
+}
+#bill-total .panel-heading,
+#bill-total .table > tbody > tr.bg-pink-dark > th,
+tr.total,
+.table-striped tr.total,
+.table-striped > tbody > tr.total,
+.table-striped > tbody > tr.stat-total,
+.table-hover tr.total:hover,
+.table-hover tbody tr.total,
+.table-striped > tfoot > tr.danger {
+    background-color: #be1d74;
+    color: #fff;
+}
+.table-striped > tbody > tr.pre-total:nth-of-type(2n+1),
+.table-striped tr.pre-total,
+.table-hover tr.pre-total:hover,
+.table-hover tbody tr.pre-total {
+    background-color: #077e8b;
+    color: #fff;
+}
+
+tr.total th a {
+color: #fff;
+}
+
+.table-striped > tbody > tr.bg-pink,
+.table-striped > tbody > tr.bg-pink > th,
+#bill-total .table > tbody > tr.bg-pink > th {
+    background-color: #eea2c7;
+    color: #fff;
+}
+#bill-total .table > tbody > tr.bg-black > th {
+    background-color: #383937;
+    color: #fff;
+}
+
+.list-group > .list-group-item.bg-black:nth-child(2n + 1),
+.list-group > .list-group-item.bg-black {
+    background-color: #383937;
+    color: #fff;
+
+}
+
+#products table.table-bordered,
+#stocks table.table-bordered {
+border-spacing:0;
+border-collapse: separate;
+border:none;
+}
+
+#table-row tr.stock-end td  {
+border:1px solid #8b292b;
+border-radius: 0;
+}
+
+#table-row tr.stock-end > td > .btn-default {
+    background-color: #8b292b;
+    color: #fff;
+    border-color:#8b292b;
+}
+#nav.navbar,
+#menu-top {
+border: none;
+}
+
+.badge {
+    background-color: #be1d74;
+
+}
+.badge a { color : #fff; }
+
+.r-icon-caisse-fushia:before,
+.r-icon-siteweb-fushia:before,
+.r-icon-gestion-fushia:before,
+.r-icon-planning-fushia:before,
+.r-icon-marketing-fushia:before,
+.r-icon-messagerie-fushia:before,
+.r-icon-statistiques-fushia:before,
+.r-icon-facturier-fushia:before,
+.r-icon-clients-fushia:before {
+        color:#be1d74;
+}
+
+.r-icon-caisse-rose:before,
+.r-icon-siteweb-rose:before,
+.r-icon-gestion-rose:before,
+.r-icon-planning-rose:before,
+.r-icon-marketing-rose:before,
+.r-icon-messagerie-rose:before,
+.r-icon-statistiques-rose:before,
+.r-icon-facturier-rose:before,
+.r-icon-clients-rose:before {
+        color:#eea2c7;
+}
+
+.r-icon-caisse-gris:before,
+.r-icon-planning-gris:before,
+.r-icon-marketing-gris:before,
+.r-icon-statistiques-gris:before{
+        color:#d0d2cf;
+}
+
+.bg-custom {
+    background-color: #be1d74;
+    color: #fff;
+}
+
+</style>
+</head>
+<body data-env="production" id="module-billing">
+<div id="top">
+    <div class="container-fluid">
+        <div class="col-sm-12 cols-xs-12 col-md-5 col-lg-5">
+                        <img src="https://belvedere.crm.easy-beaute.com/static/191-40-8436fc32cee60cf6e23d99d27630b06cefdf5ac4.png" class="img-responsive pull-left">
+                    </div>
+        <div class="col-sm-12 cols-xs-12 col-md-7 col-lg-7">
+            <div class="row">
+
+    <div class="col-xs-12 col-xs-12 col-md-6 col-lg-6">
+           <div class="container-fluid">
+    <form class="form-horizontal" role="presentation">
+    <div class="form-group">
+        <div class="input-group input-group-sm">
+            <div class="input-group-addon"><span class="icon icon-office"></span></div>
+            <select id="center-change" class="form-control" data-url="https://belvedere.crm.easy-beaute.com/admin/center/change/id/930">
+                <optgroup label="Charger les données du centre">
+                    <option value="1" selected="selected">Relooking Alain Savary Tunis Belvédère</option>
+                <optgroup>
+            </select>
+            <div class="input-group-btn">
+    <a class="btn btn-danger " href="https://belvedere.crm.easy-beaute.com/admin/tva/split/mode/1">
+        <span title="Passer en mode Facturé" class="glyphicon glyphicon-euro"></span>
+    </a>
+    <a class="btn btn-success disabled" href="https://belvedere.crm.easy-beaute.com/admin/tva/split/mode/0">
+        <span title="Passer en mode Encaissé" class="glyphicon glyphicon-piggy-bank"></span>
+    </a>
+</div>
+        </div>
+    </div>
+  </form>
+  </div>
+    </div>
+    <div class="col-xs-12 col-xs-12  col-md-6 col-lg-6">
+        <div class="container-fluid">
+        <form class="form-horizontal cnx" role="presentation">
+            <div class="form-group">
+                <div class="input-group">
+                    <div class="input-group-addon">Clients : 1060</div>
+                    <input type="text" class="form-control text-primary text-center input-sm" readonly="readonly" value="FAT Fat">
+                    <div class="input-group-addon bg-success"><a title="Déconnexion" href="https://belvedere.crm.easy-beaute.com/admin/authenticate/logout/id/930" class="tips">
+                        <span class="glyphicon glyphicon-off "></span></a>
+                    </div>
+                </div>
+            </div>
+        </form>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+</div>
+<div id="nav" class="navbar navbar-default  text-center" role="navigation">
+    <div class="navbar-header">
+	    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu-top">
+	       <span class="sr-only">Menu</span>
+	       <span class="icon-bar"></span>
+	       <span class="icon-bar"></span>
+	       <span class="icon-bar"></span>
+	    </button>
+	  </div>
+	  <div id="menu-top" class="collapse navbar-collapse">
+        <ul class="nav navbar-nav" style="height: 80px;">
+        <li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-gestion">
+<span class="r-icon-gestion-fushia"></span>
+<span class="r-icon-gestion-rose"></span>
+</span>
+</span>
+<b>Gestion</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin"><span class="icon icon-dashboard"></span> Gestion</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/center"><span class="icon icon-office"></span> Gestion des centres</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/staff"><span class="icon icon-users"></span> Ressources humaines</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/origin"><span class="icon icon-home"></span> Provenances</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/activity"><span class="icon icon-stackoverflow"></span> Prestations</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/shop/stock"><span class="icon icon-qrcode"></span> Produits</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/rooms"><span class="icon icon-cabinet"></span> Cabines</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/promotion"><span class="icon icon-ticket"></span> Promotions</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/paymode"><span class="glyphicon glyphicon-credit-card"></span> Mode de paiement</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-clients">
+<span class="r-icon-clients-fushia"></span>
+<span class="r-icon-clients-rose"></span>
+</span>
+</span>
+<b>Clients</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/user/add"><span class="icon icon-plus"></span> Créer un client</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/user"><span class="icon icon-users"></span> Liste des clients</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/slimness"><span class="icon icon-accessibility"></span> Programme minceur</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/slimness/prospects"><span class="icon icon-user4"></span> Suivi de client</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/user/merge"><span class="glyphicon glyphicon-transfer"></span> Fusion de client</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-planning">
+<span class="r-icon-planning-fushia"></span>
+<span class="r-icon-planning-rose"></span>
+<span class="r-icon-planning-gris"></span>
+</span>
+</span>
+<b>Planning</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning/agenda"><span class="icon icon-calendar2"></span> Planning journée</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning/agendastaff"><span class="icon icon-calendar2"></span> Planning par employé</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning/calendar"><span class="icon icon-calendar3"></span> Planning semaine</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning"><span class="icon icon-calendar"></span> Liste des rendez-vous</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/schedule"><span class="icon icon-clock"></span> Gestion des horaires</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-caisse">
+<span class="r-icon-caisse-fushia"></span>
+<span class="r-icon-caisse-rose"></span>
+<span class="r-icon-caisse-gris"></span>
+</span>
+</span>
+<b>Caisse</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk"><span class="icon icon-box-add"></span> Caisse du jour</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/month"><span class="icon icon-calendar3"></span> Caisse du mois</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/detail"><span class="icon icon-calculate"></span> Détail caisse du mois</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/turnover"><span class="icon icon-bars"></span> CA du mois</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/cashdesk"><span class="icon icon-tab"></span> Mouvement caisse</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/cashdetail"><span class="icon icon-ticket"></span> Detail espèces</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/accounting"><span class="icon icon-pencil"></span> Écritures comptables</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-facturier">
+<span class="r-icon-facturier-fushia"></span>
+<span class="r-icon-facturier-rose"></span>
+</span>
+</span>
+<b>Facturer</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing"><span class="icon icon-copy"></span> Liste des factures</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/builder"><span class="icon icon-paste2"></span> Facturer</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/unpaid"><span class="icon icon-cc-nc-eu"></span> Non soldées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/refund"><span class="icon icon-upload"></span> Avoirs</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/quotation/indexlist"><span class="icon icon-copy"></span> Liste des devis</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/quotation"><span class="icon icon-file3"></span> Deviser</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="glyphicon glyphicon-gift"></span>
+</span>
+<b>Bon</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/activity/bon"><span class="icon icon-gift"></span> Liste des bons</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/bon/peremption"><span class="glyphicon glyphicon-trash"></span> Péremption</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/bon"><span class="icon icon-stats"></span> Statistiques</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-marketing">
+<span class="r-icon-marketing-fushia"></span>
+<span class="r-icon-marketing-rose"></span>
+<span class="r-icon-marketing-gris"></span>
+</span>
+</span>
+<b>Marketing</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/newsletters/add"><span class="icon icon-newspaper2"></span> Newsletters</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/email"><span class="icon icon-mail3"></span> Emails automatiques</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/sms"><span class="icon icon-mobile"></span> Liste des SMS</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/sms/auto"><span class="icon icon-bubble2"></span> SMS automatiques</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/parrainage"><span class="icon icon-bubbles2"></span> Parrainages</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/points"><span class="glyphicon glyphicon-heart-empty"></span> Points fidelité</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/budget"><span class="icon icon-home"></span> Gestion prospects</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/satisfaction"><span class="icon icon-happy"></span> Avis clients</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/relance"><span class="icon icon-bell"></span> Relance client</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-statistiques">
+<span class="r-icon-statistiques-fushia"></span>
+<span class="r-icon-statistiques-rose"></span>
+<span class="r-icon-statistiques-gris"></span>
+</span>
+</span>
+<b>Statistiques</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/origin"><span class="icon icon-home"></span> Provenances</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats"><span class="icon icon-help"></span> Statistiques</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/bill"><span class="glyphicon glyphicon-euro"></span> Stats facturées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/paid"><span class="icon icon-box-add"></span> Stats encaissées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/analyse"><span class="icon icon-statistics"></span> Analyse des soins et bilans</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/prestation"><span class="icon icon-stackoverflow"></span> Stats prestations</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/staff"><span class="icon icon-users"></span> Stats employés</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/turnover"><span class="icon icon-book"></span> Stats chiffre d'affaires</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/session"><span class="icon icon-spinner"></span> Prestations non consommées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/user"><span class="icon icon-user"></span> Stats CA par client</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-messagerie">
+<span class="r-icon-messagerie-fushia"></span>
+<span class="r-icon-messagerie-rose"></span>
+</span>
+</span>
+<b>Messagerie</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a target="_blank" href="https://webmail.webmo.fr/webmail-roundcube/"><span class="icon icon-mail4"></span> Boite mail</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/email"><span class="icon icon-mail3"></span> Emails</a>
+</li>
+</ul>
+</li>        </ul>
+      </div>
+</div>
+<div id="main-content" class="wd-content clearfix  fixed-footer-height">
+<div class="bg-default">
+<div class="container-fluid">
+<ul class="nav nav-tabs menu-arrow">
+        <li class="active">
+        <a title="Liste des factures" href="https://belvedere.crm.easy-beaute.com/billing">
+            <span class="icon icon-copy"></span>
+            <span class="hidden-xs">Liste des factures</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Facturer" href="https://belvedere.crm.easy-beaute.com/billing/builder">
+            <span class="icon icon-paste2"></span>
+            <span class="hidden-xs">Facturer</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Non soldées" href="https://belvedere.crm.easy-beaute.com/billing/unpaid">
+            <span class="icon icon-cc-nc-eu"></span>
+            <span class="hidden-xs">Non soldées</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Avoirs" href="https://belvedere.crm.easy-beaute.com/billing/refund">
+            <span class="icon icon-upload"></span>
+            <span class="hidden-xs">Avoirs</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Liste des devis" href="https://belvedere.crm.easy-beaute.com/billing/quotation/indexlist">
+            <span class="icon icon-copy"></span>
+            <span class="hidden-xs">Liste des devis</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Deviser" href="https://belvedere.crm.easy-beaute.com/billing/quotation">
+            <span class="icon icon-file3"></span>
+            <span class="hidden-xs">Deviser</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Mode d'emploi" href="https://belvedere.crm.easy-beaute.com/billing/index/help">
+            <span class="icon icon-question"></span>
+            <span class="hidden-xs">Mode d'emploi</span>
+        </a>       
+     </li>
+     </ul>
+</div>
+</div>
+<div class="clearfix">&nbsp;</div>
+<div class="container-fluid">
+<div class="row">
+<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+<div class="panel panel-default">
+	<div class="panel-heading">
+	    <h2 class="panel-title">
+    	    Facture n° 882    	    <span class="pull-right">
+        		          		  <a target="_blank" class="btn btn-danger btn-xs" href="https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/930">
+        		  <span title="Télécharger le pdf" class="icon icon-file-pdf tips"></span>
+        		  </a>
+        		                            		  <a class="btn btn-warning btn-xs" href="https://belvedere.crm.easy-beaute.com/billing/refund/create/id/930">
+        		  <span title="Faire un avoir / annuler la facture">Faire un avoir / annuler la facture</span>
+        		  </a>
+        		                            		  <a class="btn btn-warning btn-xs" href="https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/930">
+        		  <span title="Ajouter, modifier des paiements">Ajouter/Modifier paiements</span>
+        		  </a>
+        		                        		  </span>
+		  </h2>
+		  <div class="clearfix"></div>
+	</div>
+	<div class="panel-body">
+        <div class="row">
+            <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+                <address class="vcard lead">
+                                        <a target="_blank" href="https://belvedere.crm.easy-beaute.com/account/user/edit/id/1145">
+                        <span>MAAMER Lilya</span>
+                    </a>
+                    <span><br><br>TUNISIE</span>
+                </address>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+                <ul class="list-group">
+                    <li class="list-group-item">Date <span class="pull-right">Jeudi 12 novembre 2026</span></li>
+                    <li class="list-group-item">Facture n°<span class="pull-right">882</span></li>
+                    <li class="list-group-item">Type de paiement <span class="pull-right">Mixte</span></li>
+                                        <li class="list-group-item">
+                    	Employé                    	<span class="pull-right">
+                    		                    		FAT Fat                    		                    	</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+	</div>
+        <div class="table-responsive">
+        <table class="table table-striped table-bordered small">
+                                               <tr class="bg-prestation"><th colspan="7">Prestations</th></tr>
+            <tr>
+                <th class="text-center col-sm-6">Libellé</th>
+                <th class="text-center col-sm-1">Séances</th>
+                <th class="text-center col-sm-1">Qté</th>
+                <th class="text-center col-sm-1">Remise</th>
+                <th class="text-center col-sm-1">TVA</th>
+                <th class="text-center col-sm-1">UHT</th>
+                <th class="text-center col-sm-1">TTC remisé</th>
+            </tr>
+                                     <tr class="text-center">
+                <td class="text-left">
+                <a href="https://belvedere.crm.easy-beaute.com/activity/index/edit/id/296">
+                   Minceur - Bilan + soin  Offre Gratuite Privilège                </a>
+                </td>
+                <td>1</td>
+                <td>1</td>
+                <td>-</td>
+                <td>19,00%</td>
+                <td>0,00 DT</td>
+                <td class="text-right col-sm-1">0,00 DT</td>
+            </tr>
+                                     <tr class="text-center">
+                <td class="text-left">
+                <a href="https://belvedere.crm.easy-beaute.com/activity/index/edit/id/512">
+                   Minceur - pack tonification 1 mois promo                </a>
+                </td>
+                <td>14</td>
+                <td>1</td>
+                <td>-</td>
+                <td>19,00%</td>
+                <td>588,24 DT</td>
+                <td class="text-right col-sm-1">700,00 DT</td>
+            </tr>
+            
+                        
+        </table>
+        <table class="table table-striped table-bordered small">
+            <tr>
+                <th colspan="5" class="text-right col-sm-11">Total commande</th>
+                <th class="text-right col-sm-1">700,00 DT</th>
+            </tr>
+            <tr>
+                <th colspan="5" class="text-right col-sm-11">Remise globale</th>
+                <th class="text-right col-sm-1">
+                0                €</th>
+            </tr>
+            <tr>
+                <th colspan="5" class="text-right col-sm-11">Total Remise</th>
+                <th class="text-right col-sm-1">0,00 DT</th>
+            </tr>
+            <tr>
+                <th colspan="5" class="text-right col-sm-11">
+                    Total HT                    <i class="text-danger small">remisé</i>
+                </th>
+                <th class="text-right col-sm-1">588,24 DT</th>
+            </tr>
+            <tr>
+                <th colspan="5" class="text-right col-sm-11">Total Tva</th>
+                <th class="text-right col-sm-1">111,76 DT</th>
+            </tr>
+            <tr class="total">
+                <th colspan="5" class="text-right col-sm-11">
+                    Total TTC                    <i class="text-mute small">remisé</i>
+                </th>
+                <th class="text-right col-sm-1">700,00 DT</th>
+            </tr>
+        </table>
+
+        <table class="table table-striped table-bordered small">
+            <tr class="bg-pink">
+                <th colspan="6" class="text-center text-uppercase">
+                    Paiement en                     3                    fois                </th>
+            </tr>
+                                     <tr class="bg-black">
+                <th colspan="2" class="text-center col-sm-7">Règlements</th>
+                <th class="text-center col-sm-2">Type de paiement</th>
+                <th class="text-center col-sm-2">Date</th>
+                <th colspan="2" class="text-center col-sm-1">Montant</th>
+            </tr>
+                        <tr class="text-center">
+                <td colspan="2" class="small text-left">
+                    Facture 882 -
+                    Règlement n°  1                </td>
+                                 <td>Espèce </td>
+                <td>
+                                            12/11/2026                                    </td>
+                <td colspan="2" class="text-right">200,00 DT</td>
+            </tr>
+                        <tr class="text-center">
+                <td colspan="2" class="small text-left">
+                    Facture 882 -
+                    Règlement n°  2                </td>
+                                 <td>Espèce </td>
+                <td>
+                                            18/11/2026                                    </td>
+                <td colspan="2" class="text-right">200,00 DT</td>
+            </tr>
+                        <tr class="text-center">
+                <td colspan="2" class="small text-left">
+                    Facture 882 -
+                    Règlement n°  3                </td>
+                                 <td>Chèque </td>
+                <td>
+                                            16/12/2026                                    </td>
+                <td colspan="2" class="text-right">300,00 DT</td>
+            </tr>
+                                    <!-- <tr>
+                <th colspan="4" class="text-right col-sm-11"></th>
+                <th class="text-right col-sm-1"></th>
+            </tr> -->
+			<tr>
+                <th colspan="4" class="text-right text-danger col-sm-11">Total Avoir comptable</th>
+                <th colspan="1" class="text-right text-danger col-sm-1">0,00 DT</th>
+            </tr>
+            <!-- <tr>
+                <th colspan="4" class="text-right col-sm-11"></th>
+                <th colspan="1" class="text-right col-sm-1"></th>
+            </tr> -->
+            <tr>
+                <th colspan="4" class="text-right col-sm-11">Total paiement</th>
+                <th colspan="1" class="text-right col-sm-1">700,00 DT</th>
+            </tr>
+            <tr class="text-black">
+                <th colspan="4" class="text-right col-sm-11">Total règlements</th>
+                <th colspan="1" class="text-right col-sm-1">700,00 DT</th>
+            </tr>
+            <tr class="total">
+                <th colspan="4" class="text-right col-sm-11">Reste à payer</th>
+                <th colspan="1" class="text-right col-sm-1">0,00 DT</th>
+            </tr>
+        </table>
+    </div>
+	<div class="panel-footer">
+	    <div class="pull-right">
+    		      		  <a target="_blank" title="Télécharger le pdf" class="btn btn-default btn-xs" href="https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/930">
+    		      <span class="icon icon-file-pdf tips"></span>
+    		  </a>
+    		                              <a class="btn btn-warning btn-xs" href="https://belvedere.crm.easy-beaute.com/billing/refund/create/id/930">
+                    Faire un avoir / annuler la facture                </a>
+                		      		  <a class="btn btn-warning btn-xs" title="Ajouter, modifier des paiements" href="https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/930">
+              Ajouter/Modifier paiements    		  </a>
+    		                		  </div>
+		  <div class="clearfix"></div>
+	</div>
+</div>
+</div>
+    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h2 class="panel-title">Séances correspondantes à cette facture</h2>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-condensed table-bordered table-striped small">
+     <tr>
+        <th class="text-center">N°</th>
+        <th>Libéllé</th>
+        <th>Date et heure</th>
+        <th>Cabine</th>
+    </tr>
+                    <tr>
+     <td class="text-center">1</td>
+     <td>Bilan + soin  offre gratuite privilège</td>
+     <td>12/11/2026 - 11:30</td>
+     <td>4 en 1</td>
+    </tr>
+                <tr>
+     <td class="text-center">1</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>13/11/2026 - 08:45</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">2</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>16/11/2026 - 13:00</td>
+     <td>Presso</td>
+    </tr>
+                <tr>
+     <td class="text-center">3</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>18/11/2026 - 12:00</td>
+     <td>4 en 1</td>
+    </tr>
+                <tr>
+     <td class="text-center">4</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>20/11/2026 - 13:00</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">5</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>23/11/2026 - 12:00</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">6</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>25/11/2026 - 12:15</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">7</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>07/12/2026 - 12:00</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">8</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>09/12/2026 - 12:00</td>
+     <td>4 en 1</td>
+    </tr>
+                <tr>
+     <td class="text-center">9</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>11/12/2026 - 12:00</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">10</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>14/12/2026 - 11:45</td>
+     <td>Presso</td>
+    </tr>
+                <tr>
+     <td class="text-center">11</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>16/12/2026 - 12:00</td>
+     <td>4 en 1</td>
+    </tr>
+                <tr>
+     <td class="text-center">12</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>21/12/2026 - 12:00</td>
+     <td>4 en 1</td>
+    </tr>
+                <tr>
+     <td class="text-center">13</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>23/12/2026 - 12:15</td>
+     <td>Depil / radio fréquence/ cavitation</td>
+    </tr>
+                <tr>
+     <td class="text-center">14</td>
+     <td>Pack tonification 1 mois promo</td>
+     <td>06/01/2027 - 13:00</td>
+     <td>4 en 1</td>
+    </tr>
+        </table>
+            </div>
+        </div>
+                <div class="panel panel-default">
+            <div class="panel-heading">
+                <h2 class="panel-title">Bons correspondants à cette facture</h2>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-condensed table-bordered table-striped small">
+     <tr>
+        <th class="text-center">N°</th>
+        <th class="text-center">Prestation</th>
+        <th class="text-center">Montant restant</th>
+        <th class="text-center">Bénéficiaire</th>
+        <th class="text-center">Date utilisé</th>
+        <th class="text-center">Commentaire</th>
+    </tr>
+        <tr><td colspan="6">Aucun bon correpondant à cette facture</td></tr>
+    </table>
+            </div>
+        </div>
+            <div class="panel panel-default">
+    	<div class="panel-heading">
+    		<h2 class="panel-title">Historique de modification de cette facture</h2>
+    	</div>
+    	<div class="table-responsive table-scroll-y">
+            
+<table class="table table-striped table-bordered small">
+    <tr>
+        <th class="text-center col-sm-1">Soldé</th>
+        <th class="text-center col-sm-4">Modifié par</th>
+        <th class="text-center col-sm-4">Dernière modification</th>
+        <th class="text-center col-sm-3">Net à payer</th>
+        <th class="text-center col-sm-3">Action</th>
+    </tr>
+            <tr>
+                    <td class="text-center"><span title="Non" class="glyphicon glyphicon-remove-circle text-danger"></span>        </td>
+            <td>FAT Fat</td>
+            <td>12 Nov. 2026 12:25:10</td>
+                        <td class="text-right">500,00 DT</td>
+            <td class="text-center">
+                               <a title="Télécharger la facture" href="https://belvedere.crm.easy-beaute.com/billing/index/download/file/e75f7e51d6112c78dfae435405f87bcd7b86d252" class="btn btn-default btn-xs tips ">
+    <span class="glyphicon glyphicon-download"></span>
+</a>            </td>
+       </tr>
+           <tr>
+                    <td class="text-center"><span title="Non" class="glyphicon glyphicon-remove-circle text-danger"></span>        </td>
+            <td>FAT Fat</td>
+            <td>18 Nov. 2026 12:05:04</td>
+                        <td class="text-right">300,00 DT</td>
+            <td class="text-center">
+                               <a title="Télécharger la facture" href="https://belvedere.crm.easy-beaute.com/billing/index/download/file/e75f7e51d6112c78dfae435405f87bcd7b86d252" class="btn btn-default btn-xs tips ">
+    <span class="glyphicon glyphicon-download"></span>
+</a>            </td>
+       </tr>
+           <tr>
+                    <td class="text-center"><span title="Oui" class="glyphicon glyphicon-ok text-success"></span>        </td>
+            <td>FAT Fat</td>
+            <td>16 Déc. 2026 13:08:46</td>
+                        <td class="text-right">0,00 DT</td>
+            <td class="text-center">
+                               <a title="Télécharger la facture" href="https://belvedere.crm.easy-beaute.com/billing/index/download/file/e75f7e51d6112c78dfae435405f87bcd7b86d252" class="btn btn-default btn-xs tips ">
+    <span class="glyphicon glyphicon-download"></span>
+</a>            </td>
+       </tr>
+           <tr>
+                    <td class="text-center"><span title="Oui" class="glyphicon glyphicon-ok text-success"></span>        </td>
+            <td>FAT Fat</td>
+            <td>16 Déc. 2026 15:34:03</td>
+                        <td class="text-right">0,00 DT</td>
+            <td class="text-center">
+                               <a title="Télécharger la facture" href="https://belvedere.crm.easy-beaute.com/billing/index/download/file/e75f7e51d6112c78dfae435405f87bcd7b86d252" class="btn btn-default btn-xs tips ">
+    <span class="glyphicon glyphicon-download"></span>
+</a>            </td>
+       </tr>
+           </table>
+    	</div>
+    </div>
+    <div class="panel panel-default">
+    	<div class="panel-heading">
+    		<h2 class="panel-title">Historique de modification des paiements</h2>
+    	</div>
+    	<div class="table-responsive table-scroll-y">
+            <table class="table table-striped table-bordered small">
+  <thead>
+    <tr class="bg-default">
+      <th>Date</th>
+      <th>Modifier par</th>
+      <th>Mode</th>
+      <th>Ancienne donnée</th>
+      <th>Nouvelle donnée</th>
+      <th>Donnée modifié</th>
+    </tr>
+  </thead>
+  <tbody>
+                            <tr>
+        <td colspan="6">
+          <strong class="ml-20">
+            Justification :
+          </strong>
+                    Mode                 </td>
+      </tr>
+            <tr>
+        <td>16 Déc. 2026 15:33:54</td>
+        <td>Fat Fat</td>
+        <td>Chèque</td>
+        <td>
+                      Espèce                  </td>
+        <td>
+                      Chèque                  </td>
+        <td>Mode de paiement</td>
+      </tr>
+                        <tr>
+        <td colspan="6">
+          <strong class="ml-20">
+            Justification :
+          </strong>
+                    payée                </td>
+      </tr>
+            <tr>
+        <td>16 Déc. 2026 13:08:32</td>
+        <td>Fat Fat</td>
+        <td>Espèce</td>
+        <td>
+                      0,00 DT                  </td>
+        <td>
+                      300,00 DT                  </td>
+        <td>Modification d'un montant</td>
+      </tr>
+                  <tr>
+        <td>16 Déc. 2026 13:08:21</td>
+        <td>Fat Fat</td>
+        <td>Espèce</td>
+        <td>
+                    -                </td>
+        <td>
+                    Espèce                  </td>
+        <td>Ajout d'un paiement</td>
+      </tr>
+                        <tr>
+        <td colspan="6">
+          <strong class="ml-20">
+            Justification :
+          </strong>
+                    2eme avance                </td>
+      </tr>
+            <tr>
+        <td>18 Nov. 2026 12:04:52</td>
+        <td>Fat Fat</td>
+        <td>Espèce</td>
+        <td>
+                      0,00 DT                  </td>
+        <td>
+                      200,00 DT                  </td>
+        <td>Modification d'un montant</td>
+      </tr>
+                  <tr>
+        <td>18 Nov. 2026 12:04:47</td>
+        <td>Fat Fat</td>
+        <td>Espèce</td>
+        <td>
+                    -                </td>
+        <td>
+                    Espèce                  </td>
+        <td>Ajout d'un paiement</td>
+      </tr>
+            </tbody>
+</table>
+    	</div>
+    </div>
+</div>
+</div>
+</div>
+<noscript>
+  JavaScript est désactivé sur votre navigateur, l'application risque ne pas fonctionner correctement</noscript>
+</div>
+<span id="to-bottom"></span>
+<div id="tool-box" class="collapse" role="menu" aria-labelledby="tool-box-label">
+    <div class="container-fluid">
+    <h2 class="title-divider">Boite à outil</h2>
+    <div class="row">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <div class="panel panel-primary">
+              <div class="panel-heading">
+                <h3 class="panel-title">
+                  Boite à outils                </h3>
+              </div>
+              <div class="panel-body">
+
+                <h3>Rubrique Marketing</h3><br>
+                <ul><li><u><a href="https://www.rhonalpcom.fr/options/demande-creation-pub-facebook.html" target="_blank">Demande pub facebook</a></u></li></ul><br>
+                <ul><li><u><a href="https://www.rhonalpcom.fr/formulaires-sms/demande-achat-de-packs-sms.html" target="_blank">Crediter compte SMS</a></u></li></ul><br>
+
+                <h3>Rubrique Site Internet</h3><br>
+                <ul>
+                	<li><u><a href="https://www.rhonalpcom.fr/newsletter/aides-videos-site-internet-wordpress" target="_blank">Aides Site Internet</a></u></li><br>
+                                  	<li><u><a href="https://www.relooking-beaute-minceur.fr/centres-minceur/centre-relooking-alain-savary-tunis-belvedere.html" target="_blank">Visiter mon site internet</a></u></li><br>
+                                				</ul>
+                <h3>Rubrique Logiciels</h3><br>
+                <ul>
+                <li><u><a href="https://download.anydesk.com/AnyDesk.exe">Anydesk : Permet de prendre la main à distance sur votre ordinateur</a></u></li><br>
+                <li><u><a href="https://www.teamviewer.com/fr/" target="_blank">Team viewer : Permet de prendre la main à distance sur votre ordinateur</a></u></li><br>
+                <li><u><a href=" https://www.thunderbird.net/fr/" target="_blank">Thunderbird : Logiciel de Messagerie</a></u></li><br>
+                </ul>
+              </div>
+              <div class="panel-footer">
+                &nbsp;
+              </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<div id="viewbox" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="viewbox-label" aria-hidden="true">
+ <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">
+            <span aria-hidden="true">&times;</span>
+            <span class="sr-only">
+                Fermer            </span>
+        </button>
+        <h4 class="modal-title" id="viewbox-label"></h4>
+      </div>
+      <div id="viewbox-content" class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">
+            Fermer        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<nav id="nav-footer" class="navbar navbar-default navbar-fixed-bottom">
+  <div class="container-fluid">
+    <div class="navbar-header">	
+			 <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#my-footer">
+		       <span class="sr-only">Menu</span>
+		       <span class="icon-bar"></span>
+		       <span class="icon-bar"></span>
+		       <span class="icon-bar"></span>
+		    </button>	
+		</div>
+		<div id="my-footer" class="collapse navbar-collapse">
+		  <div class="row no-gutters">
+    		  <div class="col-sm-12 col-xs-12 col-md-5 col-lg-5">
+        		  <ul class="list-unstyled ps-top small support">
+    					<li>
+    					   En cas de difficulté : 
+    					   <a href="mailto:support@rhonalpcom.fr">support@rhonalpcom.fr</a>
+    					   ou 04 75 45 40 32.
+    					</li>
+    					<li>Horaires : du Lundi au jeudi de 9h à 12h et 14h00 à 17h30 - le vendredi de 8h30 à 12h.</li>
+    			  </ul>
+    		  </div>
+    		  <div class="col-sm-12 col-xs-12 col-md-7 col-lg-7">
+    		      <form class="navbar-form navbar-right">
+  <div class="btn-group">
+<a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/admin/index/clear"> 
+<span title="Nettoyer le cache" class="icon icon-wand"></span> 
+</a>
+<a id="tool-box-label" href="#tool-box" class="btn btn-pink" data-toggle="collapse" role="button" aria-controls="tool-box" aria-expanded="false">
+    <span class="icon icon-tools"></span> 
+    Boite à outils</a>
+</div>
+
+	<div class="input-group">
+		<div class="input-group-addon"><i class="glyphicon glyphicon-calendar"></i></div>
+		<input class="form-control text-center" readonly="readonly" size="10" id="swatch-date" value="23 déc. 2026">
+	</div>
+	<div class="input-group">
+		<div class="input-group-addon"><i class="glyphicon glyphicon-time"></i></div>
+		<input size="6" class="form-control text-center" readonly="readonly" id="swatch" value="">
+	</div>
+	<a href="#top" class="back-to-top" title="Remonter"> 
+		<strong class="text-up text-uppercase">Remonter</strong>	
+		<span class="glyphicon glyphicon-circle-arrow-up"></span>
+	</a>
+</form>
+    		  </div>	
+		  </div>
+		</div>
+  </div>
+</nav><script data-main="https://belvedere.crm.easy-beaute.com/js/main-built" src="https://belvedere.crm.easy-beaute.com/js/require.js"></script>
+</body>
+</html>

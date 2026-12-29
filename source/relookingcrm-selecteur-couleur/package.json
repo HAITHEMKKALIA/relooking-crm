@@ -1,0 +1,24 @@
+{
+  "name": "relooking-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Relooking CRM production application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node dev-server.js",
+    "check": "node --check server.js && node --check dev-server.js && node --check business.js && node --check business-client.js && node --check fiche-client.js && node --check client-official.js && node --check factures-reglements.js && node --check invoice-official.js && node --check quote-official.js && node --check crm-workflows.js && node --check client-views.js && node --check server-views.js && node --check ui-fixes.js && node --check permissions.js && node --check planning-payment.js && node --check planning-status.js && node --check tests/planning-payment.test.js && node --check tests/planning-status.test.js && node --check tests/planning-estimation.test.js && node --check tests/permissions.test.js && node --check cash.js && node --check client-balance.js && node --check tests/client-balance.test.js && node --check cash-rules.js && node --check cash-presentation.js && node --check tests/cash-presentation.test.js && node --check cash-ledger.js && node --check invoice-rules.js && node --check tests/invoice-rules.test.js && node --check tests/invoice-official.test.js && node --check tests/crm-workflows.test.js && node --check database/import-cash-ledger.js && node --check tests/e2e-synthetic.js && node --check tests/credit-debit.test.js && node --check tests/expense-sync.test.js && node --check database/import-managed-database.js && node --check tests/data-restore.integration.js && node --check tests/cash-schema-migration.integration.js",
+    "test:cash": "node tests/cash-ledger.test.js && node tests/credit-debit.test.js && node tests/expense-sync.test.js",
+    "import:cash": "node database/import-cash-ledger.js",
+    "test": "node tests/cash-ledger.test.js && node tests/cash-presentation.test.js && node tests/credit-debit.test.js && node tests/expense-sync.test.js && node tests/invoice-rules.test.js && node tests/invoice-official.test.js && node tests/client-balance.test.js && node tests/crm-workflows.test.js && node tests/planning-payment.test.js && node tests/planning-status.test.js && node tests/permissions.test.js && node tests/planning-estimation.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^4.22.3",
+    "mysql2": "^3.26.6"
+  },
+  "packageManager": "npm@10.9.9"
+}

@@ -1,20 +1,29 @@
-# Ne publier que l'application frontend actuelle et ses scripts de construction.
-/*
-!.gitignore
-!deployment/
-deployment/*
-!deployment/frontend/
-!deployment/build_frontend.py
-!deployment/build_frontend_bundle.py
-!deployment/package_frontend.py
+# Artefacts de travail et preuves de test volumineuses.
+.agents/
+qa/
+analysis-sql/
+incoming/
+reference/
+verification/
+dist/
+*.zip
 
-# Exclure les archives, dépendances, secrets et données locales.
-deployment/frontend/*.zip
+# Dépendances et fichiers locaux régénérables.
 **/node_modules/
+**/.vercel/
+**/.screenshots/
+**/.trae-html-share-packages/
+**/.DS_Store
+
+# Secrets, sessions et clés — ne jamais publier.
 **/.env
 **/.env.*
 **/*.pem
 **/*.key
-**/*.log
+**/id_rsa*
+**/*credentials*
 **/.tmp-*
-**/.DS_Store
+**/.runtime-*
+**/*.log
+
+# Les sources, la base SQL, les exports et les scripts de déploiement sont inclus.

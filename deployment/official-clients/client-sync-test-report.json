@@ -1,0 +1,72 @@
+{
+  "marker": "TEST-CLIENT-SYNC-20261223T212230516044Z",
+  "steps": [
+    {
+      "name": "anonymous_import_rejected",
+      "status": 401
+    },
+    {
+      "name": "cors_preflight_verified",
+      "status": 204
+    },
+    {
+      "name": "stable_client_pagination_verified",
+      "count": 1067
+    },
+    {
+      "name": "client_created",
+      "payload": {
+        "ok": true,
+        "received": 1,
+        "created": 1,
+        "updated": 0,
+        "invoiceLinks": 0,
+        "totalOfficialClients": 1
+      }
+    },
+    {
+      "name": "client_import_idempotent",
+      "payload": {
+        "ok": true,
+        "received": 1,
+        "created": 0,
+        "updated": 1,
+        "invoiceLinks": 0,
+        "totalOfficialClients": 1
+      }
+    },
+    {
+      "name": "client_read_back",
+      "id": 120003
+    },
+    {
+      "name": "appointment_2_of_20_verified"
+    },
+    {
+      "name": "appointment_nc_of_20_verified"
+    },
+    {
+      "name": "unknown_official_client_rejected_and_rolled_back"
+    },
+    {
+      "name": "cleanup",
+      "status": 200,
+      "response": {
+        "ok": true,
+        "marker": "TEST-CLIENT-SYNC-20261223T212230516044Z",
+        "deletedClients": 1,
+        "deletedAppointments": 1,
+        "markerCleared": true
+      }
+    },
+    {
+      "name": "cleanup_verified"
+    },
+    {
+      "name": "cash_baseline_verified",
+      "unchanged": true
+    }
+  ],
+  "cleaned": true,
+  "cashReturnedToBaseline": true
+}

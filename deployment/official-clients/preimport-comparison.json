@@ -1,0 +1,248 @@
+{
+  "officialClients": 1060,
+  "devActiveClientsBefore": 1067,
+  "clientMatches": {
+    "legacySourceRef": 1058,
+    "matchExistingId": 1,
+    "matchExistingIdSharedInvoice": 1
+  },
+  "sharedInvoiceMatches": [
+    {
+      "officialUid": 1166,
+      "clientId": 60002,
+      "invoiceOfficialUids": [
+        949
+      ]
+    }
+  ],
+  "newOfficialClientUids": [],
+  "officialAppointments": 12014,
+  "devAppointmentsBefore": 11983,
+  "appointmentsMatchedByLegacyRef": 11935,
+  "appointmentsMatchedByOfficialId": 6,
+  "appointmentsToInsert": 73,
+  "appointmentInvoiceLinks": 10690,
+  "activeClientInvoiceLinks": 855,
+  "uniqueActiveClientInvoiceLinks": 855,
+  "clientInvoiceLinks": 869,
+  "uniqueClientInvoiceLinks": 869,
+  "invoiceUidsOutsideActiveOrderTabs": [
+    8,
+    76,
+    77,
+    290,
+    301,
+    549,
+    550,
+    551,
+    579,
+    620,
+    748,
+    775,
+    940,
+    941
+  ],
+  "verifiedActiveAliasLinks": [
+    {
+      "invoiceOfficialUid": 76,
+      "fromClientOfficialUid": 158,
+      "toClientOfficialUid": 161
+    },
+    {
+      "invoiceOfficialUid": 77,
+      "fromClientOfficialUid": 158,
+      "toClientOfficialUid": 161
+    },
+    {
+      "invoiceOfficialUid": 549,
+      "fromClientOfficialUid": 672,
+      "toClientOfficialUid": 682
+    },
+    {
+      "invoiceOfficialUid": 550,
+      "fromClientOfficialUid": 672,
+      "toClientOfficialUid": 682
+    },
+    {
+      "invoiceOfficialUid": 551,
+      "fromClientOfficialUid": 672,
+      "toClientOfficialUid": 682
+    }
+  ],
+  "preservedOfficialArchiveLinks": [
+    {
+      "invoiceOfficialUid": 8,
+      "clientOfficialUid": 39,
+      "clientId": 90007
+    },
+    {
+      "invoiceOfficialUid": 290,
+      "clientOfficialUid": 368,
+      "clientId": 90006
+    },
+    {
+      "invoiceOfficialUid": 301,
+      "clientOfficialUid": 368,
+      "clientId": 90006
+    },
+    {
+      "invoiceOfficialUid": 579,
+      "clientOfficialUid": 728,
+      "clientId": 90005
+    },
+    {
+      "invoiceOfficialUid": 620,
+      "clientOfficialUid": 775,
+      "clientId": 90004
+    },
+    {
+      "invoiceOfficialUid": 748,
+      "clientOfficialUid": 962,
+      "clientId": 90003
+    },
+    {
+      "invoiceOfficialUid": 775,
+      "clientOfficialUid": 996,
+      "clientId": 90002
+    },
+    {
+      "invoiceOfficialUid": 940,
+      "clientOfficialUid": 1160,
+      "clientId": 90001
+    },
+    {
+      "invoiceOfficialUid": 941,
+      "clientOfficialUid": 1160,
+      "clientId": 90001
+    }
+  ],
+  "normalizedInvoices": 869,
+  "invoiceUidsMissingClientOrderLink": [],
+  "exchanges": 44,
+  "clientsWithFollowup": 1057,
+  "cashSummaryBefore": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "abessControl": {
+    "officialUid": 794,
+    "legacySourceRef": "CL:8",
+    "matchExistingId": null,
+    "kind": "Client",
+    "civility": "Mme",
+    "lastName": "ABESS",
+    "firstName": "Emna",
+    "email": "",
+    "phone": "",
+    "mobile": "53766737",
+    "mobileCountryCode": "216",
+    "mobileTerritory": {
+      "id": "TN",
+      "label": "Tunisie"
+    },
+    "otherPhone": "",
+    "origin": {
+      "id": "13",
+      "label": "Facebook"
+    },
+    "address": "",
+    "postalCode": "",
+    "city": "",
+    "country": "TUNISIE",
+    "ageRange": {
+      "id": "0",
+      "label": "Non définit"
+    },
+    "birthday": "",
+    "reliability": {
+      "value": "0",
+      "label": ""
+    },
+    "vaccination": {
+      "value": "0",
+      "label": ""
+    },
+    "satisfaction": 0,
+    "accountingCode": "",
+    "constraint": "",
+    "loyaltyPoints": 0.0,
+    "employee": {
+      "id": "0",
+      "label": "-- Sélectionner l'employé en charge du client --"
+    },
+    "comments": "",
+    "smsAccepted": true,
+    "newsletterAccepted": true,
+    "totalRevenueCollected": 2780.0,
+    "exchanges": [],
+    "followup": {
+      "id": "729",
+      "age": {
+        "id": "36",
+        "label": "36 ans"
+      },
+      "height": {
+        "id": "172",
+        "label": "172"
+      },
+      "activity": {
+        "id": "Travail debout",
+        "label": "Travail debout"
+      },
+      "wish": {
+        "id": "- 3 mois",
+        "label": "En moins de 3 mois"
+      },
+      "size": {
+        "id": "- 1 taille",
+        "label": "- 1 taille"
+      },
+      "weight": {
+        "id": "- 5 Kg",
+        "label": "- 5 Kg"
+      },
+      "shape": {
+        "id": "Les 2",
+        "label": "Les 2"
+      },
+      "skin": {
+        "id": "Cellulite",
+        "label": "Cellulite"
+      }
+    },
+    "statistics": {
+      "title": "Statistiques 2026",
+      "items": [
+        {
+          "label": "Nombre de produits achetés",
+          "value": "0"
+        },
+        {
+          "label": "Nombre de RDV effectués",
+          "value": "18"
+        },
+        {
+          "label": "Dernière visite",
+          "value": "11/05/2026"
+        },
+        {
+          "label": "Chiffre d'affaire encaissé 2026",
+          "value": "850,00 DT"
+        },
+        {
+          "label": "Chiffre d'affaire total encaissé",
+          "value": "2 780,00 DT"
+        }
+      ]
+    },
+    "invoiceOfficialUids": [
+      841,
+      640,
+      614
+    ]
+  },
+  "abessAppointmentCount": 75
+}

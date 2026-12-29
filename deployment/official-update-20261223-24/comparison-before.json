@@ -1,0 +1,66 @@
+{
+  "officialCount": 13,
+  "devCount": 14,
+  "missing": [],
+  "different": [
+    {
+      "officialEventId": 13902,
+      "differences": [
+        {
+          "field": "startsAt",
+          "official": "2026-12-24 13:15",
+          "dev": "2026-12-24 13:00"
+        },
+        {
+          "field": "endsAt",
+          "official": "2026-12-24 14:15",
+          "dev": "2026-12-24 14:00"
+        },
+        {
+          "field": "room",
+          "official": "4 en 1",
+          "dev": "Presso"
+        }
+      ]
+    },
+    {
+      "officialEventId": 13941,
+      "differences": [
+        {
+          "field": "sessionTotal",
+          "official": null,
+          "dev": 20
+        }
+      ]
+    }
+  ],
+  "same": [
+    13950,
+    13931,
+    13952,
+    13900,
+    13907,
+    13918,
+    13951,
+    13953,
+    13921,
+    13928,
+    13958
+  ],
+  "localOnly": [
+    13939
+  ],
+  "invoiceOfficialUids": [
+    905,
+    907,
+    909,
+    912,
+    929,
+    930,
+    935,
+    937,
+    938,
+    949,
+    950
+  ]
+}

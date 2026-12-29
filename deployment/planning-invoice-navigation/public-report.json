@@ -1,0 +1,124 @@
+{
+  "appUrl": "https://sfwoy3gc7xxme.kimi.page/app.html#pj",
+  "marker": "TEST-CLIENT-SYNC-EURO-20261225173855158",
+  "checks": [
+    {
+      "name": "Le rendez-vous sans facture démarre avec € rouge",
+      "passed": true,
+      "detail": "red"
+    },
+    {
+      "name": "Rouge ouvre Facturer avec le bon client et la prestation",
+      "passed": true,
+      "detail": {
+        "client": "TEST-CLIENT-SYNC-EURO-20261225173855158 Synthétique",
+        "clientId": "210010",
+        "lines": [
+          "1",
+          "0",
+          "1"
+        ],
+        "employee": "FAT Fat"
+      }
+    },
+    {
+      "name": "La prestation du rendez-vous est présente dans la nouvelle facture",
+      "passed": true
+    },
+    {
+      "name": "Une référence de facture réelle est créée",
+      "passed": true,
+      "detail": "903"
+    },
+    {
+      "name": "La facture et son avance sont persistées sur le serveur",
+      "passed": true,
+      "detail": {
+        "id": 210008,
+        "total": "61.000",
+        "paid": "40.000"
+      }
+    },
+    {
+      "name": "Le rendez-vous conserve Oui et le numéro après création",
+      "passed": true,
+      "detail": {
+        "client": "TEST-CLIENT-SYNC-EURO-20261225173855158 Synthétique",
+        "type": "Rendez-vous",
+        "pt": "Minceur",
+        "presta": "Presso séance isolée",
+        "fac": "Oui",
+        "facn": "903",
+        "ent": false,
+        "mail": "Non"
+      }
+    },
+    {
+      "name": "La facture avec avance fait passer € à orange",
+      "passed": true,
+      "detail": "orange"
+    },
+    {
+      "name": "Orange ouvre la bonne facture en modification",
+      "passed": true
+    },
+    {
+      "name": "Le même comportement orange fonctionne pour les rendez-vous historiques",
+      "passed": true
+    },
+    {
+      "name": "Le paiement total est persisté",
+      "passed": true,
+      "detail": {
+        "paid": "61.000",
+        "total": "61.000",
+        "status": "paid"
+      }
+    },
+    {
+      "name": "La totalité payée fait passer € au vert",
+      "passed": true,
+      "detail": "green"
+    },
+    {
+      "name": "Vert ouvre la consultation de la facture soldée",
+      "passed": true
+    },
+    {
+      "name": "La consultation contient la prestation et le rendez-vous lié",
+      "passed": true,
+      "detail": {
+        "text": "SÉANCES CORRESPONDANTES À CETTE FACTURE\nN°\tLibellé\tDate et heure\tCabine\n1\tPresso séance isolée\t26/12/2026 08:00\tPresso",
+        "linked": [
+          {
+            "date": "2026-12-26",
+            "start": 480,
+            "presta": "Presso séance isolée",
+            "status": "planned",
+            "facn": "903"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Orange sans numéro ouvre une nouvelle facture préremplie",
+      "passed": true
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "httpErrors": [],
+  "cleaned": true,
+  "ok": true,
+  "cleanupDetails": {
+    "remainingAppointments": [],
+    "remainingInvoices": [],
+    "remainingActiveClients": [],
+    "cashReturnedToBaseline": true
+  },
+  "finalChecks": {
+    "noExceptions": true,
+    "noConsoleErrors": true,
+    "noHttpErrors": true
+  }
+}

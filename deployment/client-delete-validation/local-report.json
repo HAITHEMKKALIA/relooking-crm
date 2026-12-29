@@ -1,0 +1,68 @@
+{
+  "appUrl": "http://127.0.0.1:7113/app.html#cli",
+  "marker": "TEST-CLIENT-SYNC-DELETE-UI-20261225221344976",
+  "checks": [
+    {
+      "name": "La confirmation nomme le client et précise la conservation de l’historique",
+      "passed": true
+    },
+    {
+      "name": "Refuser la confirmation ne supprime pas la fiche",
+      "passed": true
+    },
+    {
+      "name": "Le bouton de la fiche supprime côté serveur et revient à la liste",
+      "passed": true,
+      "detail": {
+        "id": 4240010
+      }
+    },
+    {
+      "name": "Le bouton Supprimer du menu + fonctionne",
+      "passed": true,
+      "detail": {
+        "id": 4240011
+      }
+    },
+    {
+      "name": "Les deux lignes ont disparu de la liste affichée",
+      "passed": true
+    },
+    {
+      "name": "Une fiche ancienne supprimée reste masquée après rechargement",
+      "passed": true
+    },
+    {
+      "name": "Le masquage de test est retiré sans toucher à la fiche réelle",
+      "passed": true
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur console",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune ressource ou requête en erreur HTTP",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "httpErrors": [],
+  "deleteResponses": [],
+  "cleaned": true,
+  "ok": true,
+  "cleanup": {
+    "ok": true,
+    "marker": "TEST-CLIENT-SYNC-DELETE-UI-20261225221344976",
+    "deletedClients": 2,
+    "deletedAppointments": 0,
+    "markerCleared": true
+  }
+}

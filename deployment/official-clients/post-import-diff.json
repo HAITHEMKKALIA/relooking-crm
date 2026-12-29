@@ -1,0 +1,58 @@
+{
+  "expectedClients": 1060,
+  "actualOfficialClientRows": 1060,
+  "expectedAppointments": 12014,
+  "actualOfficialAppointmentRows": 12014,
+  "expectedInvoices": 869,
+  "actualInvoices": 869,
+  "expectedTotalClients": 1067,
+  "actualTotalClients": 1067,
+  "expectedTotalAppointments": 12056,
+  "actualTotalAppointments": 12056,
+  "missingClients": [],
+  "duplicateClientUids": [],
+  "differentClients": 0,
+  "unexpectedClientUids": [],
+  "missingLegacySourceRefs": [],
+  "duplicateLegacySourceRefs": [],
+  "missingAppointments": [],
+  "duplicateAppointmentUids": [],
+  "differentAppointments": 0,
+  "unexpectedAppointmentUids": [],
+  "differentInvoiceClientLinks": [],
+  "samples": {
+    "clients": [],
+    "appointments": []
+  },
+  "fieldDifferenceCounts": {},
+  "cashUnchanged": true,
+  "cashBefore": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashAfter": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "appointmentInvoiceLinks": 10690,
+  "ncSessionCounters": 2478,
+  "testMarkersRemaining": [],
+  "testAppointmentMarkersRemaining": [],
+  "abess": [
+    {
+      "id": 8,
+      "appointments": 75,
+      "invoices": 3
+    }
+  ],
+  "abessControlPassed": true,
+  "homonymControlPassed": true,
+  "reconciliationControlsPassed": true,
+  "generatedAt": "2026-12-23T21:36:49.760339+00:00"
+}

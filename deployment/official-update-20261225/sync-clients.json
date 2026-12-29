@@ -1,0 +1,346 @@
+{
+  "count": 3,
+  "clients": [
+    {
+      "officialUid": 1167,
+      "legacySourceRef": null,
+      "matchExistingId": null,
+      "kind": "Client",
+      "civility": "Mr",
+      "lastName": "KALIA",
+      "firstName": "Haithem",
+      "email": "",
+      "phone": "54372272",
+      "mobile": "",
+      "mobileCountryCode": "216",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "otherPhone": "",
+      "origin": {
+        "id": "27",
+        "label": "connaissance"
+      },
+      "address": "Kram",
+      "postalCode": "2015",
+      "city": "",
+      "country": "TUNISIE",
+      "ageRange": {
+        "id": "2",
+        "label": "30 à 39 ans"
+      },
+      "birthday": "06/01/1988",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": 0,
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": 0.0,
+      "employee": {
+        "id": "3",
+        "label": "FAT Fat"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 0.0,
+      "exchanges": [],
+      "followup": {
+        "id": "1102",
+        "age": {
+          "id": "38",
+          "label": "38 ans"
+        },
+        "height": {
+          "id": "178",
+          "label": "178"
+        },
+        "activity": {
+          "id": "Travail assis",
+          "label": "Travail assis"
+        },
+        "wish": {
+          "id": "- 3 mois",
+          "label": "En moins de 3 mois"
+        },
+        "size": {
+          "id": "- 2 tailles",
+          "label": "- 2 tailles"
+        },
+        "weight": {
+          "id": "- 15 Kg",
+          "label": "- 15 Kg"
+        },
+        "shape": {
+          "id": "Bas du Corps",
+          "label": "Bas du corps"
+        },
+        "skin": {
+          "id": "Volume",
+          "label": "Volume"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "Pas de visite"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoiceOfficialUids": []
+    },
+    {
+      "officialUid": 1168,
+      "legacySourceRef": null,
+      "matchExistingId": null,
+      "kind": "Client",
+      "civility": "Mme",
+      "lastName": "ABED ELHAK",
+      "firstName": "Maryem",
+      "email": "",
+      "phone": "",
+      "mobile": "",
+      "mobileCountryCode": "216",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "otherPhone": "",
+      "origin": {
+        "id": "2",
+        "label": "Passager"
+      },
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": 0,
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": 0.0,
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 160.0,
+      "exchanges": [],
+      "followup": {
+        "id": "1103",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "2"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "25/12/2026"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "160,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "160,00 DT"
+          }
+        ]
+      },
+      "invoiceOfficialUids": [
+        951
+      ]
+    },
+    {
+      "officialUid": 1169,
+      "legacySourceRef": null,
+      "matchExistingId": null,
+      "kind": "Client",
+      "civility": "Mme",
+      "lastName": "BOU ZIDEN",
+      "firstName": "Aicha",
+      "email": "",
+      "phone": "",
+      "mobile": "94332002",
+      "mobileCountryCode": "216",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "otherPhone": "",
+      "origin": {
+        "id": "2",
+        "label": "Passager"
+      },
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": 0,
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": 0.0,
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 0.0,
+      "exchanges": [],
+      "followup": {
+        "id": "1104",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "Pas de visite"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoiceOfficialUids": []
+    }
+  ]
+}

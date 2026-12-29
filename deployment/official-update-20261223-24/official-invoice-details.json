@@ -1,0 +1,3632 @@
+{
+  "count": 11,
+  "details": [
+    {
+      "uid": 905,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - Cure Minceur 3 taille 15 Kg",
+          "25",
+          "1",
+          "460,00 DT",
+          "19,00%",
+          "1 647,06 DT",
+          "1 500,00 DT"
+        ],
+        [
+          "Minceur - 10 séances offertes",
+          "10",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "460,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,50 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 857 - Règlement n° 1",
+          "Espèce",
+          "15/09/2026",
+          "500,00 DT"
+        ],
+        [
+          "Facture 857 - Règlement n° 2",
+          "Espèce",
+          "26/09/2026",
+          "400,00 DT"
+        ],
+        [
+          "Facture 857 - Règlement n° 3",
+          "Espèce",
+          "13/10/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 857 - Règlement n° 4",
+          "Espèce",
+          "29/10/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 857 - Règlement n° 5",
+          "Espèce",
+          "10/11/2026",
+          "100,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "1 500,00 DT"
+        ],
+        [
+          "Total règlements",
+          "1 500,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "15/09/2026 - 11:45",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Cure minceur 3 taille 15 kg",
+          "15/09/2026 - 12:45",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Cure minceur 3 taille 15 kg",
+          "16/09/2026 - 14:00",
+          "Cryo + bilan"
+        ],
+        [
+          "3",
+          "Cure minceur 3 taille 15 kg",
+          "17/09/2026 - 10:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "4",
+          "Cure minceur 3 taille 15 kg",
+          "17/09/2026 - 11:30",
+          "4 en 1"
+        ],
+        [
+          "5",
+          "Cure minceur 3 taille 15 kg",
+          "18/09/2026 - 11:00",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "Cure minceur 3 taille 15 kg",
+          "19/09/2026 - 09:45",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "7",
+          "Cure minceur 3 taille 15 kg",
+          "19/09/2026 - 10:45",
+          "Presso"
+        ],
+        [
+          "8",
+          "Cure minceur 3 taille 15 kg",
+          "22/09/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "9",
+          "Cure minceur 3 taille 15 kg",
+          "22/09/2026 - 17:30",
+          "Presso"
+        ],
+        [
+          "10",
+          "Cure minceur 3 taille 15 kg",
+          "26/09/2026 - 11:15",
+          "4 en 1"
+        ],
+        [
+          "11",
+          "Cure minceur 3 taille 15 kg",
+          "28/09/2026 - 16:30",
+          "4 en 1"
+        ],
+        [
+          "12",
+          "Cure minceur 3 taille 15 kg",
+          "28/09/2026 - 17:30",
+          "Presso"
+        ],
+        [
+          "13",
+          "Cure minceur 3 taille 15 kg",
+          "01/10/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "14",
+          "Cure minceur 3 taille 15 kg",
+          "03/10/2026 - 10:30",
+          "4 en 1"
+        ],
+        [
+          "15",
+          "Cure minceur 3 taille 15 kg",
+          "03/10/2026 - 11:30",
+          "Presso"
+        ],
+        [
+          "16",
+          "Cure minceur 3 taille 15 kg",
+          "10/10/2026 - 11:15",
+          "4 en 1"
+        ],
+        [
+          "17",
+          "Cure minceur 3 taille 15 kg",
+          "10/10/2026 - 12:15",
+          "Presso"
+        ],
+        [
+          "18",
+          "Cure minceur 3 taille 15 kg",
+          "13/10/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "19",
+          "Cure minceur 3 taille 15 kg",
+          "16/10/2026 - 16:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "20",
+          "Cure minceur 3 taille 15 kg",
+          "19/10/2026 - 16:30",
+          "Cryo + bilan"
+        ],
+        [
+          "21",
+          "Cure minceur 3 taille 15 kg",
+          "20/10/2026 - 15:30",
+          "4 en 1"
+        ],
+        [
+          "22",
+          "Cure minceur 3 taille 15 kg",
+          "27/10/2026 - 16:30",
+          "Presso"
+        ],
+        [
+          "23",
+          "Cure minceur 3 taille 15 kg",
+          "30/10/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "24",
+          "Cure minceur 3 taille 15 kg",
+          "10/11/2026 - 16:15",
+          "Cryo + bilan"
+        ],
+        [
+          "25",
+          "Cure minceur 3 taille 15 kg",
+          "11/11/2026 - 16:30",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "10 séances offertes",
+          "13/11/2026 - 16:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "10 séances offertes",
+          "17/11/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "3",
+          "10 séances offertes",
+          "18/11/2026 - 16:45",
+          "Presso"
+        ],
+        [
+          "4",
+          "10 séances offertes",
+          "27/11/2026 - 15:30",
+          "Cryo + bilan"
+        ],
+        [
+          "5",
+          "10 séances offertes",
+          "01/12/2026 - 16:30",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "10 séances offertes",
+          "02/12/2026 - 16:30",
+          "Cryo + bilan"
+        ],
+        [
+          "7",
+          "10 séances offertes",
+          "16/12/2026 - 15:30",
+          "4 en 1"
+        ],
+        [
+          "8",
+          "10 séances offertes",
+          "18/12/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "9",
+          "10 séances offertes",
+          "23/12/2026 - 16:15",
+          "Presso"
+        ],
+        [
+          "10",
+          "10 séances offertes",
+          "25/12/2026 - 09:30",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "15 Sept. 2026 14:56:43",
+          "1 000,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "26 Sept. 2026 13:53:31",
+          "600,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "13 Oct. 2026 18:18:56",
+          "300,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "29 Oct. 2026 16:47:41",
+          "100,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "JENDOUBI Raoua",
+          "10 Nov. 2026 16:28:26",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "10 Nov. 2026 16:28:17",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "100,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "10 Nov. 2026 16:28:08",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "29 Oct. 2026 16:47:33",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "13 Oct. 2026 18:18:38",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "26 Sept. 2026 13:53:26",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "400,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "26 Sept. 2026 13:53:18",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 907,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - cure minceur 4 tailles 20 kg",
+          "35",
+          "1",
+          "500,00 DT",
+          "19,00%",
+          "2 016,81 DT",
+          "1 900,00 DT"
+        ],
+        [
+          "Minceur - 10 séances offertes",
+          "10",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - 2 séances offertes",
+          "2",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "2 400,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "500,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 596,64 DT"
+        ],
+        [
+          "Total Tva",
+          "303,36 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 900,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 859 - Règlement n° 1",
+          "Espèce",
+          "16/09/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 859 - Règlement n° 2",
+          "Espèce",
+          "24/09/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 859 - Règlement n° 3",
+          "Espèce",
+          "12/10/2026",
+          "400,00 DT"
+        ],
+        [
+          "Facture 859 - Règlement n° 4",
+          "Espèce",
+          "29/10/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 859 - Règlement n° 5",
+          "Espèce",
+          "17/11/2026",
+          "150,00 DT"
+        ],
+        [
+          "Facture 859 - Règlement n° 6",
+          "Espèce",
+          "23/11/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 859 - Règlement n° 7",
+          "Espèce",
+          "10/12/2026",
+          "100,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "1 550,00 DT"
+        ],
+        [
+          "Total règlements",
+          "1 550,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "350,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Cure minceur 4 tailles 20 kg",
+          "24/09/2026 - 12:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Cure minceur 4 tailles 20 kg",
+          "25/09/2026 - 14:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "3",
+          "Cure minceur 4 tailles 20 kg",
+          "25/09/2026 - 15:30",
+          "Presso"
+        ],
+        [
+          "4",
+          "Cure minceur 4 tailles 20 kg",
+          "28/09/2026 - 13:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "5",
+          "Cure minceur 4 tailles 20 kg",
+          "28/09/2026 - 14:30",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "Cure minceur 4 tailles 20 kg",
+          "30/09/2026 - 13:45",
+          "4 en 1"
+        ],
+        [
+          "7",
+          "Cure minceur 4 tailles 20 kg",
+          "30/09/2026 - 14:45",
+          "Presso"
+        ],
+        [
+          "8",
+          "Cure minceur 4 tailles 20 kg",
+          "01/10/2026 - 14:00",
+          "Presso"
+        ],
+        [
+          "9",
+          "Cure minceur 4 tailles 20 kg",
+          "01/10/2026 - 15:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "10",
+          "Cure minceur 4 tailles 20 kg",
+          "02/10/2026 - 13:00",
+          "4 en 1"
+        ],
+        [
+          "11",
+          "Cure minceur 4 tailles 20 kg",
+          "02/10/2026 - 14:00",
+          "Presso"
+        ],
+        [
+          "12",
+          "Cure minceur 4 tailles 20 kg",
+          "05/10/2026 - 13:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "13",
+          "Cure minceur 4 tailles 20 kg",
+          "05/10/2026 - 14:30",
+          "Presso"
+        ],
+        [
+          "14",
+          "Cure minceur 4 tailles 20 kg",
+          "08/10/2026 - 13:30",
+          "4 en 1"
+        ],
+        [
+          "15",
+          "Cure minceur 4 tailles 20 kg",
+          "12/10/2026 - 14:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "16",
+          "Cure minceur 4 tailles 20 kg",
+          "27/10/2026 - 11:00",
+          "Presso"
+        ],
+        [
+          "17",
+          "Cure minceur 4 tailles 20 kg",
+          "28/10/2026 - 12:30",
+          "4 en 1"
+        ],
+        [
+          "18",
+          "Cure minceur 4 tailles 20 kg",
+          "29/10/2026 - 12:30",
+          "Cryo + bilan"
+        ],
+        [
+          "19",
+          "Cure minceur 4 tailles 20 kg",
+          "03/11/2026 - 13:15",
+          "Cryo + bilan"
+        ],
+        [
+          "20",
+          "Cure minceur 4 tailles 20 kg",
+          "04/11/2026 - 13:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "21",
+          "Cure minceur 4 tailles 20 kg",
+          "06/11/2026 - 13:00",
+          "Cryo + bilan"
+        ],
+        [
+          "22",
+          "Cure minceur 4 tailles 20 kg",
+          "10/11/2026 - 13:00",
+          "4 en 1"
+        ],
+        [
+          "23",
+          "Cure minceur 4 tailles 20 kg",
+          "11/11/2026 - 12:15",
+          "4 en 1"
+        ],
+        [
+          "24",
+          "Cure minceur 4 tailles 20 kg",
+          "13/11/2026 - 12:30",
+          "Presso"
+        ],
+        [
+          "25",
+          "Cure minceur 4 tailles 20 kg",
+          "17/11/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "26",
+          "Cure minceur 4 tailles 20 kg",
+          "18/11/2026 - 13:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "27",
+          "Cure minceur 4 tailles 20 kg",
+          "23/11/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "28",
+          "Cure minceur 4 tailles 20 kg",
+          "26/11/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "29",
+          "Cure minceur 4 tailles 20 kg",
+          "10/12/2026 - 13:45",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "30",
+          "Cure minceur 4 tailles 20 kg",
+          "16/12/2026 - 13:15",
+          "4 en 1"
+        ],
+        [
+          "31",
+          "Cure minceur 4 tailles 20 kg",
+          "24/12/2026 - 13:15",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "16 Sept. 2026 16:52:35",
+          "1 700,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "24 Sept. 2026 15:35:20",
+          "1 500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "12 Oct. 2026 16:26:36",
+          "1 100,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "29 Oct. 2026 13:42:29",
+          "900,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "17 Nov. 2026 13:16:43",
+          "750,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "23 Nov. 2026 13:17:23",
+          "450,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "10 Déc. 2026 14:47:22",
+          "350,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "10 Déc. 2026 14:47:12",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "100,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "10 Déc. 2026 14:47:01",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avnave"
+        ],
+        [
+          "23 Nov. 2026 13:17:16",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "23 Nov. 2026 13:17:03",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "17 Nov. 2026 13:16:34",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "150,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "29 Oct. 2026 13:42:06",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "12 Oct. 2026 16:26:30",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "400,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "12 Oct. 2026 16:26:21",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : 2eme avance"
+        ],
+        [
+          "24 Sept. 2026 15:35:09",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "24 Sept. 2026 15:35:02",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 909,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "16,67%",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - 10 séances offertes",
+          "10",
+          "1",
+          "16,67%",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - 2 séances offertes",
+          "2",
+          "1",
+          "16,67%",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - cure minceur 4 tailles 20 kg",
+          "35",
+          "1",
+          "16,67%",
+          "19,00%",
+          "2 016,81 DT",
+          "1 999,99 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "2 400,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "400,01 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 680,67 DT"
+        ],
+        [
+          "Total Tva",
+          "319,33 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 999,99 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 861 - Règlement n° 1",
+          "Espèce",
+          "19/09/2026",
+          "100,00 DT"
+        ],
+        [
+          "Facture 861 - Règlement n° 2",
+          "Espèce",
+          "21/09/2026",
+          "500,00 DT"
+        ],
+        [
+          "Facture 861 - Règlement n° 3",
+          "Espèce",
+          "19/10/2026",
+          "500,00 DT"
+        ],
+        [
+          "Facture 861 - Règlement n° 4",
+          "Espèce",
+          "14/11/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 861 - Règlement n° 5",
+          "Espèce",
+          "04/12/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 861 - Règlement n° 6",
+          "Espèce",
+          "14/12/2026",
+          "299,99 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "1 999,99 DT"
+        ],
+        [
+          "Total règlements",
+          "1 999,99 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "19/09/2026 - 10:00",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "10 séances offertes",
+          "14/12/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "10 séances offertes",
+          "16/12/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "3",
+          "10 séances offertes",
+          "19/12/2026 - 12:00",
+          "Cryo + bilan"
+        ],
+        [
+          "5",
+          "10 séances offertes",
+          "23/12/2026 - 11:00",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "10 séances offertes",
+          "21/12/2026 - 14:15",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "10 séances offertes",
+          "25/12/2026 - 10:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "1",
+          "Cure minceur 4 tailles 20 kg",
+          "21/09/2026 - 16:45",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Cure minceur 4 tailles 20 kg",
+          "23/09/2026 - 17:00",
+          "Presso"
+        ],
+        [
+          "3",
+          "Cure minceur 4 tailles 20 kg",
+          "25/09/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "4",
+          "Cure minceur 4 tailles 20 kg",
+          "28/09/2026 - 16:45",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "5",
+          "Cure minceur 4 tailles 20 kg",
+          "30/09/2026 - 16:30",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "Cure minceur 4 tailles 20 kg",
+          "03/10/2026 - 10:00",
+          "Presso"
+        ],
+        [
+          "7",
+          "Cure minceur 4 tailles 20 kg",
+          "05/10/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "8",
+          "Cure minceur 4 tailles 20 kg",
+          "07/10/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "9",
+          "Cure minceur 4 tailles 20 kg",
+          "09/10/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "10",
+          "Cure minceur 4 tailles 20 kg",
+          "16/10/2026 - 13:30",
+          "4 en 1"
+        ],
+        [
+          "11",
+          "Cure minceur 4 tailles 20 kg",
+          "19/10/2026 - 16:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "12",
+          "Cure minceur 4 tailles 20 kg",
+          "21/10/2026 - 16:45",
+          "4 en 1"
+        ],
+        [
+          "13",
+          "Cure minceur 4 tailles 20 kg",
+          "24/10/2026 - 11:00",
+          "4 en 1"
+        ],
+        [
+          "14",
+          "Cure minceur 4 tailles 20 kg",
+          "27/10/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "15",
+          "Cure minceur 4 tailles 20 kg",
+          "29/10/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "16",
+          "Cure minceur 4 tailles 20 kg",
+          "31/10/2026 - 10:30",
+          "Cryo + bilan"
+        ],
+        [
+          "17",
+          "Cure minceur 4 tailles 20 kg",
+          "02/11/2026 - 17:45",
+          "4 en 1"
+        ],
+        [
+          "18",
+          "Cure minceur 4 tailles 20 kg",
+          "04/11/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "19",
+          "Cure minceur 4 tailles 20 kg",
+          "07/11/2026 - 09:00",
+          "4 en 1"
+        ],
+        [
+          "20",
+          "Cure minceur 4 tailles 20 kg",
+          "07/11/2026 - 10:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "21",
+          "Cure minceur 4 tailles 20 kg",
+          "09/11/2026 - 17:30",
+          "Cryo + bilan"
+        ],
+        [
+          "22",
+          "Cure minceur 4 tailles 20 kg",
+          "11/11/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "23",
+          "Cure minceur 4 tailles 20 kg",
+          "14/11/2026 - 09:15",
+          "Cryo + bilan"
+        ],
+        [
+          "24",
+          "Cure minceur 4 tailles 20 kg",
+          "16/11/2026 - 14:15",
+          "4 en 1"
+        ],
+        [
+          "25",
+          "Cure minceur 4 tailles 20 kg",
+          "18/11/2026 - 18:00",
+          "4 en 1"
+        ],
+        [
+          "26",
+          "Cure minceur 4 tailles 20 kg",
+          "21/11/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "27",
+          "Cure minceur 4 tailles 20 kg",
+          "24/11/2026 - 17:45",
+          "Presso"
+        ],
+        [
+          "28",
+          "Cure minceur 4 tailles 20 kg",
+          "26/11/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "29",
+          "Cure minceur 4 tailles 20 kg",
+          "28/11/2026 - 09:30",
+          "4 en 1"
+        ],
+        [
+          "30",
+          "Cure minceur 4 tailles 20 kg",
+          "30/11/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "31",
+          "Cure minceur 4 tailles 20 kg",
+          "02/12/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "32",
+          "Cure minceur 4 tailles 20 kg",
+          "04/12/2026 - 10:00",
+          "4 en 1"
+        ],
+        [
+          "33",
+          "Cure minceur 4 tailles 20 kg",
+          "07/12/2026 - 17:30",
+          "Cryo + bilan"
+        ],
+        [
+          "34",
+          "Cure minceur 4 tailles 20 kg",
+          "10/12/2026 - 18:00",
+          "4 en 1"
+        ],
+        [
+          "35",
+          "Cure minceur 4 tailles 20 kg",
+          "12/12/2026 - 12:30",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "19 Sept. 2026 13:50:17",
+          "1 900,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "21 Sept. 2026 18:48:35",
+          "1 399,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "19 Oct. 2026 18:20:16",
+          "899,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "14 Nov. 2026 10:25:24",
+          "599,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "4 Déc. 2026 11:03:59",
+          "299,99 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "FAT Fat",
+          "14 Déc. 2026 18:46:54",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : payé"
+        ],
+        [
+          "14 Déc. 2026 18:46:47",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "299,99 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "14 Déc. 2026 18:46:38",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "4 Déc. 2026 11:03:50",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "4 Déc. 2026 11:03:42",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "14 Nov. 2026 10:25:08",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "14 Nov. 2026 10:25:00",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "21 Sept. 2026 18:48:26",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "500,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "21 Sept. 2026 18:48:19",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 912,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - BF pack2",
+          "20",
+          "1",
+          "-",
+          "19,00%",
+          "714,29 DT",
+          "850,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "850,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "714,29 DT"
+        ],
+        [
+          "Total Tva",
+          "135,71 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "850,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 864 - Règlement n° 1",
+          "Espèce",
+          "29/09/2026",
+          "400,00 DT"
+        ],
+        [
+          "Facture 864 - Règlement n° 2",
+          "Espèce",
+          "08/10/2026",
+          "400,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "800,00 DT"
+        ],
+        [
+          "Total règlements",
+          "800,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "50,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "29/09/2026 - 14:45",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Bf pack2",
+          "08/10/2026 - 14:45",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Bf pack2",
+          "23/10/2026 - 14:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "3",
+          "Bf pack2",
+          "27/10/2026 - 14:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "4",
+          "Bf pack2",
+          "01/12/2026 - 15:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "5",
+          "Bf pack2",
+          "07/12/2026 - 15:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "6",
+          "Bf pack2",
+          "08/12/2026 - 15:00",
+          "4 en 1"
+        ],
+        [
+          "7",
+          "Bf pack2",
+          "14/12/2026 - 14:30",
+          "Cryo + bilan"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "29 Sept. 2026 17:05:28",
+          "850,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "29 Sept. 2026 17:15:42",
+          "450,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "8 Oct. 2026 17:20:17",
+          "50,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : 2eme avance"
+        ],
+        [
+          "8 Oct. 2026 17:19:55",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "29 Sept. 2026 17:15:30",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "400,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "29 Sept. 2026 17:15:25",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 929,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - Cure Minceur 3 taille 15 Kg",
+          "25",
+          "1",
+          "460,00 DT",
+          "19,00%",
+          "1 647,06 DT",
+          "1 500,00 DT"
+        ],
+        [
+          "Minceur - 10 séances offertes",
+          "10",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "460,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,50 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 881 - Règlement n° 1",
+          "Espèce",
+          "06/11/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 881 - Règlement n° 2",
+          "Espèce",
+          "17/11/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 881 - Règlement n° 3",
+          "Espèce",
+          "28/11/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 881 - Règlement n° 4",
+          "Espèce",
+          "05/12/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 881 - Règlement n° 5",
+          "Espèce",
+          "15/12/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 881 - Règlement n° 6",
+          "Espèce",
+          "22/12/2026",
+          "200,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "1 500,00 DT"
+        ],
+        [
+          "Total règlements",
+          "1 500,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "26/12/2026 - 10:00",
+          "Presso"
+        ],
+        [
+          "1",
+          "Cure minceur 3 taille 15 kg",
+          "02/11/2026 - 09:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Cure minceur 3 taille 15 kg",
+          "06/11/2026 - 15:45",
+          "4 en 1"
+        ],
+        [
+          "3",
+          "Cure minceur 3 taille 15 kg",
+          "06/11/2026 - 16:45",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "4",
+          "Cure minceur 3 taille 15 kg",
+          "10/11/2026 - 16:00",
+          "4 en 1"
+        ],
+        [
+          "5",
+          "Cure minceur 3 taille 15 kg",
+          "10/11/2026 - 17:15",
+          "Cryo + bilan"
+        ],
+        [
+          "6",
+          "Cure minceur 3 taille 15 kg",
+          "14/11/2026 - 09:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "7",
+          "Cure minceur 3 taille 15 kg",
+          "14/11/2026 - 10:30",
+          "4 en 1"
+        ],
+        [
+          "8",
+          "Cure minceur 3 taille 15 kg",
+          "17/11/2026 - 16:00",
+          "Cryo + bilan"
+        ],
+        [
+          "9",
+          "Cure minceur 3 taille 15 kg",
+          "17/11/2026 - 17:00",
+          "4 en 1"
+        ],
+        [
+          "10",
+          "Cure minceur 3 taille 15 kg",
+          "19/11/2026 - 16:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "11",
+          "Cure minceur 3 taille 15 kg",
+          "19/11/2026 - 17:00",
+          "4 en 1"
+        ],
+        [
+          "12",
+          "Cure minceur 3 taille 15 kg",
+          "21/11/2026 - 09:15",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "13",
+          "Cure minceur 3 taille 15 kg",
+          "21/11/2026 - 10:15",
+          "4 en 1"
+        ],
+        [
+          "14",
+          "Cure minceur 3 taille 15 kg",
+          "24/11/2026 - 16:00",
+          "Cryo + bilan"
+        ],
+        [
+          "15",
+          "Cure minceur 3 taille 15 kg",
+          "24/11/2026 - 17:00",
+          "4 en 1"
+        ],
+        [
+          "16",
+          "Cure minceur 3 taille 15 kg",
+          "26/11/2026 - 17:00",
+          "4 en 1"
+        ],
+        [
+          "17",
+          "Cure minceur 3 taille 15 kg",
+          "28/11/2026 - 09:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "18",
+          "Cure minceur 3 taille 15 kg",
+          "28/11/2026 - 10:30",
+          "Presso"
+        ],
+        [
+          "19",
+          "Cure minceur 3 taille 15 kg",
+          "01/12/2026 - 17:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "20",
+          "Cure minceur 3 taille 15 kg",
+          "03/12/2026 - 17:15",
+          "4 en 1"
+        ],
+        [
+          "21",
+          "Cure minceur 3 taille 15 kg",
+          "05/12/2026 - 10:00",
+          "4 en 1"
+        ],
+        [
+          "22",
+          "Cure minceur 3 taille 15 kg",
+          "08/12/2026 - 16:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "23",
+          "Cure minceur 3 taille 15 kg",
+          "10/12/2026 - 15:30",
+          "4 en 1"
+        ],
+        [
+          "25",
+          "Cure minceur 3 taille 15 kg",
+          "12/12/2026 - 11:00",
+          "Cryo + bilan"
+        ],
+        [
+          "25",
+          "Cure minceur 3 taille 15 kg",
+          "12/12/2026 - 10:00",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "10 séances offertes",
+          "15/12/2026 - 15:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "10 séances offertes",
+          "19/12/2026 - 10:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "3",
+          "10 séances offertes",
+          "19/12/2026 - 11:00",
+          "4 en 1"
+        ],
+        [
+          "4",
+          "10 séances offertes",
+          "22/12/2026 - 16:00",
+          "Cryo + bilan"
+        ],
+        [
+          "5",
+          "10 séances offertes",
+          "22/12/2026 - 17:00",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "10 séances offertes",
+          "24/12/2026 - 16:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "7",
+          "10 séances offertes",
+          "24/12/2026 - 17:00",
+          "4 en 1"
+        ],
+        [
+          "8",
+          "10 séances offertes",
+          "26/12/2026 - 11:00",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "6 Nov. 2026 16:31:00",
+          "1 500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "6 Nov. 2026 17:40:15",
+          "1 200,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "17 Nov. 2026 15:56:23",
+          "1 000,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "28 Nov. 2026 11:06:46",
+          "700,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "5 Déc. 2026 10:36:53",
+          "400,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "15 Déc. 2026 15:40:57",
+          "200,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "JENDOUBI Raoua",
+          "22 Déc. 2026 16:25:18",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "22 Déc. 2026 16:24:33",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "5 Déc. 2026 10:36:26",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance 3"
+        ],
+        [
+          "28 Nov. 2026 11:06:38",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "28 Nov. 2026 11:06:30",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : Avance"
+        ],
+        [
+          "17 Nov. 2026 15:56:17",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "17 Nov. 2026 15:55:29",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "6 Nov. 2026 17:40:06",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "6 Nov. 2026 17:40:01",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 930,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - pack tonification 1 mois promo",
+          "14",
+          "1",
+          "-",
+          "19,00%",
+          "588,24 DT",
+          "700,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "700,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "588,24 DT"
+        ],
+        [
+          "Total Tva",
+          "111,76 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "700,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 882 - Règlement n° 1",
+          "Espèce",
+          "12/11/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 882 - Règlement n° 2",
+          "Espèce",
+          "18/11/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 882 - Règlement n° 3",
+          "Chèque",
+          "16/12/2026",
+          "300,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "700,00 DT"
+        ],
+        [
+          "Total règlements",
+          "700,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "12/11/2026 - 11:30",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Pack tonification 1 mois promo",
+          "13/11/2026 - 08:45",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "2",
+          "Pack tonification 1 mois promo",
+          "16/11/2026 - 13:00",
+          "Presso"
+        ],
+        [
+          "3",
+          "Pack tonification 1 mois promo",
+          "18/11/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "4",
+          "Pack tonification 1 mois promo",
+          "20/11/2026 - 13:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "5",
+          "Pack tonification 1 mois promo",
+          "23/11/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "6",
+          "Pack tonification 1 mois promo",
+          "25/11/2026 - 12:15",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "7",
+          "Pack tonification 1 mois promo",
+          "07/12/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "8",
+          "Pack tonification 1 mois promo",
+          "09/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "9",
+          "Pack tonification 1 mois promo",
+          "11/12/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "10",
+          "Pack tonification 1 mois promo",
+          "14/12/2026 - 11:45",
+          "Presso"
+        ],
+        [
+          "11",
+          "Pack tonification 1 mois promo",
+          "16/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "12",
+          "Pack tonification 1 mois promo",
+          "21/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "13",
+          "Pack tonification 1 mois promo",
+          "23/12/2026 - 12:15",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "14",
+          "Pack tonification 1 mois promo",
+          "06/01/2027 - 13:00",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "12 Nov. 2026 12:25:10",
+          "500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "18 Nov. 2026 12:05:04",
+          "300,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "FAT Fat",
+          "16 Déc. 2026 13:08:46",
+          "0,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "FAT Fat",
+          "16 Déc. 2026 15:34:03",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : Mode"
+        ],
+        [
+          "16 Déc. 2026 15:33:54",
+          "Fat Fat",
+          "Chèque",
+          "Espèce",
+          "Chèque",
+          "Mode de paiement"
+        ],
+        [
+          "Justification : payée"
+        ],
+        [
+          "16 Déc. 2026 13:08:32",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "16 Déc. 2026 13:08:21",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : 2eme avance"
+        ],
+        [
+          "18 Nov. 2026 12:04:52",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "18 Nov. 2026 12:04:47",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 935,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - BF pack2",
+          "20",
+          "1",
+          "-",
+          "19,00%",
+          "714,29 DT",
+          "850,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "850,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "714,29 DT"
+        ],
+        [
+          "Total Tva",
+          "135,71 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "850,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 887 - Règlement n° 1",
+          "Espèce",
+          "23/11/2026",
+          "50,00 DT"
+        ],
+        [
+          "Facture 887 - Règlement n° 2",
+          "Espèce",
+          "25/11/2026",
+          "300,00 DT"
+        ],
+        [
+          "Facture 887 - Règlement n° 3",
+          "Espèce",
+          "08/12/2026",
+          "300,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "650,00 DT"
+        ],
+        [
+          "Total règlements",
+          "650,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "200,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bf pack2",
+          "23/11/2026 - 11:00",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Bf pack2",
+          "25/11/2026 - 12:30",
+          "4 en 1"
+        ],
+        [
+          "3",
+          "Bf pack2",
+          "27/11/2026 - 12:30",
+          "Cryo + bilan"
+        ],
+        [
+          "4",
+          "Bf pack2",
+          "02/12/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "5",
+          "Bf pack2",
+          "04/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "6",
+          "Bf pack2",
+          "08/12/2026 - 11:15",
+          "Cryo + bilan"
+        ],
+        [
+          "7",
+          "Bf pack2",
+          "10/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "8",
+          "Bf pack2",
+          "14/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "9",
+          "Bf pack2",
+          "16/12/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "10",
+          "Bf pack2",
+          "21/12/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "11",
+          "Bf pack2",
+          "23/12/2026 - 12:15",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "23 Nov. 2026 11:54:37",
+          "800,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "25 Nov. 2026 12:54:43",
+          "500,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "JENDOUBI Raoua",
+          "8 Déc. 2026 12:01:38",
+          "200,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "8 Déc. 2026 12:01:32",
+          "Jendoubi Raoua",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "8 Déc. 2026 12:01:23",
+          "Jendoubi Raoua",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : 2eme avance"
+        ],
+        [
+          "25 Nov. 2026 12:54:34",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "300,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "25 Nov. 2026 12:54:28",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 937,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - BF pack2",
+          "20",
+          "1",
+          "-",
+          "19,00%",
+          "714,29 DT",
+          "850,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "850,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "714,29 DT"
+        ],
+        [
+          "Total Tva",
+          "135,71 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "850,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 889 - Règlement n° 1",
+          "Espèce",
+          "23/11/2026",
+          "50,00 DT"
+        ],
+        [
+          "Facture 889 - Règlement n° 2",
+          "Espèce",
+          "25/11/2026",
+          "400,00 DT"
+        ],
+        [
+          "Facture 889 - Règlement n° 3",
+          "Espèce",
+          "14/12/2026",
+          "400,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "850,00 DT"
+        ],
+        [
+          "Total règlements",
+          "850,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "0,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "23/11/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Bf pack2",
+          "25/11/2026 - 17:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Bf pack2",
+          "27/11/2026 - 12:15",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "3",
+          "Bf pack2",
+          "30/11/2026 - 16:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "4",
+          "Bf pack2",
+          "02/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "5",
+          "Bf pack2",
+          "03/12/2026 - 17:30",
+          "Presso"
+        ],
+        [
+          "6",
+          "Bf pack2",
+          "07/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "7",
+          "Bf pack2",
+          "08/12/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "8",
+          "Bf pack2",
+          "09/12/2026 - 12:00",
+          "Cryo + bilan"
+        ],
+        [
+          "9",
+          "Bf pack2",
+          "10/12/2026 - 12:00",
+          "Presso"
+        ],
+        [
+          "10",
+          "Bf pack2",
+          "14/12/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "11",
+          "Bf pack2",
+          "16/12/2026 - 12:00",
+          "Presso"
+        ],
+        [
+          "12",
+          "Bf pack2",
+          "22/12/2026 - 12:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "13",
+          "Bf pack2",
+          "23/12/2026 - 12:00",
+          "Presso"
+        ],
+        [
+          "14",
+          "Bf pack2",
+          "24/12/2026 - 17:30",
+          "Depil / radio fréquence/ cavitation"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "23 Nov. 2026 18:15:18",
+          "800,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "25 Nov. 2026 18:54:49",
+          "400,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Oui",
+          "FAT Fat",
+          "14 Déc. 2026 18:47:23",
+          "0,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : payé"
+        ],
+        [
+          "14 Déc. 2026 18:47:09",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : Avance"
+        ],
+        [
+          "25 Nov. 2026 18:54:40",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "400,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "25 Nov. 2026 18:54:26",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 938,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - BF pack2",
+          "20",
+          "1",
+          "-",
+          "19,00%",
+          "714,29 DT",
+          "850,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "850,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "0,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "714,29 DT"
+        ],
+        [
+          "Total Tva",
+          "135,71 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "850,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Facture 890 - Règlement n° 1",
+          "Espèce",
+          "27/11/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 890 - Règlement n° 2",
+          "Espèce",
+          "01/12/2026",
+          "200,00 DT"
+        ],
+        [
+          "Facture 890 - Règlement n° 3",
+          "Espèce",
+          "09/12/2026",
+          "200,00 DT"
+        ],
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "600,00 DT"
+        ],
+        [
+          "Total règlements",
+          "600,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "250,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "27/11/2026 - 15:00",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Bf pack2",
+          "01/12/2026 - 15:00",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Bf pack2",
+          "03/12/2026 - 15:00",
+          "Cryo + bilan"
+        ],
+        [
+          "3",
+          "Bf pack2",
+          "04/12/2026 - 15:00",
+          "Presso"
+        ],
+        [
+          "4",
+          "Bf pack2",
+          "07/12/2026 - 15:30",
+          "Cryo + bilan"
+        ],
+        [
+          "5",
+          "Bf pack2",
+          "09/12/2026 - 15:00",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "6",
+          "Bf pack2",
+          "11/12/2026 - 15:00",
+          "4 en 1"
+        ],
+        [
+          "7",
+          "Bf pack2",
+          "14/12/2026 - 14:30",
+          "4 en 1"
+        ],
+        [
+          "8",
+          "Bf pack2",
+          "16/12/2026 - 13:45",
+          "Depil / radio fréquence/ cavitation"
+        ],
+        [
+          "9",
+          "Bf pack2",
+          "18/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "10",
+          "Bf pack2",
+          "22/12/2026 - 15:00",
+          "4 en 1"
+        ],
+        [
+          "11",
+          "Bf pack2",
+          "24/12/2026 - 15:00",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "27 Nov. 2026 16:26:59",
+          "850,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "27 Nov. 2026 16:38:36",
+          "650,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "1 Déc. 2026 16:41:10",
+          "450,00 DT",
+          "Télécharger la facture"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "9 Déc. 2026 16:33:20",
+          "250,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "9 Déc. 2026 16:33:07",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : 2eme avance"
+        ],
+        [
+          "1 Déc. 2026 16:40:55",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ],
+        [
+          "Justification : avance"
+        ],
+        [
+          "27 Nov. 2026 16:38:27",
+          "Fat Fat",
+          "Espèce",
+          "0,00 DT",
+          "200,00 DT",
+          "Modification d'un montant"
+        ],
+        [
+          "27 Nov. 2026 16:38:20",
+          "Fat Fat",
+          "Espèce",
+          "-",
+          "Espèce",
+          "Ajout d'un paiement"
+        ]
+      ]
+    },
+    {
+      "uid": 949,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - Cure Minceur 3 taille 15 Kg",
+          "25",
+          "1",
+          "460,00 DT",
+          "19,00%",
+          "1 647,06 DT",
+          "1 500,00 DT"
+        ],
+        [
+          "Minceur - 10 séances offertes",
+          "10",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "460,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,50 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "0,00 DT"
+        ],
+        [
+          "Total règlements",
+          "0,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "1 500,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "21/12/2026 - 16:00",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Cure minceur 3 taille 15 kg",
+          "22/12/2026 - 10:30",
+          "4 en 1"
+        ],
+        [
+          "2",
+          "Cure minceur 3 taille 15 kg",
+          "23/12/2026 - 10:30",
+          "Thermosudation"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "22 Déc. 2026 11:11:11",
+          "1 500,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Aucune historique pour cette facture"
+        ]
+      ]
+    },
+    {
+      "uid": 950,
+      "lines": [
+        [
+          "Libellé",
+          "Séances",
+          "Qté",
+          "Remise",
+          "TVA",
+          "UHT",
+          "TTC remisé"
+        ],
+        [
+          "Minceur - Bilan + soin Offre Gratuite Privilège",
+          "1",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ],
+        [
+          "Minceur - Cure Minceur 3 taille 15 Kg",
+          "25",
+          "1",
+          "460,00 DT",
+          "19,00%",
+          "1 647,06 DT",
+          "1 500,00 DT"
+        ],
+        [
+          "Minceur - 10 séances offertes",
+          "10",
+          "1",
+          "-",
+          "19,00%",
+          "0,00 DT",
+          "0,00 DT"
+        ]
+      ],
+      "totals": [
+        [
+          "Total commande",
+          "1 960,00 DT"
+        ],
+        [
+          "Remise globale",
+          "0 €"
+        ],
+        [
+          "Total Remise",
+          "460,00 DT"
+        ],
+        [
+          "Total HT remisé",
+          "1 260,50 DT"
+        ],
+        [
+          "Total Tva",
+          "239,50 DT"
+        ],
+        [
+          "Total TTC remisé",
+          "1 500,00 DT"
+        ]
+      ],
+      "payments": [
+        [
+          "Total Avoir comptable",
+          "0,00 DT"
+        ],
+        [
+          "Total paiement",
+          "0,00 DT"
+        ],
+        [
+          "Total règlements",
+          "0,00 DT"
+        ],
+        [
+          "Reste à payer",
+          "1 500,00 DT"
+        ]
+      ],
+      "sessions": [
+        [
+          "N°",
+          "Libéllé",
+          "Date et heure",
+          "Cabine"
+        ],
+        [
+          "1",
+          "Bilan + soin offre gratuite privilège",
+          "22/12/2026 - 12:00",
+          "4 en 1"
+        ],
+        [
+          "1",
+          "Cure minceur 3 taille 15 kg",
+          "24/12/2026 - 12:00",
+          "4 en 1"
+        ]
+      ],
+      "vouchers": [
+        [
+          "N°",
+          "Prestation",
+          "Montant restant",
+          "Bénéficiaire",
+          "Date utilisé",
+          "Commentaire"
+        ],
+        [
+          "Aucun bon correpondant à cette facture"
+        ]
+      ],
+      "invoiceHistory": [
+        [
+          "Soldé",
+          "Modifié par",
+          "Dernière modification",
+          "Net à payer",
+          "Action"
+        ],
+        [
+          "Non",
+          "FAT Fat",
+          "22 Déc. 2026 12:46:02",
+          "1 500,00 DT",
+          "Télécharger la facture"
+        ]
+      ],
+      "paymentHistory": [
+        [
+          "Date",
+          "Modifier par",
+          "Mode",
+          "Ancienne donnée",
+          "Nouvelle donnée",
+          "Donnée modifié"
+        ],
+        [
+          "Aucune historique pour cette facture"
+        ]
+      ]
+    }
+  ]
+}

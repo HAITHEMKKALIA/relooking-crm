@@ -1,0 +1,19 @@
+{
+  "expectedInvoices": 869,
+  "comparedInvoices": 869,
+  "missingInDev": [],
+  "unexpectedOfficialNumbers": [],
+  "differentInvoices": 0,
+  "preservedNonEmptyClientPhones": [
+    "902"
+  ],
+  "fieldDifferenceCounts": {},
+  "samples": [],
+  "serverTotals": {
+    "lines": 1604,
+    "payments": 2007,
+    "sessions": 8749,
+    "invoiceHistoryRows": 2201,
+    "paymentHistoryRows": 4079
+  }
+}

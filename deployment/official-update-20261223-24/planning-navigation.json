@@ -1,0 +1,2088 @@
+{
+  "links": [
+    {
+      "text": "Planning journée",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda",
+      "title": null
+    },
+    {
+      "text": "Planning par employé",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agendastaff",
+      "title": null
+    },
+    {
+      "text": "Planning semaine",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/calendar",
+      "title": null
+    },
+    {
+      "text": "Liste des rendez-vous",
+      "href": "https://belvedere.crm.easy-beaute.com/planning",
+      "title": null
+    },
+    {
+      "text": "Mode d'emploi",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/help",
+      "title": "Mode d'emploi"
+    },
+    {
+      "text": "Exporter au format excel",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/csv",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13689#row-094500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-094500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13688#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13706#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13707#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13711#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13699#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13700#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13701#row-174500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-24#row-174500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13723#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13728#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13712#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13715#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13718#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13673#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13719#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13721#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13722#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-25#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13717#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-26#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13724#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-26#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13713#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-26#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13698#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-26#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13702#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-26#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13734#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13735#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13740#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13730#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13714#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13716#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13741#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13751#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13678#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13739#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-27#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13744#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-28#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13696#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-28#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13703#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13725#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-28#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13697#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13762#row-113000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-28#row-113000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13745#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13742#row-114500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-114500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13731#row-114500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13736#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13737#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13720#row-154500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-154500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13746#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13755#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13759#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-11-30#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13690#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13767#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13691#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13756#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13768#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13749#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13752#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13710#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13750#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13763#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-01#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13748#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-02#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13732#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13738#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-02#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13786#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-02#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13787#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-02#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13775#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-02#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13760#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-02#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13692#row-091500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-091500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13693#row-101500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-101500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13782#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13753#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13769#row-151500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-151500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13801#row-161500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-161500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13764#row-171500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-171500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13788#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-03#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13796#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-04#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13774#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-04#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13733#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13754#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-04#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13795#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-04#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13809#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13757#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13765#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13781#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13793#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13812#row-113000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-113000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13829#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13830#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13831#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-05#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13797#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13832#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13833#row-101500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-101500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13798#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13727#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13803#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13791#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13799#row-133000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-133000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13792#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13800#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13811#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13784#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13822#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13813#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13804#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-07#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13834#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13835#row-094500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-094500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13821#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13807#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13783#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13838#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13802#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13814#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13837#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-08#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13773#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-09#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13851#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-09#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13847#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-09#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13665#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13839#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-09#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13780#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-09#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13841#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-09#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13856#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13825#row-113000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-113000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13808#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13852#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13842#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13844#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13823#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13810#row-151500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-151500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13816#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13805#row-180000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-10#row-180000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13824#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-11#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13726#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-11#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13789#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-11#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13840#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-11#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13848#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-11#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13794#row-161500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-11#row-161500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13819#row-091500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-12#row-091500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13818#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-12#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13820#row-101500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-12#row-101500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13817#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-12#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13857#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13858#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-12#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13806#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-12#row-123000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13883#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13867#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-104500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13853#row-114500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-114500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13863#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13870#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13871#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13785#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13872#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13881#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13884#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-14#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13882#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13859#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13880#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-15#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13865#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-15#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13866#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-15#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13917#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-15#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13888#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13893#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13861#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13862#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13854#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13864#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13891#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13903#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13911#row-164500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-164500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13885#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-16#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13904#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-17#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13912#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13855#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13905#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13897#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13868#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13898#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13869#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13892#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-143000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13877#row-144500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-144500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13899#row-154500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-154500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13909#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-18#row-163000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13873#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-19#row-093000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13878#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-19#row-100000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13874#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-19#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13879#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-19#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13889#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-19#row-111500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13886#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-19#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13913#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13906#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13901#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13915#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-130000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13890#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-134500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13916#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-140000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13930#row-141500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-141500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13946#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-153000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13947#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-21#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13924#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-22#row-090000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13949#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-22#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13942#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-22#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13940#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13914#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-22#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13920#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-22#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13929#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-22#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13950#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-23#row-103000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13931#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-23#row-110000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13952#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-23#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13900#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-23#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13907#row-121500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13918#row-161500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-23#row-161500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13951#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-24#row-120000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13902#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-24#row-131500",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13953#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-24#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13941#row-150000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13921#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-24#row-160000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13928#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-24#row-170000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13958#row-173000",
+      "title": null
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-24#row-173000",
+      "title": null
+    }
+  ],
+  "forms": [
+    {
+      "action": null,
+      "method": null,
+      "fields": []
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": []
+    },
+    {
+      "action": "https://belvedere.crm.easy-beaute.com/planning",
+      "method": "get",
+      "fields": [
+        {
+          "name": "date",
+          "value": "24/11/2026",
+          "type": "text"
+        },
+        {
+          "name": "to_date",
+          "value": "24/12/2026",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": "post",
+      "fields": [
+        {
+          "name": "id",
+          "value": "",
+          "type": "hidden"
+        },
+        {
+          "name": "ok",
+          "value": "1",
+          "type": "hidden"
+        },
+        {
+          "name": "redirect",
+          "value": "",
+          "type": "hidden"
+        },
+        {
+          "name": "confirm",
+          "value": "Oui",
+          "type": "submit"
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": []
+    }
+  ]
+}

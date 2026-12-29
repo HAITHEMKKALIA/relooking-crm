@@ -1,0 +1,195 @@
+{
+  "url": "https://sfwoy3gc7xxme.kimi.page/app.html?browserValidation=final#cli",
+  "checks": [
+    {
+      "name": "Aucune erreur console avant connexion",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune exception avant connexion",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune requête HTTP 401 au démarrage",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Authentification et chargement des 1 067 clients",
+      "passed": true
+    },
+    {
+      "name": "RIAHI Leila : deux fiches distinctes 892 et 893",
+      "passed": true,
+      "detail": [
+        {
+          "id": "892",
+          "last": "RIAHI",
+          "first": "Leila"
+        },
+        {
+          "id": "893",
+          "last": "RIAHI",
+          "first": "Leila"
+        }
+      ]
+    },
+    {
+      "name": "Ouverture fiche RIAHI Leila ID 892",
+      "passed": true
+    },
+    {
+      "name": "Ouverture fiche RIAHI Leila ID 893",
+      "passed": true
+    },
+    {
+      "name": "BRIK Rabii réconcilié sous ID 60002",
+      "passed": true,
+      "detail": [
+        {
+          "id": "60002",
+          "last": "BRIK",
+          "first": "Rabii"
+        }
+      ]
+    },
+    {
+      "name": "Ouverture fiche BRIK Rabii",
+      "passed": true
+    },
+    {
+      "name": "ABESS Emna : 3 factures, 75 RDV, CA 2 780 DT et compteur nc",
+      "passed": true,
+      "detail": {
+        "invoiceRows": 3,
+        "rdvPages": true,
+        "revenue": true,
+        "nc": true
+      }
+    },
+    {
+      "name": "Fiche → détail RDV, commentaire nettoyé",
+      "passed": true,
+      "detail": {
+        "hasInvoice": true,
+        "comment": "—"
+      }
+    },
+    {
+      "name": "Navigation vers la facture liée",
+      "passed": true,
+      "detail": {
+        "hash": "#fxv",
+        "viewClass": "v on",
+        "text": "FACTURE N° 793\nFAIRE UN AVOIR / ANNULER LA FACTURE\nAJOUTER/MODIFIER PAIEMENTS\nMme ABESS Emna\nTUNISIE\nDate\n11/05/2026\nFacture n°\n793\nType de paiement\nEspèce\nEmployé\nJENDOUBI Raoua\nPRESTATIONS\nLIBELLÉ\nSÉANCES\nQTÉ\nREMISE\nTVA\nUHT\nTTC REMISÉ\nMinceur - Bilan sans soins\n1.00\n1\n-\n19,00%\n0,00 DT\n0,00 DT\nMinceur - BF pack2\n20.00\n1\n-\n19,00%\n714,29 DT\n850,00 DT\nTotal commande\n850,00 DT\nRemise globale\n0 €\nTotal Remise\n0,00 DT\nTotal HT remisé\n714,29 DT\nTotal Tva\n135,71 DT\nTotal TTC remisé\n850,00 DT\nPAIEMENT EN 1 FOIS\nRÈGLEMENTS\nTYPE DE PAIEMENT\nDATE\nMONTANT\nFacture 793 - Règlement n° 1\nEspèce\n11/05/2026\n850,00 DT\nTotal Avoir comptable\n0,00 DT\nTotal paiement\n850,00 DT\nTotal règlements\n850,00 DT\nReste à payer\n0,00 DT\n🖨 GÉNÉRER LA FACTURE PDF\n✉ ENVOYER PAR WHATSAPP\nSÉANCES CORRESPONDANTES À CETTE FACTURE\nN°\nLIBÉLLÉ\nDATE ET HEURE\nCABINE\nACTION\n1\nBilan sans soins\n11/05/2026 - 14:00\n4 en 1\n⌕\n1\nBf pack2\n11/05/2026 - 14:30\nPresso\n⌕\n2\nBf pack2\n12/05/2026 - 12:00\nPresso\n⌕\n3\nBf pack2\n13/05/2026 - 15:30\nDepil / radio fréquence/ cavitation\n⌕\n4\nBf pack2\n18/05/2026 - 14:00\nDepil / radio fréquence/ cavitation\n⌕\n5\nBf pack2\n19/05/2026 - 13:30\nDepil / radio fréquence/ cavitation\n⌕\n6\nBf pack2\n20/05/2026 - 13:45\n4 ",
+        "invoiceKnown": true,
+        "hasLoader": "function",
+        "toast": ""
+      }
+    },
+    {
+      "name": "Détail RDV → facture et séances correspondantes",
+      "passed": true,
+      "detail": {
+        "sessions": true,
+        "links": 18,
+        "modalRemoved": true
+      }
+    },
+    {
+      "name": "Facture → séance correspondante → détail RDV",
+      "passed": true
+    },
+    {
+      "name": "Fermeture du détail RDV",
+      "passed": true
+    },
+    {
+      "name": "Planning : les cinq champs de paiement sont présents sur chaque ligne API",
+      "passed": true,
+      "detail": {
+        "count": 12056,
+        "missing": [],
+        "mismatches": []
+      }
+    },
+    {
+      "name": "Planning : chaque état API respecte la règle rouge/orange/vert",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Planning public : 50 %, 75 % et 99,99 % sont orange ; 100 % est vert",
+      "passed": true,
+      "detail": [
+        {
+          "paid": 100,
+          "expected": "orange",
+          "actual": "orange"
+        },
+        {
+          "paid": 150,
+          "expected": "orange",
+          "actual": "orange"
+        },
+        {
+          "paid": 199.99,
+          "expected": "orange",
+          "actual": "orange"
+        },
+        {
+          "paid": 200,
+          "expected": "green",
+          "actual": "green"
+        }
+      ]
+    },
+    {
+      "name": "Planning : un rendez-vous serveur réel est disponible pour le contrôle visuel",
+      "passed": true,
+      "detail": {
+        "id": "srv-47618",
+        "expected": "green"
+      }
+    },
+    {
+      "name": "Planning : la classe du € affiché correspond aux montants API",
+      "passed": true,
+      "detail": {
+        "actual": "green",
+        "expected": "green",
+        "legend": true
+      }
+    },
+    {
+      "name": "Planning : la légende réserve le vert au paiement total",
+      "passed": true
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur console applicative",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "networkUnauthorized": [],
+  "ok": true,
+  "preAuthConsoleErrors": [],
+  "preAuthExceptions": [],
+  "invoiceNavigationDiagnostics": {
+    "hash": "#fxv",
+    "viewClass": "v on",
+    "text": "FACTURE N° 793\nFAIRE UN AVOIR / ANNULER LA FACTURE\nAJOUTER/MODIFIER PAIEMENTS\nMme ABESS Emna\nTUNISIE\nDate\n11/05/2026\nFacture n°\n793\nType de paiement\nEspèce\nEmployé\nJENDOUBI Raoua\nPRESTATIONS\nLIBELLÉ\nSÉANCES\nQTÉ\nREMISE\nTVA\nUHT\nTTC REMISÉ\nMinceur - Bilan sans soins\n1.00\n1\n-\n19,00%\n0,00 DT\n0,00 DT\nMinceur - BF pack2\n20.00\n1\n-\n19,00%\n714,29 DT\n850,00 DT\nTotal commande\n850,00 DT\nRemise globale\n0 €\nTotal Remise\n0,00 DT\nTotal HT remisé\n714,29 DT\nTotal Tva\n135,71 DT\nTotal TTC remisé\n850,00 DT\nPAIEMENT EN 1 FOIS\nRÈGLEMENTS\nTYPE DE PAIEMENT\nDATE\nMONTANT\nFacture 793 - Règlement n° 1\nEspèce\n11/05/2026\n850,00 DT\nTotal Avoir comptable\n0,00 DT\nTotal paiement\n850,00 DT\nTotal règlements\n850,00 DT\nReste à payer\n0,00 DT\n🖨 GÉNÉRER LA FACTURE PDF\n✉ ENVOYER PAR WHATSAPP\nSÉANCES CORRESPONDANTES À CETTE FACTURE\nN°\nLIBÉLLÉ\nDATE ET HEURE\nCABINE\nACTION\n1\nBilan sans soins\n11/05/2026 - 14:00\n4 en 1\n⌕\n1\nBf pack2\n11/05/2026 - 14:30\nPresso\n⌕\n2\nBf pack2\n12/05/2026 - 12:00\nPresso\n⌕\n3\nBf pack2\n13/05/2026 - 15:30\nDepil / radio fréquence/ cavitation\n⌕\n4\nBf pack2\n18/05/2026 - 14:00\nDepil / radio fréquence/ cavitation\n⌕\n5\nBf pack2\n19/05/2026 - 13:30\nDepil / radio fréquence/ cavitation\n⌕\n6\nBf pack2\n20/05/2026 - 13:45\n4 ",
+    "invoiceKnown": true,
+    "hasLoader": "function",
+    "toast": ""
+  }
+}

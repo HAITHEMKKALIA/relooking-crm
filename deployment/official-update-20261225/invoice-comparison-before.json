@@ -1,0 +1,950 @@
+{
+  "count": 7,
+  "same": [],
+  "different": [
+    {
+      "officialUid": 905,
+      "number": "857",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 857 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "15/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 857 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "26/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 857 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "13/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].label",
+          "official": "Facture 857 - Règlement n° 4",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].paidAtLabel",
+          "official": "29/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].label",
+          "official": "Facture 857 - Règlement n° 5",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].paidAtLabel",
+          "official": "10/11/2026",
+          "dev": ""
+        }
+      ]
+    },
+    {
+      "officialUid": 909,
+      "number": "861",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 861 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "19/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 861 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "21/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 861 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "19/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].label",
+          "official": "Facture 861 - Règlement n° 4",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].paidAtLabel",
+          "official": "14/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].label",
+          "official": "Facture 861 - Règlement n° 5",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].paidAtLabel",
+          "official": "04/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].label",
+          "official": "Facture 861 - Règlement n° 6",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].paidAtLabel",
+          "official": "14/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "sessions.length",
+          "official": 45,
+          "dev": 42
+        },
+        {
+          "path": "sessions[7].sessionNumber",
+          "official": 7,
+          "dev": 1
+        },
+        {
+          "path": "sessions[7].label",
+          "official": "10 séances offertes",
+          "dev": "Cure minceur 4 tailles 20 kg"
+        },
+        {
+          "path": "sessions[7].startsAt",
+          "official": "2027-01-05 17:30:00",
+          "dev": "2026-09-21 16:45:00"
+        },
+        {
+          "path": "sessions[7].startsAtLabel",
+          "official": "05/01/2027 - 17:30",
+          "dev": "21/09/2026 - 16:45"
+        },
+        {
+          "path": "sessions[7].room",
+          "official": "Cryo + bilan",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[8].sessionNumber",
+          "official": 8,
+          "dev": 2
+        },
+        {
+          "path": "sessions[8].label",
+          "official": "10 séances offertes",
+          "dev": "Cure minceur 4 tailles 20 kg"
+        },
+        {
+          "path": "sessions[8].startsAt",
+          "official": "2027-01-07 17:30:00",
+          "dev": "2026-09-23 17:00:00"
+        },
+        {
+          "path": "sessions[8].startsAtLabel",
+          "official": "07/01/2027 - 17:30",
+          "dev": "23/09/2026 - 17:00"
+        },
+        {
+          "path": "sessions[8].room",
+          "official": "4 en 1",
+          "dev": "Presso"
+        },
+        {
+          "path": "sessions[9].sessionNumber",
+          "official": 9,
+          "dev": 3
+        },
+        {
+          "path": "sessions[9].label",
+          "official": "10 séances offertes",
+          "dev": "Cure minceur 4 tailles 20 kg"
+        },
+        {
+          "path": "sessions[9].startsAt",
+          "official": "2027-01-09 09:30:00",
+          "dev": "2026-09-25 16:30:00"
+        },
+        {
+          "path": "sessions[9].startsAtLabel",
+          "official": "09/01/2027 - 09:30",
+          "dev": "25/09/2026 - 16:30"
+        },
+        {
+          "path": "sessions[10].sessionNumber",
+          "official": 1,
+          "dev": 4
+        },
+        {
+          "path": "sessions[10].startsAt",
+          "official": "2026-09-21 16:45:00",
+          "dev": "2026-09-28 16:45:00"
+        },
+        {
+          "path": "sessions[10].startsAtLabel",
+          "official": "21/09/2026 - 16:45",
+          "dev": "28/09/2026 - 16:45"
+        },
+        {
+          "path": "sessions[10].room",
+          "official": "4 en 1",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[11].sessionNumber",
+          "official": 2,
+          "dev": 5
+        },
+        {
+          "path": "sessions[11].startsAt",
+          "official": "2026-09-23 17:00:00",
+          "dev": "2026-09-30 16:30:00"
+        },
+        {
+          "path": "sessions[11].startsAtLabel",
+          "official": "23/09/2026 - 17:00",
+          "dev": "30/09/2026 - 16:30"
+        },
+        {
+          "path": "sessions[11].room",
+          "official": "Presso",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[12].sessionNumber",
+          "official": 3,
+          "dev": 6
+        },
+        {
+          "path": "sessions[12].startsAt",
+          "official": "2026-09-25 16:30:00",
+          "dev": "2026-10-03 10:00:00"
+        },
+        {
+          "path": "sessions[12].startsAtLabel",
+          "official": "25/09/2026 - 16:30",
+          "dev": "03/10/2026 - 10:00"
+        },
+        {
+          "path": "sessions[12].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "Presso"
+        },
+        {
+          "path": "sessions[13].sessionNumber",
+          "official": 4,
+          "dev": 7
+        },
+        {
+          "path": "sessions[13].startsAt",
+          "official": "2026-09-28 16:45:00",
+          "dev": "2026-10-05 16:30:00"
+        },
+        {
+          "path": "sessions[13].startsAtLabel",
+          "official": "28/09/2026 - 16:45",
+          "dev": "05/10/2026 - 16:30"
+        },
+        {
+          "path": "sessions[14].sessionNumber",
+          "official": 5,
+          "dev": 8
+        },
+        {
+          "path": "sessions[14].startsAt",
+          "official": "2026-09-30 16:30:00",
+          "dev": "2026-10-07 16:30:00"
+        },
+        {
+          "path": "sessions[14].startsAtLabel",
+          "official": "30/09/2026 - 16:30",
+          "dev": "07/10/2026 - 16:30"
+        },
+        {
+          "path": "sessions[14].room",
+          "official": "4 en 1",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[15].sessionNumber",
+          "official": 6,
+          "dev": 9
+        },
+        {
+          "path": "sessions[15].startsAt",
+          "official": "2026-10-03 10:00:00",
+          "dev": "2026-10-09 12:00:00"
+        },
+        {
+          "path": "sessions[15].startsAtLabel",
+          "official": "03/10/2026 - 10:00",
+          "dev": "09/10/2026 - 12:00"
+        },
+        {
+          "path": "sessions[15].room",
+          "official": "Presso",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[16].sessionNumber",
+          "official": 7,
+          "dev": 10
+        },
+        {
+          "path": "sessions[16].startsAt",
+          "official": "2026-10-05 16:30:00",
+          "dev": "2026-10-16 13:30:00"
+        },
+        {
+          "path": "sessions[16].startsAtLabel",
+          "official": "05/10/2026 - 16:30",
+          "dev": "16/10/2026 - 13:30"
+        },
+        {
+          "path": "sessions[16].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[17].sessionNumber",
+          "official": 8,
+          "dev": 11
+        },
+        {
+          "path": "sessions[17].startsAt",
+          "official": "2026-10-07 16:30:00",
+          "dev": "2026-10-19 16:30:00"
+        },
+        {
+          "path": "sessions[17].startsAtLabel",
+          "official": "07/10/2026 - 16:30",
+          "dev": "19/10/2026 - 16:30"
+        },
+        {
+          "path": "sessions[18].sessionNumber",
+          "official": 9,
+          "dev": 12
+        },
+        {
+          "path": "sessions[18].startsAt",
+          "official": "2026-10-09 12:00:00",
+          "dev": "2026-10-21 16:45:00"
+        },
+        {
+          "path": "sessions[18].startsAtLabel",
+          "official": "09/10/2026 - 12:00",
+          "dev": "21/10/2026 - 16:45"
+        },
+        {
+          "path": "sessions[18].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[19].sessionNumber",
+          "official": 10,
+          "dev": 13
+        },
+        {
+          "path": "sessions[19].startsAt",
+          "official": "2026-10-16 13:30:00",
+          "dev": "2026-10-24 11:00:00"
+        },
+        {
+          "path": "sessions[19].startsAtLabel",
+          "official": "16/10/2026 - 13:30",
+          "dev": "24/10/2026 - 11:00"
+        },
+        {
+          "path": "sessions[20].sessionNumber",
+          "official": 11,
+          "dev": 14
+        },
+        {
+          "path": "sessions[20].startsAt",
+          "official": "2026-10-19 16:30:00",
+          "dev": "2026-10-27 17:30:00"
+        },
+        {
+          "path": "sessions[20].startsAtLabel",
+          "official": "19/10/2026 - 16:30",
+          "dev": "27/10/2026 - 17:30"
+        },
+        {
+          "path": "sessions[21].sessionNumber",
+          "official": 12,
+          "dev": 15
+        },
+        {
+          "path": "sessions[21].startsAt",
+          "official": "2026-10-21 16:45:00",
+          "dev": "2026-10-29 17:30:00"
+        },
+        {
+          "path": "sessions[21].startsAtLabel",
+          "official": "21/10/2026 - 16:45",
+          "dev": "29/10/2026 - 17:30"
+        },
+        {
+          "path": "sessions[22].sessionNumber",
+          "official": 13,
+          "dev": 16
+        },
+        {
+          "path": "sessions[22].startsAt",
+          "official": "2026-10-24 11:00:00",
+          "dev": "2026-10-31 10:30:00"
+        },
+        {
+          "path": "sessions[22].startsAtLabel",
+          "official": "24/10/2026 - 11:00",
+          "dev": "31/10/2026 - 10:30"
+        },
+        {
+          "path": "sessions[22].room",
+          "official": "4 en 1",
+          "dev": "Cryo + bilan"
+        },
+        {
+          "path": "sessions[23].sessionNumber",
+          "official": 14,
+          "dev": 17
+        },
+        {
+          "path": "sessions[23].startsAt",
+          "official": "2026-10-27 17:30:00",
+          "dev": "2026-11-02 17:45:00"
+        },
+        {
+          "path": "sessions[23].startsAtLabel",
+          "official": "27/10/2026 - 17:30",
+          "dev": "02/11/2026 - 17:45"
+        },
+        {
+          "path": "sessions[23].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[24].sessionNumber",
+          "official": 15,
+          "dev": 18
+        },
+        {
+          "path": "sessions[24].startsAt",
+          "official": "2026-10-29 17:30:00",
+          "dev": "2026-11-04 17:30:00"
+        },
+        {
+          "path": "sessions[24].startsAtLabel",
+          "official": "29/10/2026 - 17:30",
+          "dev": "04/11/2026 - 17:30"
+        },
+        {
+          "path": "sessions[25].sessionNumber",
+          "official": 16,
+          "dev": 19
+        },
+        {
+          "path": "sessions[25].startsAt",
+          "official": "2026-10-31 10:30:00",
+          "dev": "2026-11-07 09:00:00"
+        },
+        {
+          "path": "sessions[25].startsAtLabel",
+          "official": "31/10/2026 - 10:30",
+          "dev": "07/11/2026 - 09:00"
+        },
+        {
+          "path": "sessions[25].room",
+          "official": "Cryo + bilan",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[26].sessionNumber",
+          "official": 17,
+          "dev": 20
+        },
+        {
+          "path": "sessions[26].startsAt",
+          "official": "2026-11-02 17:45:00",
+          "dev": "2026-11-07 10:00:00"
+        },
+        {
+          "path": "sessions[26].startsAtLabel",
+          "official": "02/11/2026 - 17:45",
+          "dev": "07/11/2026 - 10:00"
+        },
+        {
+          "path": "sessions[26].room",
+          "official": "4 en 1",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[27].sessionNumber",
+          "official": 18,
+          "dev": 21
+        },
+        {
+          "path": "sessions[27].startsAt",
+          "official": "2026-11-04 17:30:00",
+          "dev": "2026-11-09 17:30:00"
+        },
+        {
+          "path": "sessions[27].startsAtLabel",
+          "official": "04/11/2026 - 17:30",
+          "dev": "09/11/2026 - 17:30"
+        },
+        {
+          "path": "sessions[27].room",
+          "official": "4 en 1",
+          "dev": "Cryo + bilan"
+        },
+        {
+          "path": "sessions[28].sessionNumber",
+          "official": 19,
+          "dev": 22
+        },
+        {
+          "path": "sessions[28].startsAt",
+          "official": "2026-11-07 09:00:00",
+          "dev": "2026-11-11 17:30:00"
+        },
+        {
+          "path": "sessions[28].startsAtLabel",
+          "official": "07/11/2026 - 09:00",
+          "dev": "11/11/2026 - 17:30"
+        },
+        {
+          "path": "sessions[28].room",
+          "official": "4 en 1",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[29].sessionNumber",
+          "official": 20,
+          "dev": 23
+        },
+        {
+          "path": "sessions[29].startsAt",
+          "official": "2026-11-07 10:00:00",
+          "dev": "2026-11-14 09:15:00"
+        },
+        {
+          "path": "sessions[29].startsAtLabel",
+          "official": "07/11/2026 - 10:00",
+          "dev": "14/11/2026 - 09:15"
+        },
+        {
+          "path": "sessions[29].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "Cryo + bilan"
+        },
+        {
+          "path": "sessions[30].sessionNumber",
+          "official": 21,
+          "dev": 24
+        },
+        {
+          "path": "sessions[30].startsAt",
+          "official": "2026-11-09 17:30:00",
+          "dev": "2026-11-16 14:15:00"
+        },
+        {
+          "path": "sessions[30].startsAtLabel",
+          "official": "09/11/2026 - 17:30",
+          "dev": "16/11/2026 - 14:15"
+        },
+        {
+          "path": "sessions[30].room",
+          "official": "Cryo + bilan",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[31].sessionNumber",
+          "official": 22,
+          "dev": 25
+        },
+        {
+          "path": "sessions[31].startsAt",
+          "official": "2026-11-11 17:30:00",
+          "dev": "2026-11-18 18:00:00"
+        },
+        {
+          "path": "sessions[31].startsAtLabel",
+          "official": "11/11/2026 - 17:30",
+          "dev": "18/11/2026 - 18:00"
+        },
+        {
+          "path": "sessions[31].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[32].sessionNumber",
+          "official": 23,
+          "dev": 26
+        },
+        {
+          "path": "sessions[32].startsAt",
+          "official": "2026-11-14 09:15:00",
+          "dev": "2026-11-21 12:00:00"
+        },
+        {
+          "path": "sessions[32].startsAtLabel",
+          "official": "14/11/2026 - 09:15",
+          "dev": "21/11/2026 - 12:00"
+        },
+        {
+          "path": "sessions[32].room",
+          "official": "Cryo + bilan",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[33].sessionNumber",
+          "official": 24,
+          "dev": 27
+        },
+        {
+          "path": "sessions[33].startsAt",
+          "official": "2026-11-16 14:15:00",
+          "dev": "2026-11-24 17:45:00"
+        },
+        {
+          "path": "sessions[33].startsAtLabel",
+          "official": "16/11/2026 - 14:15",
+          "dev": "24/11/2026 - 17:45"
+        },
+        {
+          "path": "sessions[33].room",
+          "official": "4 en 1",
+          "dev": "Presso"
+        },
+        {
+          "path": "sessions[34].sessionNumber",
+          "official": 25,
+          "dev": 28
+        },
+        {
+          "path": "sessions[34].startsAt",
+          "official": "2026-11-18 18:00:00",
+          "dev": "2026-11-26 17:30:00"
+        },
+        {
+          "path": "sessions[34].startsAtLabel",
+          "official": "18/11/2026 - 18:00",
+          "dev": "26/11/2026 - 17:30"
+        },
+        {
+          "path": "sessions[34].room",
+          "official": "4 en 1",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "path": "sessions[35].sessionNumber",
+          "official": 26,
+          "dev": 29
+        },
+        {
+          "path": "sessions[35].startsAt",
+          "official": "2026-11-21 12:00:00",
+          "dev": "2026-11-28 09:30:00"
+        },
+        {
+          "path": "sessions[35].startsAtLabel",
+          "official": "21/11/2026 - 12:00",
+          "dev": "28/11/2026 - 09:30"
+        },
+        {
+          "path": "sessions[35].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[36].sessionNumber",
+          "official": 27,
+          "dev": 30
+        },
+        {
+          "path": "sessions[36].startsAt",
+          "official": "2026-11-24 17:45:00",
+          "dev": "2026-11-30 17:30:00"
+        },
+        {
+          "path": "sessions[36].startsAtLabel",
+          "official": "24/11/2026 - 17:45",
+          "dev": "30/11/2026 - 17:30"
+        },
+        {
+          "path": "sessions[36].room",
+          "official": "Presso",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[37].sessionNumber",
+          "official": 28,
+          "dev": 31
+        },
+        {
+          "path": "sessions[37].startsAt",
+          "official": "2026-11-26 17:30:00",
+          "dev": "2026-12-02 17:30:00"
+        },
+        {
+          "path": "sessions[37].startsAtLabel",
+          "official": "26/11/2026 - 17:30",
+          "dev": "02/12/2026 - 17:30"
+        },
+        {
+          "path": "sessions[38].sessionNumber",
+          "official": 29,
+          "dev": 32
+        },
+        {
+          "path": "sessions[38].startsAt",
+          "official": "2026-11-28 09:30:00",
+          "dev": "2026-12-04 10:00:00"
+        },
+        {
+          "path": "sessions[38].startsAtLabel",
+          "official": "28/11/2026 - 09:30",
+          "dev": "04/12/2026 - 10:00"
+        },
+        {
+          "path": "sessions[39].sessionNumber",
+          "official": 30,
+          "dev": 33
+        },
+        {
+          "path": "sessions[39].startsAt",
+          "official": "2026-11-30 17:30:00",
+          "dev": "2026-12-07 17:30:00"
+        },
+        {
+          "path": "sessions[39].startsAtLabel",
+          "official": "30/11/2026 - 17:30",
+          "dev": "07/12/2026 - 17:30"
+        },
+        {
+          "path": "sessions[39].room",
+          "official": "4 en 1",
+          "dev": "Cryo + bilan"
+        },
+        {
+          "path": "sessions[40].sessionNumber",
+          "official": 31,
+          "dev": 34
+        },
+        {
+          "path": "sessions[40].startsAt",
+          "official": "2026-12-02 17:30:00",
+          "dev": "2026-12-10 18:00:00"
+        },
+        {
+          "path": "sessions[40].startsAtLabel",
+          "official": "02/12/2026 - 17:30",
+          "dev": "10/12/2026 - 18:00"
+        },
+        {
+          "path": "sessions[40].room",
+          "official": "Depil / radio fréquence/ cavitation",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[41].sessionNumber",
+          "official": 32,
+          "dev": 35
+        },
+        {
+          "path": "sessions[41].startsAt",
+          "official": "2026-12-04 10:00:00",
+          "dev": "2026-12-12 12:30:00"
+        },
+        {
+          "path": "sessions[41].startsAtLabel",
+          "official": "04/12/2026 - 10:00",
+          "dev": "12/12/2026 - 12:30"
+        }
+      ]
+    },
+    {
+      "officialUid": 934,
+      "number": "886",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 886 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "19/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 886 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "07/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "sessions.length",
+          "official": 19,
+          "dev": 18
+        },
+        {
+          "path": "sessions[17].startsAt",
+          "official": "2026-12-25 13:30:00",
+          "dev": "2026-12-24 10:00:00"
+        },
+        {
+          "path": "sessions[17].startsAtLabel",
+          "official": "25/12/2026 - 13:30",
+          "dev": "24/12/2026 - 10:00"
+        }
+      ]
+    },
+    {
+      "officialUid": 935,
+      "number": "887",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 887 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "23/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 887 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "25/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 887 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "08/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "sessions.length",
+          "official": 13,
+          "dev": 11
+        }
+      ]
+    },
+    {
+      "officialUid": 950,
+      "number": "902",
+      "differences": [
+        {
+          "path": "modifiedAt",
+          "official": "2026-12-25",
+          "dev": null
+        },
+        {
+          "path": "paymentMode",
+          "official": "Espèce",
+          "dev": "Aucun"
+        },
+        {
+          "path": "paidTtc",
+          "official": 200.0,
+          "dev": 0.0
+        },
+        {
+          "path": "remainingTtc",
+          "official": 1300.0,
+          "dev": 1500.0
+        },
+        {
+          "path": "payments.length",
+          "official": 1,
+          "dev": 0
+        },
+        {
+          "path": "paymentTotals[1][1]",
+          "official": "200,00 DT",
+          "dev": "0,00 DT"
+        },
+        {
+          "path": "paymentTotals[2][1]",
+          "official": "200,00 DT",
+          "dev": "0,00 DT"
+        },
+        {
+          "path": "paymentTotals[3][1]",
+          "official": "1 300,00 DT",
+          "dev": "1 500,00 DT"
+        },
+        {
+          "path": "sessions.length",
+          "official": 4,
+          "dev": 2
+        },
+        {
+          "path": "invoiceHistory.length",
+          "official": 2,
+          "dev": 1
+        },
+        {
+          "path": "paymentHistory.length",
+          "official": 3,
+          "dev": 1
+        },
+        {
+          "path": "paymentHistory[0][0]",
+          "official": "Justification : avance",
+          "dev": "Aucune historique pour cette facture"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    951,
+    952
+  ]
+}

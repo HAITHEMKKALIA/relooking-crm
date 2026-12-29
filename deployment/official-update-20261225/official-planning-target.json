@@ -1,0 +1,447 @@
+{
+  "url": "https://belvedere.crm.easy-beaute.com/planning?date=25%2F12%2F2026&to_date=25%2F12%2F2026",
+  "count": 9,
+  "rows": [
+    {
+      "officialEventId": 13919,
+      "cells": [
+        "25 déc. 2026",
+        "09:30 - 10:30",
+        "ABDENNADHER Ons",
+        "10 séances offertes",
+        "MEZGHENNI Oumayma",
+        "bilan",
+        "-",
+        "4 en 1",
+        "10 / 10 Facture n° 857",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "ABDENNADHER Ons",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1121",
+          "title": null
+        },
+        {
+          "text": "10 séances offertes",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/395",
+          "title": null
+        },
+        {
+          "text": "Facture n° 857",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/905",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13919#row-093000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-093000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-093000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13932,
+      "cells": [
+        "25 déc. 2026",
+        "10:00 - 11:00",
+        "Mme FAZZENI Chaima",
+        "10 séances offertes",
+        "JENDOUBI Raoua",
+        "-",
+        "-",
+        "Depil / radio fréquence/ cavitation",
+        "6 / 10 Facture n° 861",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "Mme FAZZENI Chaima",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1123",
+          "title": null
+        },
+        {
+          "text": "10 séances offertes",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/395",
+          "title": null
+        },
+        {
+          "text": "Facture n° 861",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/909",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13932#row-100000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-100000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-100000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13975,
+      "cells": [
+        "25 déc. 2026",
+        "10:30 - 11:30",
+        "ABED ELHAK Maryem",
+        "Cure minceur 3 taille 15 kg",
+        "JENDOUBI Raoua",
+        "-",
+        "-",
+        "4 en 1",
+        "1 / 25 Facture n° 903",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "ABED ELHAK Maryem",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1168",
+          "title": null
+        },
+        {
+          "text": "Cure minceur 3 taille 15 kg",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/280",
+          "title": null
+        },
+        {
+          "text": "Facture n° 903",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13975#row-103000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-103000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-103000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13908,
+      "cells": [
+        "25 déc. 2026",
+        "12:00 - 13:00",
+        "MAAMER Lilya",
+        "2 séances offertes",
+        "MEZGHENNI Oumayma",
+        "reste 3 seance",
+        "-",
+        "4 en 1",
+        "2 / 2 Aucune facture",
+        "Présent",
+        "Facturer Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "MAAMER Lilya",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1145",
+          "title": null
+        },
+        {
+          "text": "2 séances offertes",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/400",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/index/uid/1145/pid/400/sid/3177",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13908#row-120000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-120000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-120000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13963,
+      "cells": [
+        "25 déc. 2026",
+        "12:00 - 13:00",
+        "Mr BARHOUMI Radhouene",
+        "Cure minceur 3 taille 15 kg",
+        "JENDOUBI Raoua",
+        "-",
+        "-",
+        "Depil / radio fréquence/ cavitation",
+        "2 / 25 Facture n° 902",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "Mr BARHOUMI Radhouene",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1165",
+          "title": null
+        },
+        {
+          "text": "Cure minceur 3 taille 15 kg",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/280",
+          "title": null
+        },
+        {
+          "text": "Facture n° 902",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/950",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13963#row-120000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-120000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-120000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13964,
+      "cells": [
+        "25 déc. 2026",
+        "12:00 - 13:00",
+        "Mme AMRI Hasna",
+        "Bf pack2",
+        "MEZGHENNI Oumayma",
+        "-",
+        "-",
+        "Presso",
+        "12 / 20 Facture n° 887",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "Mme AMRI Hasna",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1153",
+          "title": null
+        },
+        {
+          "text": "Bf pack2",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/576",
+          "title": null
+        },
+        {
+          "text": "Facture n° 887",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/935",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13964#row-120000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-120000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-120000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13939,
+      "cells": [
+        "25 déc. 2026",
+        "13:30 - 14:30",
+        "Mme JEMMI Ghofrane",
+        "Bf pack2",
+        "MEZGHENNI Oumayma",
+        "-",
+        "-",
+        "4 en 1",
+        "17 / 20 Facture n° 886",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "Mme JEMMI Ghofrane",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1151",
+          "title": null
+        },
+        {
+          "text": "Bf pack2",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/576",
+          "title": null
+        },
+        {
+          "text": "Facture n° 886",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/934",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13939#row-133000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-133000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-133000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13965,
+      "cells": [
+        "25 déc. 2026",
+        "14:30 - 15:30",
+        "Mme JEMMI Ghofrane",
+        "Bf pack2",
+        "JENDOUBI Raoua",
+        "-",
+        "-",
+        "Presso",
+        "RDV annulé Facture n° 886",
+        "Annulation",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "Mme JEMMI Ghofrane",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1151",
+          "title": null
+        },
+        {
+          "text": "Bf pack2",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/576",
+          "title": null
+        },
+        {
+          "text": "Facture n° 886",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/934",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13965#row-143000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-143000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-143000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    },
+    {
+      "officialEventId": 13967,
+      "cells": [
+        "25 déc. 2026",
+        "15:00 - 16:00",
+        "Mr HAMMOUDI Sofiene",
+        "Pack radiofrequence visage",
+        "JENDOUBI Raoua",
+        "cure 6 seance 600dt",
+        "-",
+        "Depil / radio fréquence/ cavitation",
+        "1 / 6 Facture n° 904",
+        "Présent",
+        "Voir les modifications Voir Supprimer"
+      ],
+      "links": [
+        {
+          "text": "Mr HAMMOUDI Sofiene",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1159",
+          "title": null
+        },
+        {
+          "text": "Pack radiofrequence visage",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/580",
+          "title": null
+        },
+        {
+          "text": "Facture n° 904",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/952",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13967#row-150000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/date/2026-12-25#row-150000",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "javascript:void(0);#row-150000",
+          "title": null
+        }
+      ],
+      "rowClass": []
+    }
+  ]
+}

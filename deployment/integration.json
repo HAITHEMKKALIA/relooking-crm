@@ -1,0 +1,15 @@
+{
+  "backendChatId": "1a2a245e-9642-8f4a-8000-0919cd62cfcf",
+  "backendVisibilityRequested": "public",
+  "applicationAuthenticationRequired": true,
+  "localPreviewPort": 7100,
+  "backendPublishedVersionId": "1a2bcc00-f482-8677-8000-0000a0cc994d",
+  "frontendPublishedVersionId": "1a2be9f9-4552-8042-8000-000072cc81a3",
+  "planningWeekRedVersion": "20261228-week-red-2",
+  "planningCuresVerifiedDate": "2026-12-28",
+  "planningCuresUnitTests": "13/13 conformes",
+  "planningCuresBrowserProof": "qa/planning-cures-audit/browser-results.json",
+  "planningSyncVerifiedDate": "2026-12-28",
+  "syncDeleteVerifiedDate": "2026-12-28",
+  "appointmentMovePersistenceVerifiedDate": "2026-12-28"
+}

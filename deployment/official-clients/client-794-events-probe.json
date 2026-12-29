@@ -1,0 +1,309 @@
+{
+  "url": "https://belvedere.crm.easy-beaute.com/account/order/index/id/794",
+  "headings": [
+    "Les factures de Mme ABESS Emna",
+    "Boite à outil",
+    "Boite à outils",
+    "Rubrique Marketing",
+    "Rubrique Site Internet",
+    "Rubrique Logiciels"
+  ],
+  "tables": [
+    {
+      "title": "Les factures de Mme ABESS Emna",
+      "rows": [
+        {
+          "cells": [
+            "Soldé",
+            "Date",
+            "Ref",
+            "Employé",
+            "Article",
+            "Total TTC",
+            "Reste à payer",
+            "Commentaire",
+            "Action"
+          ],
+          "class": null,
+          "links": []
+        },
+        {
+          "cells": [
+            "",
+            "11/05/2026 à 16:12:19",
+            "793",
+            "JENDOUBI Raoua",
+            "Bilan sans soins (x1) Bf pack2 (x1)",
+            "850,00 DT",
+            "0,00 DT",
+            "Payée Modifier",
+            "Voir le détail Ajouter paiement Faire un avoir/annuler la facture Facture PDF Dupliquer Envoyer par mail Ajouter un parrain"
+          ],
+          "class": null,
+          "links": [
+            {
+              "text": "793",
+              "title": "Soldée",
+              "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/841"
+            },
+            {
+              "text": "Bilan sans soins",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/324"
+            },
+            {
+              "text": "Bf pack2",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/576"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/841"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/841"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/refund/create/id/841"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/841"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/duplicate/id/841"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/send/id/841"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/account/parrainage/add/id/841"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "",
+            "24/04/2025 à 10:52:18",
+            "612",
+            "MEZGHENNI Oumayma",
+            "Bf pack3 (x1)",
+            "1 080,00 DT",
+            "0,00 DT",
+            "Sans avance Modifier",
+            "Voir le détail Ajouter paiement Faire un avoir/annuler la facture Facture PDF Dupliquer Envoyer par mail Ajouter un parrain"
+          ],
+          "class": null,
+          "links": [
+            {
+              "text": "612",
+              "title": "Soldée",
+              "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/640"
+            },
+            {
+              "text": "Bf pack3",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/569"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/640"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/640"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/refund/create/id/640"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/640"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/duplicate/id/640"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/send/id/640"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/account/parrainage/add/id/640"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "",
+            "24/02/2025 à 15:40:35",
+            "585",
+            "FAT Fat",
+            "Bilan + soin offre gratuite privilège (x1) Bf pack2 (x1)",
+            "850,00 DT",
+            "0,00 DT",
+            "1ere avance Modifier",
+            "Voir le détail Ajouter paiement Faire un avoir/annuler la facture Facture PDF Dupliquer Envoyer par mail Ajouter un parrain"
+          ],
+          "class": null,
+          "links": [
+            {
+              "text": "585",
+              "title": "Soldée",
+              "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/614"
+            },
+            {
+              "text": "Bilan + soin offre gratuite privilège",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/296"
+            },
+            {
+              "text": "Bf pack2",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/576"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/614"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/614"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/refund/create/id/614"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/614"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/duplicate/id/614"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/billing/builder/send/id/614"
+            },
+            {
+              "text": "",
+              "title": null,
+              "href": "https://belvedere.crm.easy-beaute.com/account/parrainage/add/id/614"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "name": null,
+          "value": null,
+          "type": null
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "name": null,
+          "value": "FAT Fat",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "action": "https://belvedere.crm.easy-beaute.com/billing/unpaid/comment/id/841",
+      "method": "post",
+      "fields": []
+    },
+    {
+      "action": "https://belvedere.crm.easy-beaute.com/billing/unpaid/comment/id/640",
+      "method": "post",
+      "fields": []
+    },
+    {
+      "action": "https://belvedere.crm.easy-beaute.com/billing/unpaid/comment/id/614",
+      "method": "post",
+      "fields": []
+    },
+    {
+      "action": null,
+      "method": "post",
+      "fields": [
+        {
+          "name": "id",
+          "value": "",
+          "type": "hidden"
+        },
+        {
+          "name": "ok",
+          "value": "1",
+          "type": "hidden"
+        },
+        {
+          "name": "redirect",
+          "value": "",
+          "type": "hidden"
+        },
+        {
+          "name": "confirm",
+          "value": "Oui",
+          "type": "submit"
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "name": null,
+          "value": "23 déc. 2026",
+          "type": null
+        },
+        {
+          "name": null,
+          "value": "",
+          "type": null
+        }
+      ]
+    }
+  ],
+  "eventLinks": [],
+  "textTail": "e d'emploi Retour à la fiche client Descendre Les factures de Mme ABESS Emna Soldé Date Ref Employé Article Total TTC Reste à payer Commentaire Action 11/05/2026 à 16:12:19 793 JENDOUBI Raoua Bilan sans soins (x1) Bf pack2 (x1) 850,00 DT 0,00 DT Payée Modifier Voir le détail Ajouter paiement Faire un avoir/annuler la facture Facture PDF Dupliquer Envoyer par mail Ajouter un parrain 24/04/2025 à 10:52:18 612 MEZGHENNI Oumayma Bf pack3 (x1) 1 080,00 DT 0,00 DT Sans avance Modifier Voir le détail Ajouter paiement Faire un avoir/annuler la facture Facture PDF Dupliquer Envoyer par mail Ajouter un parrain 24/02/2025 à 15:40:35 585 FAT Fat Bilan + soin offre gratuite privilège (x1) Bf pack2 (x1) 850,00 DT 0,00 DT 1ere avance Modifier Voir le détail Ajouter paiement Faire un avoir/annuler la facture Facture PDF Dupliquer Envoyer par mail Ajouter un parrain × Fermer Suppression d'une facture Etes-vous sur de vouloir supprimer cette facture? Non JavaScript est désactivé sur votre navigateur, l'application risque ne pas fonctionner correctement Boite à outil Boite à outils Rubrique Marketing Demande pub facebook Crediter compte SMS Rubrique Site Internet Aides Site Internet Visiter mon site internet Rubrique Logiciels Anydesk : Permet de prendre la main à distance sur votre ordinateur Team viewer : Permet de prendre la main à distance sur votre ordinateur Thunderbird : Logiciel de Messagerie × Fermer Fermer Menu En cas de difficulté : support@rhonalpcom.fr ou 04 75 45 40 32. Horaires : du Lundi au jeudi de 9h à 12h et 14h00 à 17h30 - le vendredi de 8h30 à 12h. Boite à outils Remonter"
+}

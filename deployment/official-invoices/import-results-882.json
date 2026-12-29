@@ -1,0 +1,37 @@
+{
+  "invoicesSent": 1,
+  "batches": [
+    {
+      "batch": 1,
+      "count": 1,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 1,
+          "lines": 2,
+          "payments": 3,
+          "sessions": 15,
+          "histories": 12,
+          "vouchers": 0
+        }
+      }
+    }
+  ],
+  "cashUnchanged": true,
+  "cashBefore": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashAfter": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  }
+}

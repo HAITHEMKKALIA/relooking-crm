@@ -1,0 +1,43 @@
+{
+  "appointments": {
+    "officialCount": 13,
+    "devCount": 14,
+    "same": [
+      13950,
+      13931,
+      13952,
+      13900,
+      13907,
+      13918,
+      13951,
+      13902,
+      13941,
+      13953,
+      13921,
+      13928,
+      13958
+    ],
+    "different": [],
+    "missing": [],
+    "localOnlyPreserved": true
+  },
+  "invoices": {
+    "same": [
+      905,
+      907,
+      909,
+      912,
+      929,
+      930,
+      935,
+      937,
+      938,
+      949,
+      950
+    ],
+    "different": [],
+    "missing": []
+  },
+  "cashUnchanged": true,
+  "ok": true
+}

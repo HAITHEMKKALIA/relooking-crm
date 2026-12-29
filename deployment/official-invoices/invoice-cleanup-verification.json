@@ -1,0 +1,11 @@
+{
+  "marker": "TEST-FACTURE-20261223T214048176217Z",
+  "activeClients": 1067,
+  "residualTestClients": [],
+  "residualTestInvoices": [],
+  "voidedMovementsRetainedForAudit": 2,
+  "activeTestMovements": 0,
+  "invoiceCleanupVerified": true,
+  "cashReturnedToBaseline": true,
+  "ok": true
+}

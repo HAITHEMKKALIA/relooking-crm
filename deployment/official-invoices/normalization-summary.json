@@ -1,0 +1,13 @@
+{
+  "invoices": 869,
+  "errors": 0,
+  "lines": 1604,
+  "payments": 2007,
+  "sessions": 8749,
+  "invoiceHistoryRows": 2201,
+  "paymentHistoryRows": 4079,
+  "clientsMatchedFromLegacy": 860,
+  "missingIssuedAt": 0,
+  "missingPaymentDate": 0,
+  "missingSessionDate": 0
+}

@@ -1,0 +1,131 @@
+{
+  "url": "https://sfwoy3gc7xxme.kimi.page/app.html?paymentModeValidation=20261224#pay",
+  "checks": [
+    {
+      "name": "Connexion à la version publique",
+      "passed": true
+    },
+    {
+      "name": "Ancienne préférence FLOA 3X supprimée",
+      "passed": true,
+      "detail": [
+        "Espèce",
+        "TPE",
+        "Floa 4x"
+      ]
+    },
+    {
+      "name": "Compteur mis à jour à 3 modes",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "Espèce, TPE et FLOA 4X sont conservés",
+      "passed": true
+    },
+    {
+      "name": "Le stockage local nettoyé ne contient plus FLOA 3X",
+      "passed": true,
+      "detail": {
+        "list": [
+          {
+            "id": "cash",
+            "name": "Espèce",
+            "account": "511500",
+            "visible": 1,
+            "installments": 0,
+            "laterDate": 1
+          },
+          {
+            "id": "card",
+            "name": "TPE",
+            "account": "511500",
+            "visible": 1,
+            "installments": 0,
+            "laterDate": 1
+          },
+          {
+            "id": "floa-4",
+            "name": "Floa 4x",
+            "account": "511500",
+            "visible": 1,
+            "installments": 0,
+            "laterDate": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "La liste par défaut contient 15 modes sans FLOA 3X",
+      "passed": true,
+      "detail": {
+        "names": [
+          "Chèque",
+          "Chèque Différé",
+          "Espèce",
+          "TPE",
+          "Autre",
+          "Bon",
+          "CB",
+          "Floa 10x",
+          "Floa 4x",
+          "Groupon",
+          "Internet",
+          "Offert",
+          "PNF",
+          "PNF Demat",
+          "Point fidélité"
+        ],
+        "count": "15",
+        "stored": null
+      }
+    },
+    {
+      "name": "Les autres variantes FLOA restent disponibles",
+      "passed": true,
+      "detail": [
+        "Chèque",
+        "Chèque Différé",
+        "Espèce",
+        "TPE",
+        "Autre",
+        "Bon",
+        "CB",
+        "Floa 10x",
+        "Floa 4x",
+        "Groupon",
+        "Internet",
+        "Offert",
+        "PNF",
+        "PNF Demat",
+        "Point fidélité"
+      ]
+    },
+    {
+      "name": "Facturer propose uniquement Espèce, Chèque, Chèque différé et TPE",
+      "passed": true,
+      "detail": [
+        "Espèce",
+        "Chèque",
+        "Chèque différé",
+        "TPE"
+      ]
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur console applicative",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "ok": true,
+  "chromePid": 4564,
+  "chromeStopped": true,
+  "profileRemoved": true
+}

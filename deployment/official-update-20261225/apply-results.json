@@ -1,0 +1,116 @@
+{
+  "clientUids": [
+    1167,
+    1168,
+    1169
+  ],
+  "invoiceUids": [
+    905,
+    909,
+    934,
+    935,
+    950,
+    951,
+    952
+  ],
+  "appointmentEventIds": [
+    13908,
+    13919,
+    13932,
+    13939,
+    13963,
+    13964,
+    13965,
+    13967,
+    13975
+  ],
+  "finalize": false,
+  "cashBefore": {
+    "date": "2026-12-25",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "responses": {
+    "clients": {
+      "status": 201,
+      "payload": {
+        "ok": true,
+        "received": 3,
+        "created": 3,
+        "updated": 0,
+        "invoiceLinks": 0,
+        "totalOfficialClients": 1063
+      }
+    },
+    "invoices": {
+      "status": 201,
+      "payload": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 7,
+          "lines": 18,
+          "payments": 19,
+          "sessions": 121,
+          "histories": 62,
+          "vouchers": 0
+        }
+      }
+    },
+    "clientLinks": {
+      "status": 201,
+      "payload": {
+        "ok": true,
+        "received": 3,
+        "created": 0,
+        "updated": 3,
+        "invoiceLinks": 1,
+        "totalOfficialClients": 1063
+      }
+    },
+    "appointments": {
+      "status": 201,
+      "payload": {
+        "ok": true,
+        "received": 9,
+        "created": 5,
+        "updated": 4,
+        "invoiceLinks": 8,
+        "totalOfficialAppointments": 12019
+      }
+    }
+  },
+  "cashAfter": {
+    "date": "2026-12-25",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashUnchanged": true,
+  "clientsAfter": 1064,
+  "clientsPresent": [
+    1167,
+    1168,
+    1169
+  ],
+  "newInvoicesPresent": [
+    951,
+    952
+  ],
+  "appointmentsAfter": 9,
+  "appointmentsPresent": [
+    13908,
+    13919,
+    13932,
+    13939,
+    13963,
+    13964,
+    13965,
+    13967,
+    13975
+  ],
+  "verified": true
+}

@@ -1,0 +1,54 @@
+{
+  "appointmentIds": [
+    13902,
+    13941
+  ],
+  "invoiceIds": [
+    905,
+    907,
+    912
+  ],
+  "cashBefore": {
+    "date": "2026-12-24",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "responses": {
+    "invoices": {
+      "status": 201,
+      "payload": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 3,
+          "lines": 9,
+          "payments": 14,
+          "sessions": 75,
+          "histories": 41,
+          "vouchers": 0
+        }
+      }
+    },
+    "appointments": {
+      "status": 201,
+      "payload": {
+        "ok": true,
+        "received": 2,
+        "created": 0,
+        "updated": 2,
+        "invoiceLinks": 2,
+        "totalOfficialAppointments": 12014
+      }
+    }
+  },
+  "cashAfter": {
+    "date": "2026-12-24",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashUnchanged": true
+}

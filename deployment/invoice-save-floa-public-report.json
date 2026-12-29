@@ -1,0 +1,115 @@
+{
+  "url": "https://sfwoy3gc7xxme.kimi.page/app.html?invoiceSaveDiagnostic=1798070564603#fac",
+  "marker": "TEST-FACTURE-1798070564603",
+  "testPaid": "41",
+  "testMethod": "FLOA 3X",
+  "console": [],
+  "exceptions": [],
+  "request": {
+    "url": "/api/business/invoices/by-number/903",
+    "body": {
+      "isNew": true,
+      "issuedAt": "24/12/2026",
+      "employeeName": "JENDOUBI Raoua",
+      "clientId": 1,
+      "client": {
+        "lastName": "AAJROUDI",
+        "firstName": "Hanen",
+        "phone": ""
+      },
+      "items": [
+        {
+          "label": "Bilan + soin promo 40dt",
+          "quantity": 1,
+          "unitPriceTtc": 40,
+          "discountTtc": 0,
+          "taxRate": 19,
+          "sessions": 1,
+          "discountText": "-",
+          "unitPriceHt": 33.613,
+          "lineTotalTtc": 40
+        },
+        {
+          "label": "Droit de timbre",
+          "quantity": 1,
+          "unitPriceTtc": 1,
+          "discountTtc": 0,
+          "taxRate": 0
+        }
+      ],
+      "stampTtc": 1,
+      "subtotalHt": 33.61,
+      "taxAmount": 6.39,
+      "totalTtc": 41,
+      "paidTtc": 41,
+      "method": "FLOA 3X",
+      "note": "TEST-FACTURE-1798070564603",
+      "pdfComment": "",
+      "justification": ""
+    }
+  },
+  "response": {
+    "status": 201,
+    "ok": true,
+    "body": {
+      "id": 120005,
+      "invoice_number": "903",
+      "client_id": 1,
+      "total_ttc": "41.000",
+      "paid_ttc": "41.000",
+      "status": "paid",
+      "warnings": []
+    }
+  },
+  "result": {
+    "hash": "#fxv",
+    "toast": "Facture n° 903 enregistrée et synchronisée.",
+    "toastError": false,
+    "view": "FACTURE N° 903\nFAIRE UN AVOIR / ANNULER LA FACTURE\nAJOUTER/MODIFIER PAIEMENTS\nMme AAJROUDI Hanen\nTUNISIE\nDate\n24/12/2026\nFacture n°\n903\nType de paiement\nFLOA 3X\nEmployé\nJENDOUBI Raoua\nPRESTATIONS\nLIBELLÉ\nSÉANCES\nQTÉ\nREMISE\nTVA\nUHT\nTTC REMISÉ\nBilan + soin promo 40dt\n1\n1\n-\n19,00%\n33,61 DT\n40,00 DT\nTotal commande\n40,00 DT\nRemise globale\n0,00 DT\nTotal remise\n0,00 DT\nTotal HT remisé\n33,61 DT\nTotal Tva\n6,39 DT\nDroit de timbre\n1,00 DT\nTotal TTC remisé\n41,00 DT\nPAIEMENT EN 0 FOIS\nTotal avoir comptable\n0",
+    "saveButton": {
+      "pointerEvents": "",
+      "opacity": ""
+    }
+  },
+  "cleanup": [
+    {
+      "id": 120005,
+      "number": "903",
+      "deleted": {
+        "ok": true,
+        "id": 120005
+      }
+    }
+  ],
+  "ok": true,
+  "selection": {
+    "client": {
+      "id": 1,
+      "lastName": "AAJROUDI",
+      "firstName": "Hanen"
+    },
+    "employee": "JENDOUBI Raoua"
+  },
+  "finalizeWaitMs": 2687,
+  "relatedRequests": [
+    {
+      "url": "/api/business/appointments",
+      "status": 200,
+      "ok": true,
+      "at": 1798070591899
+    },
+    {
+      "url": "/api/business/appointments",
+      "status": 200,
+      "ok": true,
+      "at": 1798070594157
+    },
+    {
+      "url": "/api/business/appointments?from=2026-12-24&to=2027-12-31",
+      "status": 200,
+      "ok": true,
+      "at": 1798070594624
+    }
+  ],
+  "cleanupVerified": true
+}

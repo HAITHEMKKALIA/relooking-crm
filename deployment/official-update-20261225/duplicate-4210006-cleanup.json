@@ -1,0 +1,32 @@
+{
+  "deleted": {
+    "id": 4210006,
+    "last_name": "ABED",
+    "first_name": "ELHAK Maryem"
+  },
+  "deleteStatus": 200,
+  "readAfterDeleteStatus": 404,
+  "clientCountAfter": 1063,
+  "targetOfficialUidCounts": {
+    "1167": 1,
+    "1168": 1,
+    "1169": 1
+  },
+  "appointmentsOn20261225": 9,
+  "cashBefore": {
+    "date": "2026-12-25",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashAfter": {
+    "date": "2026-12-25",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashUnchanged": true,
+  "verified": true
+}

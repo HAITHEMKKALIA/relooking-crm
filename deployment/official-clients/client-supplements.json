@@ -1,0 +1,2002 @@
+{
+  "fetchedAt": "2026-12-23T21:03:08.592011+00:00",
+  "count": 9,
+  "clients": [
+    {
+      "officialUid": 1160,
+      "sourceRef": "OFFICIAL_CLIENT:1160",
+      "listing": {
+        "officialUid": 1160,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ARCHIVE KHADHRAOUI",
+      "firstName": "ARCHIVE Sirine",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "13",
+        "label": "Facebook"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 400.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 400,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "1095",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "05/12/2026"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "400,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "400,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 941,
+          "number": "893",
+          "date": "05/12/2026 à 14:40:06",
+          "employee": "Fat Fat",
+          "articles": "4 en 1 Isolé (x1) Cavitation séance isoléée (x1) Drainage lymphatique manuel (x1) presso séance isolée (x1) radiofréquence corps (x1)",
+          "total": 455.0,
+          "remaining": 55.0,
+          "comment": "",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/941"
+        },
+        {
+          "officialUid": 940,
+          "number": "892",
+          "date": "05/12/2026 à 14:31:59",
+          "employee": "Fat Fat",
+          "articles": "Bilan + soin Offre Gratuite Privilège (x1) Lifting colombien 6 séances (x1)",
+          "total": 0.0,
+          "remaining": 0.0,
+          "comment": "payée",
+          "statusClass": [
+            "success"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/940"
+        }
+      ],
+      "appointments": [],
+      "orderTab": {
+        "clientOfficialUid": 1160,
+        "title": "Les factures de Archive khadhraoui",
+        "invoices": [
+          {
+            "officialUid": 941,
+            "number": "893",
+            "status": "Non soldée",
+            "date": "05/12/2026 à 14:40:06",
+            "employee": "FAT Fat",
+            "articles": "4 en 1 isolé (x1) Cavitation séance isoléée (x1) Drainage lymphatique manuel (x1) Presso séance isolée (x1) Radiofréquence corps (x1)",
+            "total": 455.0,
+            "remaining": 55.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/941"
+          },
+          {
+            "officialUid": 940,
+            "number": "892",
+            "status": "Soldée",
+            "date": "05/12/2026 à 14:31:59",
+            "employee": "FAT Fat",
+            "articles": "Bilan + soin offre gratuite privilège (x1) Lifting colombien 6 séances (x1)",
+            "total": 0.0,
+            "remaining": 0.0,
+            "comment": "payée",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/940"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 996,
+      "sourceRef": "OFFICIAL_CLIENT:996",
+      "listing": {
+        "officialUid": 996,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ARCHIVE ELLOMI",
+      "firstName": "ARCHIVE Faiza",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "52270126",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "13",
+        "label": "Facebook"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "931",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "14/01/2026"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 775,
+          "number": "725",
+          "date": "14/01/2026 à 15:49:42",
+          "employee": "Jendoubi Raoua",
+          "articles": "Bilan sans soins (x1) Promo 10 séances (x1)",
+          "total": null,
+          "remaining": 0.0,
+          "comment": "",
+          "statusClass": [
+            "success"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/775"
+        }
+      ],
+      "appointments": [],
+      "orderTab": {
+        "clientOfficialUid": 996,
+        "title": "Les factures de Archive ellomi",
+        "invoices": [
+          {
+            "officialUid": 775,
+            "number": "725",
+            "status": "Soldée",
+            "date": "14/01/2026 à 15:49:42",
+            "employee": "JENDOUBI Raoua",
+            "articles": "Bilan sans soins (x1) Promo 10 séances (x1)",
+            "total": null,
+            "remaining": 0.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/775"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 962,
+      "sourceRef": "OFFICIAL_CLIENT:962",
+      "listing": {
+        "officialUid": 962,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ARCHIVE DENGUIZLI",
+      "firstName": "ARCHIVE Mariem",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "56659765",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "24",
+        "label": "Instagram"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "897",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "14/11/2025"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 748,
+          "number": "698",
+          "date": "14/11/2025 à 13:53:20",
+          "employee": "Jendoubi Raoua",
+          "articles": "10 séances offertes (x1) Promo 10 séances (x1)",
+          "total": 380.0,
+          "remaining": 380.0,
+          "comment": "Avance",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/748"
+        }
+      ],
+      "appointments": [
+        {
+          "officialEventId": 11374,
+          "sourceRef": "OFFICIAL_EVENT:11374",
+          "clientOfficialUid": 962,
+          "billingState": "Fin de Forfait",
+          "date": "2025-11-15",
+          "dateLabel": "Samedi 15 Novembre 2025",
+          "startTime": "10:00",
+          "endTime": "11:00",
+          "timeLabel": "10:00 - 11:00",
+          "service": "10 séances offertes",
+          "activityId": 395,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "-",
+          "room": "4 en 1",
+          "sessionsLabel": "nc / 10",
+          "sessionIndex": null,
+          "sessionTotal": 10,
+          "invoiceOfficialUid": 748,
+          "invoiceNumber": "698",
+          "status": "Annulation",
+          "subscriptionId": 2567,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/11374",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/748",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Samedi 15 Novembre 2025",
+            "10:00 - 11:00",
+            "10 séances offertes",
+            "-",
+            "ZARAI Nour",
+            "-",
+            "4 en 1",
+            "nc / 10 Facture n° 698",
+            "Annulation",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        }
+      ],
+      "orderTab": {
+        "clientOfficialUid": 962,
+        "title": "Les factures de Archive denguizli",
+        "invoices": [
+          {
+            "officialUid": 748,
+            "number": "698",
+            "status": "Non soldée",
+            "date": "14/11/2025 à 13:53:20",
+            "employee": "JENDOUBI Raoua",
+            "articles": "10 séances offertes (x1) Promo 10 séances (x1)",
+            "total": 380.0,
+            "remaining": 380.0,
+            "comment": "Avance",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/748"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 775,
+      "sourceRef": "OFFICIAL_CLIENT:775",
+      "listing": {
+        "officialUid": 775,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ARCHIVE ABDENNOUR",
+      "firstName": "ARCHIVE Cyrine",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "55367255",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "",
+        "label": "-- Sélectionner la provenance du client --"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 180.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 180,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "710",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "10/03/2025"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "180,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 620,
+          "number": "591",
+          "date": "10/03/2025 à 21:25:02",
+          "employee": "Mezghenni Oumayma",
+          "articles": "Bilan + soin Offre Gratuite Privilège (x1) Promo 10 séances (x1)",
+          "total": 380.0,
+          "remaining": 200.0,
+          "comment": "1 ère avance",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/620"
+        }
+      ],
+      "appointments": [
+        {
+          "officialEventId": 9451,
+          "sourceRef": "OFFICIAL_EVENT:9451",
+          "clientOfficialUid": 775,
+          "billingState": "Forfait terminé Decloturer",
+          "date": "2025-02-01",
+          "dateLabel": "Samedi 1 Février 2025",
+          "startTime": "11:00",
+          "endTime": "12:00",
+          "timeLabel": "11:00 - 12:00",
+          "service": "Bilan + soin offre gratuite privilège",
+          "activityId": 296,
+          "voucherNumber": "-",
+          "employee": "FAT Fat",
+          "comment": "-",
+          "room": "4 en 1",
+          "sessionsLabel": "1 / 1",
+          "sessionIndex": 1,
+          "sessionTotal": 1,
+          "invoiceOfficialUid": 620,
+          "invoiceNumber": "591",
+          "status": "Présent",
+          "subscriptionId": 2187,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/9451",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/620",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait terminé Decloturer",
+            "Samedi 1 Février 2025",
+            "11:00 - 12:00",
+            "Bilan + soin offre gratuite privilège",
+            "-",
+            "FAT Fat",
+            "-",
+            "4 en 1",
+            "1 / 1 Facture n° 591",
+            "Présent",
+            "Voir les modifications Voir Supprimer"
+          ]
+        }
+      ],
+      "orderTab": {
+        "clientOfficialUid": 775,
+        "title": "Les factures de Archive abdennour",
+        "invoices": [
+          {
+            "officialUid": 620,
+            "number": "591",
+            "status": "Non soldée",
+            "date": "10/03/2025 à 21:25:02",
+            "employee": "MEZGHENNI Oumayma",
+            "articles": "Bilan + soin offre gratuite privilège (x1) Promo 10 séances (x1)",
+            "total": 380.0,
+            "remaining": 200.0,
+            "comment": "1 ère avance",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/620"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 728,
+      "sourceRef": "OFFICIAL_CLIENT:728",
+      "listing": {
+        "officialUid": 728,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ARCHIVE BOUSLEHI",
+      "firstName": "ARCHIVE Fatma",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "53564502",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "27",
+        "label": "connaissance"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "663",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "28/09/2024"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 579,
+          "number": "551",
+          "date": "27/09/2024 à 19:24:56",
+          "employee": "Fat Fat",
+          "articles": "Bilan sans soins (x1) Cure Minceur 3 taille 15 Kg (x1) 10 séances offertes (x1)",
+          "total": 1500.01,
+          "remaining": 1500.01,
+          "comment": "",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/579"
+        }
+      ],
+      "appointments": [],
+      "orderTab": {
+        "clientOfficialUid": 728,
+        "title": "Les factures de Archive bouslehi",
+        "invoices": [
+          {
+            "officialUid": 579,
+            "number": "551",
+            "status": "Non soldée",
+            "date": "27/09/2024 à 19:24:56",
+            "employee": "FAT Fat",
+            "articles": "Bilan sans soins (x1) Cure minceur 3 taille 15 kg (x1) 10 séances offertes (x1)",
+            "total": 1500.01,
+            "remaining": 1500.01,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/579"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 672,
+      "sourceRef": "OFFICIAL_CLIENT:672",
+      "listing": {
+        "officialUid": 672,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mlle",
+      "lastName": "ENNOURI",
+      "firstName": "Ghofrane",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "29568361",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "13",
+        "label": "Facebook"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [
+        {
+          "date": "08/08/2024 à 13:41",
+          "comment": "Facture n°522 - facture annulée",
+          "action": "A contacter le 08/08/2024 à 13:41",
+          "cells": [
+            "08/08/2024 à 13:41",
+            "Facture n°522 - facture annulée",
+            "A contacter le 08/08/2024 à 13:41"
+          ]
+        }
+      ],
+      "followup": {
+        "id": "607",
+        "age": {
+          "id": "20",
+          "label": "20 ans"
+        },
+        "height": {
+          "id": "177",
+          "label": "177"
+        },
+        "activity": {
+          "id": "Etudiante",
+          "label": "Etudiante"
+        },
+        "wish": {
+          "id": "3 à 6 mois",
+          "label": "De 3 à 6 mois"
+        },
+        "size": {
+          "id": "- 3 tailles",
+          "label": "- 3 tailles"
+        },
+        "weight": {
+          "id": "- 15 Kg",
+          "label": "- 15 Kg"
+        },
+        "shape": {
+          "id": "Les 2",
+          "label": "Les 2"
+        },
+        "skin": {
+          "id": "Volume",
+          "label": "Volume"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "08/08/2024"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 551,
+          "number": "522",
+          "date": "08/08/2024 à 13:11:32",
+          "employee": "Fat Fat",
+          "articles": "Bilan + soin Offre Gratuite Privilège (x1) 10 séances offertes (x1)",
+          "total": null,
+          "remaining": 0.0,
+          "comment": "facture annulée",
+          "statusClass": [
+            "success"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/551"
+        },
+        {
+          "officialUid": 550,
+          "number": "521",
+          "date": "08/08/2024 à 13:10:41",
+          "employee": "Fat Fat",
+          "articles": "Bilan + soin Offre Gratuite Privilège (x1) 10 séances offertes (x1)",
+          "total": 0.0,
+          "remaining": 0.0,
+          "comment": "grauités",
+          "statusClass": [
+            "success"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/550"
+        },
+        {
+          "officialUid": 549,
+          "number": "520",
+          "date": "08/08/2024 à 10:06:47",
+          "employee": "Mezghenni Oumayma",
+          "articles": "Cure Minceur 3 taille 15 Kg (x1)",
+          "total": 1500.0,
+          "remaining": 1500.0,
+          "comment": "",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/549"
+        }
+      ],
+      "appointments": [],
+      "orderTab": {
+        "clientOfficialUid": 672,
+        "title": "Les factures de Ennouri",
+        "invoices": [
+          {
+            "officialUid": 551,
+            "number": "522",
+            "status": "Soldée",
+            "date": "08/08/2024 à 13:11:32",
+            "employee": "FAT Fat",
+            "articles": "Bilan + soin offre gratuite privilège (x1) 10 séances offertes (x1)",
+            "total": null,
+            "remaining": 0.0,
+            "comment": "facture annulée",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/551"
+          },
+          {
+            "officialUid": 550,
+            "number": "521",
+            "status": "Soldée",
+            "date": "08/08/2024 à 13:10:41",
+            "employee": "FAT Fat",
+            "articles": "Bilan + soin offre gratuite privilège (x1) 10 séances offertes (x1)",
+            "total": 0.0,
+            "remaining": 0.0,
+            "comment": "grauités",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/550"
+          },
+          {
+            "officialUid": 549,
+            "number": "520",
+            "status": "Non soldée",
+            "date": "08/08/2024 à 10:06:47",
+            "employee": "MEZGHENNI Oumayma",
+            "articles": "Cure minceur 3 taille 15 kg (x1)",
+            "total": 1500.0,
+            "remaining": 1500.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/549"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 368,
+      "sourceRef": "OFFICIAL_CLIENT:368",
+      "listing": {
+        "officialUid": 368,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mr",
+      "lastName": "BARHOUMI Bilel",
+      "firstName": "Bilel",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "22290110",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "13",
+        "label": "Facebook"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "1ère séance: samedi 27/05/23 à 12h (4en1). le 29/05/23: facture modifiée de pack 4 à promo Mai (18 séances à 700dt ). le 29/05/23: reste 17 sces et RAP 300dt",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 700.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 700,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "303",
+        "age": {
+          "id": "33",
+          "label": "33 ans"
+        },
+        "height": {
+          "id": "188",
+          "label": "188"
+        },
+        "activity": {
+          "id": "Travail debout",
+          "label": "Travail debout"
+        },
+        "wish": {
+          "id": "- 3 mois",
+          "label": "En moins de 3 mois"
+        },
+        "size": {
+          "id": "- 3 tailles",
+          "label": "- 3 tailles"
+        },
+        "weight": {
+          "id": "- 20 Kg",
+          "label": "- 20 Kg"
+        },
+        "shape": {
+          "id": "Haut du Corps",
+          "label": "Haut du corps"
+        },
+        "skin": {
+          "id": "Volume",
+          "label": "Volume"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "30/05/2023"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "700,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 301,
+          "number": "299",
+          "date": "29/05/2023 à 16:08:15",
+          "employee": "Zarai Nour",
+          "articles": "pack tonification 1 mois promo (x1) 3 séances presso offertes (x1)",
+          "total": 700.0,
+          "remaining": 0.0,
+          "comment": "",
+          "statusClass": [
+            "success"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/301"
+        },
+        {
+          "officialUid": 290,
+          "number": "287",
+          "date": "24/05/2023 à 12:06:33",
+          "employee": "Zarai Nour",
+          "articles": "cure minceur 4 tailles 20 kg (x1) 10 séances offertes (x1)",
+          "total": null,
+          "remaining": 700.0,
+          "comment": "",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/290"
+        }
+      ],
+      "appointments": [
+        {
+          "officialEventId": 4359,
+          "sourceRef": "OFFICIAL_EVENT:4359",
+          "clientOfficialUid": 368,
+          "billingState": "Forfait cloturer manuellement Decloturer",
+          "date": "2023-05-30",
+          "dateLabel": "Mardi 30 Mai 2023",
+          "startTime": "12:00",
+          "endTime": "13:00",
+          "timeLabel": "12:00 - 13:00",
+          "service": "3 séances presso offertes",
+          "activityId": 390,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "-",
+          "room": "Presso",
+          "sessionsLabel": "1 / 3",
+          "sessionIndex": 1,
+          "sessionTotal": 3,
+          "invoiceOfficialUid": 301,
+          "invoiceNumber": "299",
+          "status": "Présent",
+          "subscriptionId": 1179,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/4359",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/301",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait cloturer manuellement Decloturer",
+            "Mardi 30 Mai 2023",
+            "12:00 - 13:00",
+            "3 séances presso offertes",
+            "-",
+            "ZARAI Nour",
+            "-",
+            "Presso",
+            "1 / 3 Facture n° 299",
+            "Présent",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 4357,
+          "sourceRef": "OFFICIAL_EVENT:4357",
+          "clientOfficialUid": 368,
+          "billingState": "Forfait cloturer manuellement Decloturer",
+          "date": "2023-05-30",
+          "dateLabel": "Mardi 30 Mai 2023",
+          "startTime": "11:00",
+          "endTime": "12:00",
+          "timeLabel": "11:00 - 12:00",
+          "service": "Pack tonification 1 mois promo",
+          "activityId": 512,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "-",
+          "room": "Thermosudation",
+          "sessionsLabel": "1 / 14",
+          "sessionIndex": 1,
+          "sessionTotal": 14,
+          "invoiceOfficialUid": 301,
+          "invoiceNumber": "299",
+          "status": "Présent",
+          "subscriptionId": 1178,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/4357",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/301",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait cloturer manuellement Decloturer",
+            "Mardi 30 Mai 2023",
+            "11:00 - 12:00",
+            "Pack tonification 1 mois promo",
+            "-",
+            "ZARAI Nour",
+            "-",
+            "Thermosudation",
+            "1 / 14 Facture n° 299",
+            "Présent",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 4204,
+          "sourceRef": "OFFICIAL_EVENT:4204",
+          "clientOfficialUid": 368,
+          "billingState": "Forfait cloturer manuellement Decloturer",
+          "date": "2023-05-24",
+          "dateLabel": "Mercredi 24 Mai 2023",
+          "startTime": "09:00",
+          "endTime": "10:00",
+          "timeLabel": "09:00 - 10:00",
+          "service": "Bilan + soin offre gratuite privilège",
+          "activityId": 296,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "-",
+          "room": "4 en 1",
+          "sessionsLabel": "nc / 1",
+          "sessionIndex": null,
+          "sessionTotal": 1,
+          "invoiceOfficialUid": null,
+          "invoiceNumber": null,
+          "status": "RDV offert",
+          "subscriptionId": 1135,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/4204",
+          "invoiceUrl": "",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait cloturer manuellement Decloturer",
+            "Mercredi 24 Mai 2023",
+            "09:00 - 10:00",
+            "Bilan + soin offre gratuite privilège",
+            "-",
+            "ZARAI Nour",
+            "-",
+            "4 en 1",
+            "nc / 1",
+            "RDV offert",
+            "Voir les modifications Facturer Voir Supprimer"
+          ]
+        }
+      ],
+      "orderTab": {
+        "clientOfficialUid": 368,
+        "title": "Les factures de Barhoumi bilel",
+        "invoices": [
+          {
+            "officialUid": 301,
+            "number": "299",
+            "status": "Soldée",
+            "date": "29/05/2023 à 16:08:15",
+            "employee": "ZARAI Nour",
+            "articles": "Pack tonification 1 mois promo (x1) 3 séances presso offertes (x1)",
+            "total": 700.0,
+            "remaining": 0.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/301"
+          },
+          {
+            "officialUid": 290,
+            "number": "287",
+            "status": "Non soldée",
+            "date": "24/05/2023 à 12:06:33",
+            "employee": "ZARAI Nour",
+            "articles": "Cure minceur 4 tailles 20 kg (x1) 10 séances offertes (x1)",
+            "total": null,
+            "remaining": 700.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/290"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 158,
+      "sourceRef": "OFFICIAL_CLIENT:158",
+      "listing": {
+        "officialUid": 158,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "MECHRI",
+      "firstName": "Nedra",
+      "address": "Cité Olympique",
+      "postalCode": "",
+      "city": "tunis",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "98948760",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "2",
+        "label": "Passager"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "25/08/1970",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": null,
+      "totalRevenueCollectedLabel": "",
+      "exchanges": [],
+      "followup": {
+        "id": "93",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "31/03/2022"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "-900,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 77,
+          "number": "81",
+          "date": "31/03/2022 à 12:00:47",
+          "employee": "Fat Fat",
+          "articles": "cure minceur 20 kg (x1)",
+          "total": 1900.0,
+          "remaining": 1400.0,
+          "comment": "",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/77"
+        },
+        {
+          "officialUid": 76,
+          "number": "79",
+          "date": "30/03/2022 à 19:28:06",
+          "employee": "Kalia Haithem",
+          "articles": "Bilan + soin Offre Gratuite Privilège (x1) cure minceur 20 kg (x1)",
+          "total": null,
+          "remaining": 1400.0,
+          "comment": "",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/76"
+        }
+      ],
+      "appointments": [
+        {
+          "officialEventId": 794,
+          "sourceRef": "OFFICIAL_EVENT:794",
+          "clientOfficialUid": 158,
+          "billingState": "Fin de Forfait",
+          "date": "2022-04-01",
+          "dateLabel": "Vendredi 1 Avril 2022",
+          "startTime": "15:00",
+          "endTime": "16:30",
+          "timeLabel": "15:00 - 16:30",
+          "service": "Cure minceur 4 tailles 20 kg",
+          "activityId": 550,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "-",
+          "room": "4 en 1",
+          "sessionsLabel": "nc / 35",
+          "sessionIndex": null,
+          "sessionTotal": 35,
+          "invoiceOfficialUid": 77,
+          "invoiceNumber": "81",
+          "status": "Annulation",
+          "subscriptionId": 299,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/794",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/77",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Vendredi 1 Avril 2022",
+            "15:00 - 16:30",
+            "Cure minceur 4 tailles 20 kg",
+            "-",
+            "ZARAI Nour",
+            "-",
+            "4 en 1",
+            "nc / 35 Facture n° 81",
+            "Annulation",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 781,
+          "sourceRef": "OFFICIAL_EVENT:781",
+          "clientOfficialUid": 158,
+          "billingState": "Fin de Forfait",
+          "date": "2022-04-01",
+          "dateLabel": "Vendredi 1 Avril 2022",
+          "startTime": "14:15",
+          "endTime": "15:45",
+          "timeLabel": "14:15 - 15:45",
+          "service": "Cure minceur 4 tailles 20 kg",
+          "activityId": 550,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "menstruations",
+          "room": "Thermosudation",
+          "sessionsLabel": "nc / 35",
+          "sessionIndex": null,
+          "sessionTotal": 35,
+          "invoiceOfficialUid": null,
+          "invoiceNumber": null,
+          "status": "Annulation",
+          "subscriptionId": 296,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/781",
+          "invoiceUrl": "",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Vendredi 1 Avril 2022",
+            "14:15 - 15:45",
+            "Cure minceur 4 tailles 20 kg",
+            "-",
+            "ZARAI Nour",
+            "menstruations",
+            "Thermosudation",
+            "nc / 35",
+            "Annulation",
+            "Voir les modifications Facturer Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 769,
+          "sourceRef": "OFFICIAL_EVENT:769",
+          "clientOfficialUid": 158,
+          "billingState": "Forfait terminé Decloturer",
+          "date": "2022-03-30",
+          "dateLabel": "Mercredi 30 Mars 2022",
+          "startTime": "14:30",
+          "endTime": "15:30",
+          "timeLabel": "14:30 - 15:30",
+          "service": "Bilan + soin offre gratuite privilège",
+          "activityId": 296,
+          "voucherNumber": "-",
+          "employee": "ZARAI Nour",
+          "comment": "-",
+          "room": "4 en 1",
+          "sessionsLabel": "1 / 1",
+          "sessionIndex": 1,
+          "sessionTotal": 1,
+          "invoiceOfficialUid": 76,
+          "invoiceNumber": "79",
+          "status": "Présent",
+          "subscriptionId": 297,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/769",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/76",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait terminé Decloturer",
+            "Mercredi 30 Mars 2022",
+            "14:30 - 15:30",
+            "Bilan + soin offre gratuite privilège",
+            "-",
+            "ZARAI Nour",
+            "-",
+            "4 en 1",
+            "1 / 1 Facture n° 79",
+            "Présent",
+            "Voir les modifications Voir Supprimer"
+          ]
+        }
+      ],
+      "orderTab": {
+        "clientOfficialUid": 158,
+        "title": "Les factures de mechri",
+        "invoices": [
+          {
+            "officialUid": 77,
+            "number": "81",
+            "status": "Non soldée",
+            "date": "31/03/2022 à 12:00:47",
+            "employee": "FAT Fat",
+            "articles": "Cure minceur 20 kg (x1)",
+            "total": 1900.0,
+            "remaining": 1400.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/77"
+          },
+          {
+            "officialUid": 76,
+            "number": "79",
+            "status": "Non soldée",
+            "date": "30/03/2022 à 19:28:06",
+            "employee": "KALIA Haithem",
+            "articles": "Bilan + soin offre gratuite privilège (x1) Cure minceur 20 kg (x1)",
+            "total": null,
+            "remaining": 1400.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/76"
+          }
+        ]
+      }
+    },
+    {
+      "officialUid": 39,
+      "sourceRef": "OFFICIAL_CLIENT:39",
+      "listing": {
+        "officialUid": 39,
+        "kind": "",
+        "civility": "",
+        "lastName": "",
+        "firstName": "",
+        "origin": "",
+        "location": "",
+        "phoneListing": "",
+        "smsListing": "",
+        "newsletterListing": "",
+        "page": null
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ARCHIVE ARCHIVE LAMBOUBA",
+      "firstName": "ARCHIVE ARCHIVE Zohra",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "22588966",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "27",
+        "label": "connaissance"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "4",
+        "label": "KALIA Haithem"
+      },
+      "comments": "",
+      "smsAccepted": false,
+      "newsletterAccepted": false,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "09/01/2022"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 8,
+          "number": "8",
+          "date": "09/01/2022 à 14:15:08",
+          "employee": "Kalia Haithem",
+          "articles": "dem-jambe+visage 6 séances promo (x1)",
+          "total": 0.0,
+          "remaining": 0.0,
+          "comment": "",
+          "statusClass": [
+            "success"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/8"
+        }
+      ],
+      "appointments": [
+        {
+          "officialEventId": 30,
+          "sourceRef": "OFFICIAL_EVENT:30",
+          "clientOfficialUid": 39,
+          "billingState": "Fin de Forfait",
+          "date": "2022-01-10",
+          "dateLabel": "Lundi 10 Janvier 2022",
+          "startTime": "09:15",
+          "endTime": "10:00",
+          "timeLabel": "09:15 - 10:00",
+          "service": "Promo demi-jambe+visage 6 séances",
+          "activityId": 534,
+          "voucherNumber": "-",
+          "employee": "KALIA Haithem",
+          "comment": "-",
+          "room": "Thermosudation",
+          "sessionsLabel": "1 / 6",
+          "sessionIndex": 1,
+          "sessionTotal": 6,
+          "invoiceOfficialUid": 8,
+          "invoiceNumber": "8",
+          "status": "Présent",
+          "subscriptionId": 23,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/30",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/8",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Lundi 10 Janvier 2022",
+            "09:15 - 10:00",
+            "Promo demi-jambe+visage 6 séances",
+            "-",
+            "KALIA Haithem",
+            "-",
+            "Thermosudation",
+            "1 / 6 Facture n° 8",
+            "Présent",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 32,
+          "sourceRef": "OFFICIAL_EVENT:32",
+          "clientOfficialUid": 39,
+          "billingState": "Fin de Forfait",
+          "date": "2022-01-08",
+          "dateLabel": "Samedi 8 Janvier 2022",
+          "startTime": "09:15",
+          "endTime": "10:00",
+          "timeLabel": "09:15 - 10:00",
+          "service": "Promo demi-jambe+visage 6 séances",
+          "activityId": 534,
+          "voucherNumber": "-",
+          "employee": "KALIA Haithem",
+          "comment": "-",
+          "room": "Thermosudation",
+          "sessionsLabel": "2 / 6",
+          "sessionIndex": 2,
+          "sessionTotal": 6,
+          "invoiceOfficialUid": 8,
+          "invoiceNumber": "8",
+          "status": "Présent",
+          "subscriptionId": 23,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/32",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/8",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Samedi 8 Janvier 2022",
+            "09:15 - 10:00",
+            "Promo demi-jambe+visage 6 séances",
+            "-",
+            "KALIA Haithem",
+            "-",
+            "Thermosudation",
+            "2 / 6 Facture n° 8",
+            "Présent",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        }
+      ],
+      "orderTab": {
+        "clientOfficialUid": 39,
+        "title": "Les factures de Archive archive lambouba",
+        "invoices": [
+          {
+            "officialUid": 8,
+            "number": "8",
+            "status": "Soldée",
+            "date": "09/01/2022 à 14:15:08",
+            "employee": "KALIA Haithem",
+            "articles": "Dem-jambe+visage 6 séances promo (x1)",
+            "total": 0.0,
+            "remaining": 0.0,
+            "comment": "Modifier",
+            "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/8"
+          }
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

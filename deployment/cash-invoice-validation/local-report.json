@@ -1,0 +1,191 @@
+{
+  "appUrl": "http://127.0.0.1:7111/app.html#lf",
+  "marker": "TEST-CLIENT-SYNC-20261225131736588",
+  "invoiceRef": "98204656588",
+  "checks": [
+    {
+      "name": "Les mouvements restent protégés sans authentification",
+      "passed": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "name": "Le backend autorise l’origine réelle du frontend",
+      "passed": true,
+      "detail": {
+        "status": 204,
+        "allowOrigin": "http://127.0.0.1:7111"
+      }
+    },
+    {
+      "name": "Mouvement réel 31394 présenté comme une avance BF pack1",
+      "passed": true,
+      "detail": {
+        "amount": "100.000",
+        "displayKind": "client_advance",
+        "displayDescription": "Avance sur facture n° 891 — BF pack1"
+      }
+    },
+    {
+      "name": "Mouvement réel 31398 présenté comme le solde de la facture 882",
+      "passed": true,
+      "detail": {
+        "amount": "300.000",
+        "displayKind": "client_payment",
+        "displayDescription": "Solde de la facture n° 882 — pack tonification 1 mois promo"
+      }
+    },
+    {
+      "name": "Les descriptions brutes et montants réels ne sont pas réécrits",
+      "passed": true
+    },
+    {
+      "name": "Le bouton + Ajouter une prestation ouvre les deux listes",
+      "passed": true
+    },
+    {
+      "name": "La sélection remplit libellé, tarif 40 DT et séances",
+      "passed": true,
+      "detail": {
+        "lib": "Bilan + soin promo 40dt",
+        "price": "40",
+        "sessions": "1"
+      }
+    },
+    {
+      "name": "La nouvelle prestation et le total 100 DT sont réellement enregistrés",
+      "passed": true,
+      "detail": {
+        "total": "100.000",
+        "lines": [
+          {
+            "invoice_id": 180004,
+            "source_ref": null,
+            "position": 1,
+            "label": "Coaching diétetique",
+            "quantity": "1.00",
+            "unit_price_ttc": "60.000000",
+            "discount_ttc": "0.000",
+            "tax_rate": "19.00",
+            "sessions_count": "1.00",
+            "discount_text": "-",
+            "unit_price_ht": "50.420",
+            "line_total_ttc": "60.000"
+          },
+          {
+            "invoice_id": 180004,
+            "source_ref": null,
+            "position": 2,
+            "label": "Bilan + soin promo 40dt",
+            "quantity": "1.00",
+            "unit_price_ttc": "40.000000",
+            "discount_ttc": "0.000",
+            "tax_rate": "19.00",
+            "sessions_count": "1.00",
+            "discount_text": "-",
+            "unit_price_ht": "33.613",
+            "line_total_ttc": "40.000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Les règlements 40 + 60 soldent exactement la facture",
+      "passed": true,
+      "detail": {
+        "paid": "100.000",
+        "status": "paid"
+      }
+    },
+    {
+      "name": "Le premier règlement est une avance avec libellé métier",
+      "passed": true,
+      "detail": {
+        "id": 181392,
+        "date": "2026-12-25",
+        "account": "caisse",
+        "amount": "40.000",
+        "method": "espece",
+        "kind": "client_payment",
+        "counterparty": null,
+        "description": "Facture 98204656588",
+        "clientId": 180003,
+        "clientName": "TEST-CLIENT-SYNC-20261225131736588 Synthétique",
+        "invoiceId": 180004,
+        "paymentId": 158254,
+        "advanceId": null,
+        "expenseId": null,
+        "expenseCategory": null,
+        "expenseLabel": null,
+        "transferGroup": null,
+        "chequeBank": null,
+        "chequeNumber": null,
+        "createdBy": "fat",
+        "voidedAt": null,
+        "reviewFlag": 0,
+        "reviewReasons": null,
+        "displayKind": "client_advance",
+        "displayDescription": "Avance sur facture n° 98204656588 — Coaching diétetique"
+      }
+    },
+    {
+      "name": "Le second règlement est le solde avec libellé métier",
+      "passed": true,
+      "detail": {
+        "id": 181393,
+        "date": "2026-12-25",
+        "account": "caisse",
+        "amount": "60.000",
+        "method": "espece",
+        "kind": "client_payment",
+        "counterparty": null,
+        "description": "Facture 98204656588",
+        "clientId": 180003,
+        "clientName": "TEST-CLIENT-SYNC-20261225131736588 Synthétique",
+        "invoiceId": 180004,
+        "paymentId": 158255,
+        "advanceId": null,
+        "expenseId": null,
+        "expenseCategory": null,
+        "expenseLabel": null,
+        "transferGroup": null,
+        "chequeBank": null,
+        "chequeNumber": null,
+        "createdBy": "fat",
+        "voidedAt": null,
+        "reviewFlag": 0,
+        "reviewReasons": null,
+        "displayKind": "client_payment",
+        "displayDescription": "Solde de la facture n° 98204656588 — Coaching diétetique"
+      }
+    },
+    {
+      "name": "La Trésorerie affiche Avance et Règlement sans référence technique",
+      "passed": true
+    },
+    {
+      "name": "Le détail du mouvement utilise aussi le libellé métier",
+      "passed": true
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "httpErrors": [],
+  "cleaned": true,
+  "ok": true,
+  "auditNote": "Mouvements annulés conservés pour audit ; client actif supprimé séparément.",
+  "cleanupDetails": {
+    "remainingInvoice": null,
+    "remainingActiveClients": [],
+    "remainingMovements": [],
+    "cashReturnedToBaseline": true
+  },
+  "finalChecks": {
+    "noExceptions": true,
+    "noConsoleErrors": true,
+    "noHttpErrors": true
+  },
+  "chromeStopped": true,
+  "profileRemoved": true
+}

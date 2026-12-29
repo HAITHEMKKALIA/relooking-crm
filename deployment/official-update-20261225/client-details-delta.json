@@ -1,0 +1,560 @@
+{
+  "count": 3,
+  "clients": [
+    {
+      "officialUid": 1167,
+      "sourceRef": "OFFICIAL_CLIENT:1167",
+      "listing": {
+        "officialUid": 1167,
+        "kind": "Client",
+        "civility": "Mr",
+        "lastName": "KALIA",
+        "firstName": "Haithem",
+        "origin": "connaissance",
+        "location": "Kram - 2015 - TUNISIE",
+        "phoneListing": "Non précisé 54372272",
+        "page": 7
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mr",
+      "lastName": "KALIA",
+      "firstName": "Haithem",
+      "address": "Kram",
+      "postalCode": "2015",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "54372272",
+      "mobile": "",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "27",
+        "label": "connaissance"
+      },
+      "ageRange": {
+        "id": "2",
+        "label": "30 à 39 ans"
+      },
+      "birthday": "06/01/1988",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "3",
+        "label": "FAT Fat"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "1102",
+        "age": {
+          "id": "38",
+          "label": "38 ans"
+        },
+        "height": {
+          "id": "178",
+          "label": "178"
+        },
+        "activity": {
+          "id": "Travail assis",
+          "label": "Travail assis"
+        },
+        "wish": {
+          "id": "- 3 mois",
+          "label": "En moins de 3 mois"
+        },
+        "size": {
+          "id": "- 2 tailles",
+          "label": "- 2 tailles"
+        },
+        "weight": {
+          "id": "- 15 Kg",
+          "label": "- 15 Kg"
+        },
+        "shape": {
+          "id": "Bas du Corps",
+          "label": "Bas du corps"
+        },
+        "skin": {
+          "id": "Volume",
+          "label": "Volume"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "Pas de visite"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [],
+      "appointments": []
+    },
+    {
+      "officialUid": 1168,
+      "sourceRef": "OFFICIAL_CLIENT:1168",
+      "listing": {
+        "officialUid": 1168,
+        "kind": "Client",
+        "civility": "",
+        "lastName": "ABED ELHAK",
+        "firstName": "Maryem",
+        "origin": "Passager",
+        "location": "- - TUNISIE",
+        "phoneListing": "Non précisé Non précisé",
+        "page": 1
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "ABED ELHAK",
+      "firstName": "Maryem",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "2",
+        "label": "Passager"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 160.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 160,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "1103",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "2"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "25/12/2026"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "160,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "160,00 DT"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "officialUid": 951,
+          "number": "903",
+          "date": "25/12/2026 à 13:05:21",
+          "employee": "Fat Fat",
+          "articles": "Bilan + soin Offre Gratuite Privilège (x1) Cure Minceur 3 taille 15 Kg (x1) 10 séances offertes (x1)",
+          "total": 1500.01,
+          "remaining": 1340.01,
+          "comment": "Ouverture facture",
+          "statusClass": [
+            "danger"
+          ],
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951"
+        }
+      ],
+      "appointments": [
+        {
+          "officialEventId": 13976,
+          "sourceRef": "OFFICIAL_EVENT:13976",
+          "clientOfficialUid": 1168,
+          "billingState": "Fin de Forfait",
+          "date": "2026-12-28",
+          "dateLabel": "Lundi 28 Décembre 2026",
+          "startTime": "09:00",
+          "endTime": "10:00",
+          "timeLabel": "09:00 - 10:00",
+          "service": "Cure minceur 3 taille 15 kg",
+          "activityId": 280,
+          "voucherNumber": "-",
+          "employee": "JENDOUBI Raoua",
+          "comment": "-",
+          "room": "Cryo + bilan",
+          "sessionsLabel": "2 / 25",
+          "sessionIndex": 2,
+          "sessionTotal": 25,
+          "invoiceOfficialUid": 951,
+          "invoiceNumber": "903",
+          "status": "Présent",
+          "subscriptionId": 3196,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13976",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Lundi 28 Décembre 2026",
+            "09:00 - 10:00",
+            "Cure minceur 3 taille 15 kg",
+            "-",
+            "JENDOUBI Raoua",
+            "-",
+            "Cryo + bilan",
+            "2 / 25 Facture n° 903",
+            "Présent",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 13975,
+          "sourceRef": "OFFICIAL_EVENT:13975",
+          "clientOfficialUid": 1168,
+          "billingState": "Fin de Forfait",
+          "date": "2026-12-25",
+          "dateLabel": "Vendredi 25 Décembre 2026",
+          "startTime": "10:30",
+          "endTime": "11:30",
+          "timeLabel": "10:30 - 11:30",
+          "service": "Cure minceur 3 taille 15 kg",
+          "activityId": 280,
+          "voucherNumber": "-",
+          "employee": "JENDOUBI Raoua",
+          "comment": "-",
+          "room": "4 en 1",
+          "sessionsLabel": "1 / 25",
+          "sessionIndex": 1,
+          "sessionTotal": 25,
+          "invoiceOfficialUid": 951,
+          "invoiceNumber": "903",
+          "status": "Présent",
+          "subscriptionId": 3196,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13975",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951",
+          "rowClass": [],
+          "rawCells": [
+            "Fin de Forfait",
+            "Vendredi 25 Décembre 2026",
+            "10:30 - 11:30",
+            "Cure minceur 3 taille 15 kg",
+            "-",
+            "JENDOUBI Raoua",
+            "-",
+            "4 en 1",
+            "1 / 25 Facture n° 903",
+            "Présent",
+            "Voir les modifications Ordonner Voir Supprimer"
+          ]
+        },
+        {
+          "officialEventId": 13962,
+          "sourceRef": "OFFICIAL_EVENT:13962",
+          "clientOfficialUid": 1168,
+          "billingState": "Forfait terminé Decloturer",
+          "date": "2026-12-24",
+          "dateLabel": "Jeudi 24 Décembre 2026",
+          "startTime": "13:15",
+          "endTime": "14:15",
+          "timeLabel": "13:15 - 14:15",
+          "service": "Bilan + soin offre gratuite privilège",
+          "activityId": 296,
+          "voucherNumber": "-",
+          "employee": "MEZGHENNI Oumayma",
+          "comment": "photo+regime/1500dt",
+          "room": "4 en 1",
+          "sessionsLabel": "1 / 1",
+          "sessionIndex": 1,
+          "sessionTotal": 1,
+          "invoiceOfficialUid": 951,
+          "invoiceNumber": "903",
+          "status": "Présent",
+          "subscriptionId": 3193,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13962",
+          "invoiceUrl": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait terminé Decloturer",
+            "Jeudi 24 Décembre 2026",
+            "13:15 - 14:15",
+            "Bilan + soin offre gratuite privilège",
+            "-",
+            "MEZGHENNI Oumayma",
+            "photo+regime/1500dt",
+            "4 en 1",
+            "1 / 1 Facture n° 903",
+            "Présent",
+            "Voir les modifications Voir Supprimer"
+          ]
+        }
+      ]
+    },
+    {
+      "officialUid": 1169,
+      "sourceRef": "OFFICIAL_CLIENT:1169",
+      "listing": {
+        "officialUid": 1169,
+        "kind": "",
+        "civility": "",
+        "lastName": "BOU ZIDEN",
+        "firstName": "Aicha",
+        "origin": "Passager",
+        "location": "- - TUNISIE",
+        "phoneListing": "94332002 Non précisé",
+        "page": 3
+      },
+      "kind": "Client",
+      "kindId": "client",
+      "civility": "Mme",
+      "lastName": "BOU ZIDEN",
+      "firstName": "Aicha",
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "email": "",
+      "phone": "",
+      "mobile": "94332002",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "mobileCountryCode": "216",
+      "otherPhone": "",
+      "origin": {
+        "id": "2",
+        "label": "Passager"
+      },
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": "0",
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": "0",
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 0.0,
+      "totalRevenueCollectedLabel": "CA Total encaissé : 0,00 DT",
+      "exchanges": [],
+      "followup": {
+        "id": "1104",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "0"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "Pas de visite"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoices": [],
+      "appointments": [
+        {
+          "officialEventId": 13972,
+          "sourceRef": "OFFICIAL_EVENT:13972",
+          "clientOfficialUid": 1169,
+          "billingState": "Forfait terminé Decloturer",
+          "date": "2026-12-28",
+          "dateLabel": "Lundi 28 Décembre 2026",
+          "startTime": "15:00",
+          "endTime": "16:00",
+          "timeLabel": "15:00 - 16:00",
+          "service": "Soin du visage anti-âge 50 min",
+          "activityId": 519,
+          "voucherNumber": "-",
+          "employee": "JENDOUBI Raoua",
+          "comment": "paiement",
+          "room": "Depil / radio fréquence/ cavitation",
+          "sessionsLabel": "1 / 1",
+          "sessionIndex": 1,
+          "sessionTotal": 1,
+          "invoiceOfficialUid": null,
+          "invoiceNumber": null,
+          "status": "Présent",
+          "subscriptionId": 3195,
+          "detailUrl": "https://belvedere.crm.easy-beaute.com/planning/index/detail/id/13972",
+          "invoiceUrl": "",
+          "rowClass": [],
+          "rawCells": [
+            "Forfait terminé Decloturer",
+            "Lundi 28 Décembre 2026",
+            "15:00 - 16:00",
+            "Soin du visage anti-âge 50 min",
+            "-",
+            "JENDOUBI Raoua",
+            "paiement",
+            "Depil / radio fréquence/ cavitation",
+            "1 / 1",
+            "Présent",
+            "Voir les modifications Facturer Voir Supprimer"
+          ]
+        }
+      ]
+    }
+  ]
+}

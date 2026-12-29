@@ -1,0 +1,57 @@
+{
+  "officialCount": 9,
+  "devCount": 3,
+  "missing": [
+    13975,
+    13963,
+    13964,
+    13939,
+    13965,
+    13967
+  ],
+  "different": [
+    {
+      "officialEventId": 13919,
+      "differences": [
+        {
+          "field": "employee",
+          "official": "MEZGHENNI Oumayma",
+          "dev": "JENDOUBI Raoua"
+        }
+      ]
+    },
+    {
+      "officialEventId": 13908,
+      "differences": [
+        {
+          "field": "employee",
+          "official": "MEZGHENNI Oumayma",
+          "dev": "JENDOUBI Raoua"
+        },
+        {
+          "field": "room",
+          "official": "4 en 1",
+          "dev": "Depil / radio fréquence/ cavitation"
+        },
+        {
+          "field": "sessionIndex",
+          "official": 2,
+          "dev": 1
+        }
+      ]
+    }
+  ],
+  "same": [
+    13932
+  ],
+  "localOnly": [],
+  "invoiceOfficialUids": [
+    905,
+    909,
+    934,
+    935,
+    950,
+    951,
+    952
+  ]
+}

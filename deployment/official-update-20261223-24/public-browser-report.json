@@ -1,0 +1,128 @@
+{
+  "checks": [
+    {
+      "name": "Connexion et chargement de la version publique",
+      "passed": true
+    },
+    {
+      "name": "Planning public : RDV 13902 à 13:15 en cabine 4 en 1",
+      "passed": true,
+      "detail": {
+        "start": "2026-12-24 13:15:00",
+        "end": "2026-12-24 14:15:00",
+        "room": "4 en 1"
+      }
+    },
+    {
+      "name": "Planning public : RDV annulé 13941 sans compteur de séance",
+      "passed": true,
+      "detail": {
+        "status": "Annulation",
+        "sessionIndex": null,
+        "sessionTotal": null
+      }
+    },
+    {
+      "name": "Le rendez-vous local supplémentaire est conservé",
+      "passed": true,
+      "detail": 14
+    },
+    {
+      "name": "La carte planning publique de KHEMIRI Mouna est affichée",
+      "passed": true,
+      "detail": "KHEMIRI Mouna\n€\n✎\n✕\nCURE MINCEUR 4 TAILLES 20 KG\nJENDOUBI Raoua\nPaiement +bilan Séance 31/35"
+    },
+    {
+      "name": "Facture 859 : séance corrigée visible",
+      "passed": true,
+      "detail": {
+        "sessions": 31
+      }
+    },
+    {
+      "name": "Facture 857 : séances des 23 et 25 décembre à jour",
+      "passed": true
+    },
+    {
+      "name": "Facture 864 : la séance annulée obsolète est retirée",
+      "passed": true,
+      "detail": {
+        "ref": "864",
+        "sessions": 8,
+        "text": "FACTURE N° 864\nFAIRE UN AVOIR / ANNULER LA FACTURE\nAJOUTER/MODIFIER PAIEMENTS\nMme DAHMEN manel\n☎ 54487469\nTUNISIE\nDate\n29/09/2026\nFacture n°\n864\nType de paiement\nEspèce\nEmployé\nJENDOUBI Raoua\nPRESTATIONS\nLIBELLÉ\nSÉANCES\nQTÉ\nREMISE\nTVA\nUHT\nTTC REMISÉ\nMinceur - Bilan + soin Offre Gratuite Privilège\n1.00\n1\n-\n19,00%\n0,00 DT\n0,00 DT\nMinceur - BF pack2\n20.00\n1\n-\n19,00%\n714,29 DT\n850,00 DT\nTotal commande\n850,00 DT\nRemise globale\n0 €\nTotal Remise\n0,00 DT\nTotal HT remisé\n714,29 DT\nTotal Tva\n135,71 DT\nTot"
+      }
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur console applicative",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "ok": true,
+  "chromePid": 11644,
+  "planningDiagnostics": {
+    "hash": "#pj",
+    "text": "⏮ SEM. PRÉC.\n‹\n⌂\n▦ JEUDI  \n24/12/2026\n›\nSEM. SUIV. ⏭\nToutes les cabines\nPresso\nThermosudation\n4 en 1\nCryo + bilan\nDepil / radio fréquence/ cavitation\nTous les employés\nJENDOUBI Raoua\nKALIA Haithem\nMEZGHENNI Oumayma\nZARAI Nour\nFAT Fat\nSOMAI Myriam\n⎙ IMPRIMER LE FORMAT PDF\n✥\nRDV À DÉPLACER.\nESTIMATION : 317 DT\n€ vert : facture payée en totalité\n€ orange : avance ou paiement partiel\n€ rouge : aucun paiement ni avance\n barre du haut : couleur de l'employé\nHOR\nPRESSO\nTHERMOSUDATION\n4 EN 1\nCRYO + BILAN\nDEPIL / RADIO FRÉQUENCE/ CAVITATION\n08h00\n08h15\n08h30\n08h45\n09h00\n09h15\n09h30\n09h45\n10h00\n10h15\n10h30\n10h45\n11h00\n11h15\n11h30\n11h45\n12h00\n12h15\n12h30\n12h45\n13h00\n13h15\n13h30\n13h45\n14h00\n14h15\n14h30\n14h45\n15h00\n15h15\n15h30\n15h45\n16h00\n16h15\n16h30\n16h45\n17h00\n17h15\n17h30\n17h45\n18h00\n18h15\n18h30\n18h45\n19h00\n19h15\n19h30\n19h45\nDAHMEN manel\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nJEMMI Ghofrane\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nSéance 17/20\nBARHOUMI Radhouene\n€\n✎\n✕\nCURE MINCEUR 3 TAILLE 15 KG\nFAT Fat\nhygiene de vie+ mesures+photos Séance 1/25\nKHEMIRI Mouna\n€\n✎\n✕\nCURE MINCEUR 4 TAILLES 20 KG\nJENDOUBI Raoua\nPaiement +bilan Séance 31/35\nHAMMOUDI Sofiene\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nSéance 11/20\nTaghouti Naiim\n€\n✎\n✕\n10 séances offertes\nJENDOUBI Raoua\nSéance 7/10\nTaghouti Naiim\n€\n✎\n✕\n10 séances offertes\nJENDOUBI Raoua\nSéance 6/10\nNABLI Arij\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nSéance 14/20",
+    "cards": [
+      {
+        "id": "srv-137623",
+        "className": "rv mine",
+        "text": "DAHMEN manel\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua"
+      },
+      {
+        "id": "srv-137646",
+        "className": "rv mine",
+        "text": "JEMMI Ghofrane\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nSéance 17/20"
+      },
+      {
+        "id": "srv-137614",
+        "className": "rv mine",
+        "text": "BARHOUMI Radhouene\n€\n✎\n✕\nCURE MINCEUR 3 TAILLE 15 KG\nFAT Fat\nhygiene de vie+ mesures+photos Séance 1/25"
+      },
+      {
+        "id": "srv-137652",
+        "className": "rv mine",
+        "text": "KHEMIRI Mouna\n€\n✎\n✕\nCURE MINCEUR 4 TAILLES 20 KG\nJENDOUBI Raoua\nPaiement +bilan Séance 31/35"
+      },
+      {
+        "id": "srv-137643",
+        "className": "rv mine",
+        "text": "HAMMOUDI Sofiene\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nSéance 11/20"
+      },
+      {
+        "id": "srv-137667",
+        "className": "rv mine",
+        "text": "Taghouti Naiim\n€\n✎\n✕\n10 séances offertes\nJENDOUBI Raoua\nSéance 7/10"
+      },
+      {
+        "id": "srv-137668",
+        "className": "rv mine",
+        "text": "Taghouti Naiim\n€\n✎\n✕\n10 séances offertes\nJENDOUBI Raoua\nSéance 6/10"
+      },
+      {
+        "id": "srv-137662",
+        "className": "rv mine",
+        "text": "NABLI Arij\n€\n✎\n✕\nBF PACK2\nJENDOUBI Raoua\nSéance 14/20"
+      }
+    ],
+    "filters": [
+      {
+        "id": "pj-cab",
+        "value": "Toutes les cabines"
+      },
+      {
+        "id": "pj-emp",
+        "value": "Tous les employés"
+      }
+    ]
+  },
+  "chromeStopped": true,
+  "profileRemoved": true
+}

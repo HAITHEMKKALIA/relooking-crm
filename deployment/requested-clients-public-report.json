@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "name": "Les sept ID supprimés sont absents de la base active publique",
+      "passed": true,
+      "detail": [
+        "90004",
+        "90007",
+        "90005",
+        "90003",
+        "90002",
+        "90001",
+        "90006"
+      ]
+    },
+    {
+      "name": "Les trois fiches d’origine similaires sont conservées",
+      "passed": true,
+      "detail": [
+        {
+          "id": 135,
+          "last": "BARHOUMI",
+          "first": "Bilel"
+        },
+        {
+          "id": 322,
+          "last": "BOUSLEHI",
+          "first": "Fatma"
+        },
+        {
+          "id": 662,
+          "last": "KHADHRAOUI",
+          "first": "Sirine"
+        }
+      ]
+    },
+    {
+      "name": "Recherche ABDENNOUR : la fiche 90004 a disparu",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Recherche LAMBOUBA : la fiche 90007 a disparu",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Recherche BOUSLEHI : la fiche 90005 a disparu",
+      "passed": true,
+      "detail": [
+        "322"
+      ]
+    },
+    {
+      "name": "Recherche DENGUIZLI : la fiche 90003 a disparu",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Recherche ELLOMI : la fiche 90002 a disparu",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Recherche KHADHRAOUI : la fiche 90001 a disparu",
+      "passed": true,
+      "detail": [
+        "663",
+        "662"
+      ]
+    },
+    {
+      "name": "Recherche BARHOUMI : la fiche 90006 a disparu",
+      "passed": true,
+      "detail": [
+        "60001",
+        "135",
+        "134"
+      ]
+    },
+    {
+      "name": "Aucune exception JavaScript",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur console applicative",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "ok": true,
+  "chromePid": 23136,
+  "activeClientCount": 1060,
+  "searches": {
+    "ABDENNOUR": [],
+    "LAMBOUBA": [],
+    "BOUSLEHI": [
+      "322"
+    ],
+    "DENGUIZLI": [],
+    "ELLOMI": [],
+    "KHADHRAOUI": [
+      "663",
+      "662"
+    ],
+    "BARHOUMI": [
+      "60001",
+      "135",
+      "134"
+    ]
+  },
+  "chromeStopped": true,
+  "profileRemoved": true
+}

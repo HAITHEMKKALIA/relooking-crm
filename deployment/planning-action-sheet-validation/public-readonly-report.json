@@ -1,0 +1,52 @@
+{
+  "url": "https://sfwoy3gc7xxme.kimi.page/app.html#pj",
+  "readOnly": true,
+  "checks": [
+    {
+      "name": "Le site public charge la détection partagée des statuts",
+      "passed": true
+    },
+    {
+      "name": "Un vrai statut Annulation est barré sur le site public avec €, modifier et ＋ visibles",
+      "passed": true,
+      "detail": {
+        "id": "srv-11886",
+        "date": "2022-01-14",
+        "status": "Annulation",
+        "cancelled": true,
+        "decoration": "line-through",
+        "buttons": true
+      }
+    },
+    {
+      "name": "Un rendez-vous actif réel reste non barré",
+      "passed": true,
+      "detail": {
+        "id": "srv-47618",
+        "date": "2021-12-24",
+        "status": "Présent",
+        "cancelled": false,
+        "decoration": "none"
+      }
+    },
+    {
+      "name": "Aucune exception JavaScript publique",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur console publique",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Aucune erreur HTTP publique",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "httpErrors": [],
+  "ok": true
+}

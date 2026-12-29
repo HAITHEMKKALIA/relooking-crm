@@ -1,0 +1,62 @@
+{
+  "marker": "TEST-FACTURE-20261223T214048176217Z",
+  "steps": [
+    {
+      "name": "invalid_empty_invoice_rejected"
+    },
+    {
+      "name": "create_and_read",
+      "id": 90002,
+      "lines": 1
+    },
+    {
+      "name": "update_without_justification_rejected"
+    },
+    {
+      "name": "add_line_payment_and_history",
+      "lines": 2,
+      "payments": 1
+    },
+    {
+      "name": "remove_line",
+      "lines": 1
+    },
+    {
+      "name": "second_payment",
+      "payments": 2,
+      "paid": "75.000"
+    },
+    {
+      "name": "credit_without_comment_rejected"
+    },
+    {
+      "name": "credit_and_history",
+      "credit": "20.000",
+      "creditId": 30001,
+      "historyRows": 3
+    },
+    {
+      "name": "date_filter_and_search",
+      "found": true
+    },
+    {
+      "name": "cleanup",
+      "status": 200,
+      "response": {
+        "ok": true,
+        "id": 90002
+      }
+    },
+    {
+      "name": "cleanup_verified",
+      "movementsFound": 2,
+      "activeMovements": 0
+    },
+    {
+      "name": "cash_baseline_verified",
+      "unchanged": true
+    }
+  ],
+  "cleaned": true,
+  "cashReturnedToBaseline": true
+}

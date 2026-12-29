@@ -1,0 +1,235 @@
+{
+  "count": 2,
+  "clients": [
+    {
+      "officialUid": 1166,
+      "legacySourceRef": null,
+      "matchExistingId": 60002,
+      "kind": "Client",
+      "civility": "Mr",
+      "lastName": "BRIK",
+      "firstName": "Rabii",
+      "email": "",
+      "phone": "29588134",
+      "mobile": "",
+      "mobileCountryCode": "216",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "otherPhone": "",
+      "origin": {
+        "id": "27",
+        "label": "connaissance"
+      },
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": 0,
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": 0.0,
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 0.0,
+      "exchanges": [],
+      "followup": {
+        "id": "1101",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "3"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "22/12/2026"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoiceOfficialUids": [
+        949
+      ]
+    },
+    {
+      "officialUid": 1165,
+      "legacySourceRef": null,
+      "matchExistingId": 60001,
+      "kind": "Client",
+      "civility": "Mr",
+      "lastName": "BARHOUMI",
+      "firstName": "Radhouene",
+      "email": "",
+      "phone": "29990733",
+      "mobile": "29990733",
+      "mobileCountryCode": "216",
+      "mobileTerritory": {
+        "id": "TN",
+        "label": "Tunisie"
+      },
+      "otherPhone": "",
+      "origin": {
+        "id": "27",
+        "label": "connaissance"
+      },
+      "address": "",
+      "postalCode": "",
+      "city": "",
+      "country": "TUNISIE",
+      "ageRange": {
+        "id": "0",
+        "label": "Non définit"
+      },
+      "birthday": "",
+      "reliability": {
+        "value": "0",
+        "label": ""
+      },
+      "vaccination": {
+        "value": "0",
+        "label": ""
+      },
+      "satisfaction": 0,
+      "accountingCode": "",
+      "constraint": "",
+      "loyaltyPoints": 0.0,
+      "employee": {
+        "id": "0",
+        "label": "-- Sélectionner l'employé en charge du client --"
+      },
+      "comments": "",
+      "smsAccepted": true,
+      "newsletterAccepted": true,
+      "totalRevenueCollected": 0.0,
+      "exchanges": [],
+      "followup": {
+        "id": "1100",
+        "age": {
+          "id": "",
+          "label": "Sélectionner l'âge du client"
+        },
+        "height": {
+          "id": "",
+          "label": "Sélectionner la Taille du client"
+        },
+        "activity": {
+          "id": "",
+          "label": "Sélectionner votre Actvité"
+        },
+        "wish": {
+          "id": "",
+          "label": "Sélectionner votre objectif minceur"
+        },
+        "size": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Taille"
+        },
+        "weight": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Poids"
+        },
+        "shape": {
+          "id": "",
+          "label": "Sélectionner votre Objectif silouhette"
+        },
+        "skin": {
+          "id": "",
+          "label": "Sélectionner votre Objectif Peau"
+        }
+      },
+      "statistics": {
+        "title": "Statistiques 2026",
+        "items": [
+          {
+            "label": "Nombre de produits achetés",
+            "value": "0"
+          },
+          {
+            "label": "Nombre de RDV effectués",
+            "value": "1"
+          },
+          {
+            "label": "Dernière visite",
+            "value": "22/12/2026"
+          },
+          {
+            "label": "Chiffre d'affaire encaissé 2026",
+            "value": "0,00 DT"
+          },
+          {
+            "label": "Chiffre d'affaire total encaissé",
+            "value": "0,00 DT"
+          }
+        ]
+      },
+      "invoiceOfficialUids": [
+        950
+      ]
+    }
+  ]
+}

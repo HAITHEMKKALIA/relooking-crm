@@ -1,0 +1,2178 @@
+<!DOCTYPE html>
+<html lang="fr-TN" dir="ltr" data-date-format="dd/MM/YYYY">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhonalpcom Logiciel : Gérer votre centre</title>
+<meta name="author" content="franckysolo - franckysolo-productions" >
+<meta name="robots" content="noindex,nofollow" >
+<link href="https://belvedere.crm.easy-beaute.com/favicon.ico" rel="favicon" type="image/ico" >
+<link href="https://belvedere.crm.easy-beaute.com/css/api.min.css" media="all" rel="stylesheet" type="text/css" id="css-design" >
+<link href="https://belvedere.crm.easy-beaute.com/css/print.min.css" media="print" rel="stylesheet" type="text/css" id="css-print" >
+<style>
+body {
+color:#383937;
+}
+/* Profile CSS dynamique  */
+.form-control:-webkit-input-placeholder { color:#919491; }
+.form-control:-moz-placeholder { color:#919491; } /* firefox 19+ */
+.form-control:-ms-input-placeholder {color:#919491;} /* ie */
+input:-moz-placeholder { color:#919491; }
+.form-control:-moz-placeholder { color:#919491; }
+
+thead {
+    background-color: #383937;
+    color: #fff;
+}
+thead a,
+thead a:hover {
+    color: #fff;
+}
+.table > tbody > tr.warning > td,
+.table > tbody > tr.warning > th,
+.table > tbody > tr > td.warning,
+.table > tbody > tr > th.warning,
+.table > tfoot > tr.warning > td,
+.table > tfoot > tr.warning > th,
+.table > tfoot > tr > td.warning,
+.table > tfoot > tr > th.warning,
+.table > thead > tr.warning > td,
+.table > thead > tr.warning > th,
+.table > thead > tr > td.warning,
+.table > thead > tr > th.warning {
+    background-color: #077e8b;
+    color: #fff;
+}
+.table-hover > tbody > tr.warning:hover > td,
+.table-hover > tbody > tr.warning:hover > th,
+.table-hover > tbody > tr:hover > .warning,
+.table-hover > tbody > tr > td.warning:hover,
+.table-hover > tbody > tr > th.warning:hover {
+    color: #077e8b;
+}
+.table > thead > tr.warning:hover > td,
+.table > thead > tr.warning:hover > th {
+    background-color: #077e8b;
+}
+.table > tbody > tr.bg-black,
+.panel-custom > .panel-heading,
+#bill-total .panel-heading.bg-black {
+    background: #383937;
+    color: #fff;
+}
+.table > tbody > tr.stock-end {
+    background: #a94442;
+    color: #fff;
+}
+
+.panel.panel-default > .panel-heading,
+.panel.panel-default > .panel-footer {
+    background: #383937;
+    color: #fff;
+}
+
+.panel.panel-default > .panel-footer.panel-cash {
+    background: #077e8b;
+    color: #fff;
+}
+.panel.panel-default > .panel-footer.panel-stat,
+tr.stat-total {
+    background: #be1d74;
+    color: #fff;
+}
+.panel.panel-default > .panel-footer a {
+    color: #fff;
+}
+.panel-footer a span {
+    color: #be1d74;
+}
+#nav, #welcome-nav {
+    background: #383937;
+    color: #fff;
+    border: none;
+}
+#nav-footer {
+    background: #383937;
+    color: #fff;
+}
+#nav-footer a, #nav-footer strong {
+   color: #eea2c7;
+}
+#nav-footer .btn-pink,
+#nav-footer .btn-default {
+    background: #eea2c7;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.navbar-default .navbar-nav > li > a > .circle > .icon,
+.navbar-default .navbar-nav > li > a > .circle > .r-icon,
+.navbar-default .navbar-nav > li > a > .circle > .glyphicon {
+    color: #be1d74;
+}
+.navbar-default .navbar-nav > li > a:hover {
+     color: #eea2c7;
+}
+
+.nav-tabs.menu-arrow li.active a {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+    color: #fff;
+
+}
+.nav-tabs.menu-arrow li.active::after {
+	border-top-color: #077e8b;  /* arrow down */
+}
+.dropdown-menu-special::before {
+    border-bottom: 15px solid #006370; /* arrow up */
+}
+.navbar .navbar-nav .dropdown-menu > li > a:focus,
+.navbar .navbar-nav .dropdown-menu > li > a:hover {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+    color: #fff;
+}
+.dropdown-menu-special ,
+.navbar-nav > li.dropdown.open > a,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar-default .navbar-nav > .active > a:hover {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+    color: #fff;
+}
+
+.navbar .navbar-nav .dropdown-menu > .active > a,
+.navbar .navbar-nav .dropdown-menu > .active > a:focus,
+.navbar .navbar-nav .dropdown-menu > .active > a:hover {
+    background-color: #f5f5f5;
+    color: #be1d74;
+}
+
+.dropdown-menu-special .btn-default {
+    background-color: #fff;
+    color: #00727f;
+}
+.navbar .navbar-nav .dropdown-menu > li.active > a:focus,
+.navbar .navbar-nav .dropdown-menu > li.active > a:hover,
+.navbar .navbar-nav .dropdown-menu > li > a:focus > .icon,
+.navbar .navbar-nav .dropdown-menu > li > a:focus > .glyphicon,
+.navbar .navbar-nav .dropdown-menu > li > a:hover > .glyphicon,
+.navbar .navbar-nav .dropdown-menu > li > a:hover > .icon {
+    color:#fff;
+}
+.navbar .navbar-nav .pagination > li a {
+    color: #006370;
+}
+@media (min-width: 1280px) {
+    #nav .navbar-nav > li.dropdown:first-child {
+        border-left: 1px solid #2c2c2c;
+        border-bottom: none;
+    }
+    #nav .navbar-nav > li.dropdown {
+        border-right: 1px solid #2c2c2c;
+        border-bottom: none;
+   }
+}
+
+.navbar-nav > li.dropdown > a:hover,
+.navbar-nav > li.dropdown > a:focus {
+    background-color: #2c2c2c;
+
+}
+.navbar-nav > li.dropdown > a:hover > .circle,
+.navbar-nav > li.dropdown > a:focus > .circle {
+    background-color: #fff;
+}
+.navbar-nav > li.dropdown.open > a > b {
+    color: #fff;
+}
+
+.navbar-nav > li.dropdown.active.open > a > b {
+    color: #fff;
+}
+.navbar-nav > li.dropdown.active.open > a > .icon,
+.navbar-nav > li.dropdown.active.open > a > .glyphicon {
+    color: #be1d74;
+}
+
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:focus,
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:focus,
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:hover,
+.navbar-nav > li.dropdown.open > .dropdown-menu > li.active > a:hover {
+    color:#fff;
+}
+
+.navbar-nav > li.dropdown.active > a:hover > .circle > .icon,
+.navbar-nav > li.dropdown.active > a:focus > .circle > .icon,
+.navbar-nav > li.dropdown.active > a:hover > .circle > .glyphicon,
+.navbar-nav > li.dropdown.active > a:focus > .circle > .glyphicon {
+    color: #be1d74;
+}
+
+.navbar.navbar-control .navbar-brand {
+    background: #be1d74 none repeat scroll 0 0;
+    border: 1px solid #be1d74;
+    color: #fff;
+    font-weight: bold;
+}
+.navbar-nav > li > a > span {
+	border:1px solid #5d5f5d;
+	background-color: #2c2c2c;
+}
+.list-group-item.active,
+.list-group-item.active:focus,
+.list-group-item.active:hover,
+.list-group-item.active:active,
+.list-group-item.active:nth-child(2n+1),
+.list-group-item.active:nth-child(2n),
+.pagination > .active > a,
+.pagination > .active > a:focus,
+.pagination > .active > a:hover,
+.pagination > .active > span,
+.pagination > .active > span:focus,
+.pagination > .active > span:hover {
+    background-color: #077e8b;
+    border-color: #00727f;
+    color: #fff;
+}
+.btn {
+text-transform:uppercase;
+font-weight:bold;
+}
+.btn-primary,
+.label-success,
+#form-articles .panel-heading {
+    background-color: #00727f;
+    border-color: #006370;
+    color: #fff;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #006370;
+    color: #fff;
+}
+.btn-record,
+.row-btn {
+    background-color: #9f005b;
+    border-color: #be1d74;
+    color: #fff;
+}
+
+.table-striped > tbody > tr.pre-stat-total {
+  background-color: #9f005b;
+  color: #fff;
+}
+.table-striped > tbody > tr.final-stat-total,
+th.blue {
+  background-color: #00727f;
+  color: #fff;
+  text-transform:uppercase;
+}
+.btn-stats {
+    background-color: #2c2c2c;
+    border-color: #383937;
+    color: #fff;
+    text-transform:uppercase;
+}
+.btn-stats:hover  {
+    background-color: #383937;
+    border-color: #5d5f5d;
+    color: #fff;
+}
+.btn-pdf {
+background-color: #bf0101;
+border-color: #bf0101;
+color: #fff;
+}
+.btn-excel {
+background-color: #217446;
+border-color: #217446;
+color: #fff;
+}
+
+.btn-record:hover,
+.input-group-addon-danger,
+.row-date .lead-date,
+.row-btn:hover {
+    background-color: #be1d74;
+    color: #fff;
+}
+
+.btn-default {
+    background-color: #077e8b;
+    border-color: #00727f;
+    color: #fff;
+}
+
+.btn-default:hover {
+    background-color: #00727f;
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: #a94442;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #8b292b;
+    color: #fff;
+}
+
+.input-group-addon.bg-success {
+    background-image: linear-gradient(to bottom, #006370, #077e8b);
+}
+
+.input-group-addon.bg-success a {
+    color: #fff;
+}
+
+.form-row > div.bg-pink-dark,
+.label-danger {
+    background-color: #be1d74;
+}
+
+#form-search .input-group-addon-danger {
+font-weight: bold;
+}
+
+#bill-user-label, .input-group-addon.bg-black {
+    background-color: #383937;
+    color: #fff;
+    padding: 10.5px 1px;
+    vertical-align: middle;
+    text-align: center;
+    font-size: 20px;
+}
+#bill-total .panel-heading,
+#bill-total .table > tbody > tr.bg-pink-dark > th,
+tr.total,
+.table-striped tr.total,
+.table-striped > tbody > tr.total,
+.table-striped > tbody > tr.stat-total,
+.table-hover tr.total:hover,
+.table-hover tbody tr.total,
+.table-striped > tfoot > tr.danger {
+    background-color: #be1d74;
+    color: #fff;
+}
+.table-striped > tbody > tr.pre-total:nth-of-type(2n+1),
+.table-striped tr.pre-total,
+.table-hover tr.pre-total:hover,
+.table-hover tbody tr.pre-total {
+    background-color: #077e8b;
+    color: #fff;
+}
+
+tr.total th a {
+color: #fff;
+}
+
+.table-striped > tbody > tr.bg-pink,
+.table-striped > tbody > tr.bg-pink > th,
+#bill-total .table > tbody > tr.bg-pink > th {
+    background-color: #eea2c7;
+    color: #fff;
+}
+#bill-total .table > tbody > tr.bg-black > th {
+    background-color: #383937;
+    color: #fff;
+}
+
+.list-group > .list-group-item.bg-black:nth-child(2n + 1),
+.list-group > .list-group-item.bg-black {
+    background-color: #383937;
+    color: #fff;
+
+}
+
+#products table.table-bordered,
+#stocks table.table-bordered {
+border-spacing:0;
+border-collapse: separate;
+border:none;
+}
+
+#table-row tr.stock-end td  {
+border:1px solid #8b292b;
+border-radius: 0;
+}
+
+#table-row tr.stock-end > td > .btn-default {
+    background-color: #8b292b;
+    color: #fff;
+    border-color:#8b292b;
+}
+#nav.navbar,
+#menu-top {
+border: none;
+}
+
+.badge {
+    background-color: #be1d74;
+
+}
+.badge a { color : #fff; }
+
+.r-icon-caisse-fushia:before,
+.r-icon-siteweb-fushia:before,
+.r-icon-gestion-fushia:before,
+.r-icon-planning-fushia:before,
+.r-icon-marketing-fushia:before,
+.r-icon-messagerie-fushia:before,
+.r-icon-statistiques-fushia:before,
+.r-icon-facturier-fushia:before,
+.r-icon-clients-fushia:before {
+        color:#be1d74;
+}
+
+.r-icon-caisse-rose:before,
+.r-icon-siteweb-rose:before,
+.r-icon-gestion-rose:before,
+.r-icon-planning-rose:before,
+.r-icon-marketing-rose:before,
+.r-icon-messagerie-rose:before,
+.r-icon-statistiques-rose:before,
+.r-icon-facturier-rose:before,
+.r-icon-clients-rose:before {
+        color:#eea2c7;
+}
+
+.r-icon-caisse-gris:before,
+.r-icon-planning-gris:before,
+.r-icon-marketing-gris:before,
+.r-icon-statistiques-gris:before{
+        color:#d0d2cf;
+}
+
+.bg-custom {
+    background-color: #be1d74;
+    color: #fff;
+}
+
+</style>
+</head>
+<body data-env="production" id="module-account">
+<div id="top">
+    <div class="container-fluid">
+        <div class="col-sm-12 cols-xs-12 col-md-5 col-lg-5">
+                        <img src="https://belvedere.crm.easy-beaute.com/static/191-40-8436fc32cee60cf6e23d99d27630b06cefdf5ac4.png" class="img-responsive pull-left">
+                    </div>
+        <div class="col-sm-12 cols-xs-12 col-md-7 col-lg-7">
+            <div class="row">
+
+    <div class="col-xs-12 col-xs-12 col-md-6 col-lg-6">
+           <div class="container-fluid">
+    <form class="form-horizontal" role="presentation">
+    <div class="form-group">
+        <div class="input-group input-group-sm">
+            <div class="input-group-addon"><span class="icon icon-office"></span></div>
+            <select id="center-change" class="form-control" data-url="https://belvedere.crm.easy-beaute.com/admin/center/change/id/794">
+                <optgroup label="Charger les données du centre">
+                    <option value="1" selected="selected">Relooking Alain Savary Tunis Belvédère</option>
+                <optgroup>
+            </select>
+            <div class="input-group-btn">
+    <a class="btn btn-danger " href="https://belvedere.crm.easy-beaute.com/admin/tva/split/mode/1">
+        <span title="Passer en mode Facturé" class="glyphicon glyphicon-euro"></span>
+    </a>
+    <a class="btn btn-success disabled" href="https://belvedere.crm.easy-beaute.com/admin/tva/split/mode/0">
+        <span title="Passer en mode Encaissé" class="glyphicon glyphicon-piggy-bank"></span>
+    </a>
+</div>
+        </div>
+    </div>
+  </form>
+  </div>
+    </div>
+    <div class="col-xs-12 col-xs-12  col-md-6 col-lg-6">
+        <div class="container-fluid">
+        <form class="form-horizontal cnx" role="presentation">
+            <div class="form-group">
+                <div class="input-group">
+                    <div class="input-group-addon">Clients : 1060</div>
+                    <input type="text" class="form-control text-primary text-center input-sm" readonly="readonly" value="FAT Fat">
+                    <div class="input-group-addon bg-success"><a title="Déconnexion" href="https://belvedere.crm.easy-beaute.com/admin/authenticate/logout/id/794" class="tips">
+                        <span class="glyphicon glyphicon-off "></span></a>
+                    </div>
+                </div>
+            </div>
+        </form>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+</div>
+<div id="nav" class="navbar navbar-default  text-center" role="navigation">
+    <div class="navbar-header">
+	    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu-top">
+	       <span class="sr-only">Menu</span>
+	       <span class="icon-bar"></span>
+	       <span class="icon-bar"></span>
+	       <span class="icon-bar"></span>
+	    </button>
+	  </div>
+	  <div id="menu-top" class="collapse navbar-collapse">
+        <ul class="nav navbar-nav" style="height: 80px;">
+        <li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-gestion">
+<span class="r-icon-gestion-fushia"></span>
+<span class="r-icon-gestion-rose"></span>
+</span>
+</span>
+<b>Gestion</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin"><span class="icon icon-dashboard"></span> Gestion</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/center"><span class="icon icon-office"></span> Gestion des centres</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/staff"><span class="icon icon-users"></span> Ressources humaines</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/origin"><span class="icon icon-home"></span> Provenances</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/activity"><span class="icon icon-stackoverflow"></span> Prestations</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/shop/stock"><span class="icon icon-qrcode"></span> Produits</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/rooms"><span class="icon icon-cabinet"></span> Cabines</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/promotion"><span class="icon icon-ticket"></span> Promotions</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/paymode"><span class="glyphicon glyphicon-credit-card"></span> Mode de paiement</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-clients">
+<span class="r-icon-clients-fushia"></span>
+<span class="r-icon-clients-rose"></span>
+</span>
+</span>
+<b>Clients</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/user/add"><span class="icon icon-plus"></span> Créer un client</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/user"><span class="icon icon-users"></span> Liste des clients</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/slimness"><span class="icon icon-accessibility"></span> Programme minceur</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/slimness/prospects"><span class="icon icon-user4"></span> Suivi de client</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/user/merge"><span class="glyphicon glyphicon-transfer"></span> Fusion de client</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-planning">
+<span class="r-icon-planning-fushia"></span>
+<span class="r-icon-planning-rose"></span>
+<span class="r-icon-planning-gris"></span>
+</span>
+</span>
+<b>Planning</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning/agenda"><span class="icon icon-calendar2"></span> Planning journée</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning/agendastaff"><span class="icon icon-calendar2"></span> Planning par employé</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning/calendar"><span class="icon icon-calendar3"></span> Planning semaine</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/planning"><span class="icon icon-calendar"></span> Liste des rendez-vous</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/schedule"><span class="icon icon-clock"></span> Gestion des horaires</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-caisse">
+<span class="r-icon-caisse-fushia"></span>
+<span class="r-icon-caisse-rose"></span>
+<span class="r-icon-caisse-gris"></span>
+</span>
+</span>
+<b>Caisse</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk"><span class="icon icon-box-add"></span> Caisse du jour</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/month"><span class="icon icon-calendar3"></span> Caisse du mois</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/detail"><span class="icon icon-calculate"></span> Détail caisse du mois</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/turnover"><span class="icon icon-bars"></span> CA du mois</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/cashdesk"><span class="icon icon-tab"></span> Mouvement caisse</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/cashdetail"><span class="icon icon-ticket"></span> Detail espèces</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/cashdesk/index/accounting"><span class="icon icon-pencil"></span> Écritures comptables</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-facturier">
+<span class="r-icon-facturier-fushia"></span>
+<span class="r-icon-facturier-rose"></span>
+</span>
+</span>
+<b>Facturer</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing"><span class="icon icon-copy"></span> Liste des factures</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/builder"><span class="icon icon-paste2"></span> Facturer</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/unpaid"><span class="icon icon-cc-nc-eu"></span> Non soldées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/refund"><span class="icon icon-upload"></span> Avoirs</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/quotation/indexlist"><span class="icon icon-copy"></span> Liste des devis</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/billing/quotation"><span class="icon icon-file3"></span> Deviser</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="glyphicon glyphicon-gift"></span>
+</span>
+<b>Bon</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/activity/bon"><span class="icon icon-gift"></span> Liste des bons</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/bon/peremption"><span class="glyphicon glyphicon-trash"></span> Péremption</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/bon"><span class="icon icon-stats"></span> Statistiques</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-marketing">
+<span class="r-icon-marketing-fushia"></span>
+<span class="r-icon-marketing-rose"></span>
+<span class="r-icon-marketing-gris"></span>
+</span>
+</span>
+<b>Marketing</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/newsletters/add"><span class="icon icon-newspaper2"></span> Newsletters</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/email"><span class="icon icon-mail3"></span> Emails automatiques</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/sms"><span class="icon icon-mobile"></span> Liste des SMS</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/sms/auto"><span class="icon icon-bubble2"></span> SMS automatiques</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/account/parrainage"><span class="icon icon-bubbles2"></span> Parrainages</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/admin/points"><span class="glyphicon glyphicon-heart-empty"></span> Points fidelité</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/budget"><span class="icon icon-home"></span> Gestion prospects</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/satisfaction"><span class="icon icon-happy"></span> Avis clients</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/relance"><span class="icon icon-bell"></span> Relance client</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-statistiques">
+<span class="r-icon-statistiques-fushia"></span>
+<span class="r-icon-statistiques-rose"></span>
+<span class="r-icon-statistiques-gris"></span>
+</span>
+</span>
+<b>Statistiques</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/origin"><span class="icon icon-home"></span> Provenances</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats"><span class="icon icon-help"></span> Statistiques</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/bill"><span class="glyphicon glyphicon-euro"></span> Stats facturées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/paid"><span class="icon icon-box-add"></span> Stats encaissées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/analyse"><span class="icon icon-statistics"></span> Analyse des soins et bilans</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/prestation"><span class="icon icon-stackoverflow"></span> Stats prestations</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/staff"><span class="icon icon-users"></span> Stats employés</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/turnover"><span class="icon icon-book"></span> Stats chiffre d'affaires</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/session"><span class="icon icon-spinner"></span> Prestations non consommées</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/stats/user"><span class="icon icon-user"></span> Stats CA par client</a>
+</li>
+</ul>
+</li>
+<li class="dropdown ">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+<span class="circle">
+<span class="r-icon r-messagerie">
+<span class="r-icon-messagerie-fushia"></span>
+<span class="r-icon-messagerie-rose"></span>
+</span>
+</span>
+<b>Messagerie</b>
+</a>
+<ul class="dropdown-menu">
+<li>
+<a target="_blank" href="https://webmail.webmo.fr/webmail-roundcube/"><span class="icon icon-mail4"></span> Boite mail</a>
+</li>
+<li>
+<a href="https://belvedere.crm.easy-beaute.com/diffusion/email"><span class="icon icon-mail3"></span> Emails</a>
+</li>
+</ul>
+</li>        </ul>
+      </div>
+</div>
+<div id="main-content" class="wd-content clearfix  fixed-footer-height">
+<div class="bg-default">
+<div class="container-fluid">
+<ul class="nav nav-tabs menu-arrow">
+        <li class="active">
+        <a title="Créer un client" href="https://belvedere.crm.easy-beaute.com/account/user/add">
+            <span class="icon icon-plus"></span>
+            <span class="hidden-xs">Créer un client</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Liste des clients" href="https://belvedere.crm.easy-beaute.com/account/user">
+            <span class="icon icon-users"></span>
+            <span class="hidden-xs">Liste des clients</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Programme minceur" href="https://belvedere.crm.easy-beaute.com/account/slimness">
+            <span class="icon icon-accessibility"></span>
+            <span class="hidden-xs">Programme minceur</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Gestion des suivis de clients" href="https://belvedere.crm.easy-beaute.com/account/slimness/prospects">
+            <span class="icon icon-user4"></span>
+            <span class="hidden-xs">Suivi de client</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Fusion de client" href="https://belvedere.crm.easy-beaute.com/account/user/merge">
+            <span class="glyphicon glyphicon-transfer"></span>
+            <span class="hidden-xs">Fusion de client</span>
+        </a>       
+     </li>
+             <li>
+        <a title="Mode d'emploi" href="https://belvedere.crm.easy-beaute.com/account/user/help">
+            <span class="icon icon-question"></span>
+            <span class="hidden-xs">Mode d'emploi</span>
+        </a>       
+     </li>
+     </ul>
+</div>
+</div>
+<div class="container-fluid">
+<div class="clearfix">&nbsp;</div>
+<div id="update-table">
+
+<form id="form-search" role="form" method="get" action="/account/user/edit">
+  <div class="row">
+    <div class="col-sm-6">
+      <div class="input-group">
+        <div class="input-group-addon input-group-addon-danger text-uppercase hidden-xs hidden-sm">
+          Recherche rapide        </div>
+        
+<input type="text" name="q" id="q" value="" placeholder="Entrer un mot clé et choisissez dans la liste" class="form-control input-lg col-sm-12" data-url="/account/user/research">        
+<input type="hidden" name="uid" value="" id="uid">      </div>
+    </div>
+    <div class="col-sm-6 text-right">
+                          <a class="btn btn-primary btn-lg" href="https://belvedere.crm.easy-beaute.com/account/bon/index/id/794">
+        BONS      </a>
+                  <a class="btn btn-primary btn-lg" href="https://belvedere.crm.easy-beaute.com/account/event/index/id/794">
+        RENDEZ-VOUS      </a>
+                           <a class="btn btn-primary btn-lg" href="https://belvedere.crm.easy-beaute.com/account/quotation/index/id/794">
+          DEVIS        </a>
+                  <a class="btn btn-primary btn-lg" href="https://belvedere.crm.easy-beaute.com/account/order/index/id/794">
+        FACTURES      </a>
+                    <!-- <a class="btn btn-primary btn-lg" href="">
+                  </a> -->
+        <a class="btn btn-primary btn-lg" href="https://belvedere.crm.easy-beaute.com/account/exchange/index/uid/794">
+          ÉCHANGES        </a>
+          </div>
+  </div>
+</form>
+<form method="post" id="form-customer" role="form" class="form-horizontal" action="/account/user/add">
+<div class="row">
+  <div class="col-sm-12 col-xs-12 col-md-6 col-lg-5">
+    <div class="panel-custom">
+      <div class="panel-heading">
+                <h2 class="panel-title">
+          Modifier le client          <div class="btn btn-xs btn-info">
+            CA Total                          encaissé                        <span> : 2 780,00 DT</span> 
+          </div>
+                  </h2>
+      </div>
+      <div class="panel-body panel-form">
+        
+
+<input type="hidden" name="id" value="794" id="id"><div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0 pb-0 pt-0">
+         <label for="civility" class="optional">Civilité</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        <div class="radio">
+        
+<label><input type="radio" name="civility" id="civility-Mlle" value="Mlle">Mlle</label> <label><input type="radio" name="civility" id="civility-Mr" value="Mr">Mr</label> <label><input type="radio" name="civility" id="civility-Mme" value="Mme" checked="checked">Mme</label>                </div>
+    </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="type" class="optional">Statut</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<select name="type" id="type" class="form-control">
+    <option value="client" selected="selected">Client</option>
+    <option value="prospect">Prospect</option>
+    <option value="beneficiaire">Bénéficiaire</option>
+</select>            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="lastname" class="required">Nom<i class="small text-danger"> (requis)</i></label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="lastname" id="lastname" value="ABESS" class="form-control" placeholder="Entrer son nom">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="firstname" class="required">Prénom<i class="small text-danger"> (requis)</i></label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="firstname" id="firstname" value="Emna" class="form-control" placeholder="Entrer son prénom">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="address" class="optional">Adresse</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="address" id="address" value="" class="form-control" placeholder="Ex : 15 rue des lilas">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="postal_code" class="optional">Code postal et ville</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 p-0">
+        
+<input type="text" name="postal_code" id="postal_code" value="" class="form-control" placeholder="Ex : 75000">            </div>
+    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-5 p-0">
+        
+<input type="text" name="city" id="city" value="" class="form-control" placeholder="Ex : Paris">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="country" class="optional">Pays</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="country" id="country" value="TUNISIE" class="form-control" placeholder="Ex : FRANCE">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="email" class="optional">E-mail</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="email" id="email" value="" placeholder="Entrer son adresse email" class="form-control">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="phone" class="optional">Téléphone</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="phone" id="phone" value="" placeholder="Entrer le numéro de téléphone" class="form-control">
+            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+  <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+    <label for="smartphone" class="optional">Mobile</label>
+          
+<select name="territory" id="territory" class="form-control">
+    <option value="0">Sélectionner l'indicatif téléphonique</option>
+    <option value="AC">Île de l’Ascension</option>
+    <option value="AD">Andorre</option>
+    <option value="AE">Émirats arabes unis</option>
+    <option value="AF">Afghanistan</option>
+    <option value="AG">Antigua-et-Barbuda</option>
+    <option value="AI">Anguilla</option>
+    <option value="AL">Albanie</option>
+    <option value="AM">Arménie</option>
+    <option value="AN">Antilles néerlandaises</option>
+    <option value="AO">Angola</option>
+    <option value="AQ">Antarctique</option>
+    <option value="AR">Argentine</option>
+    <option value="AS">Samoa américaines</option>
+    <option value="AT">Autriche</option>
+    <option value="AU">Australie</option>
+    <option value="AW">Aruba</option>
+    <option value="AX">Îles Åland</option>
+    <option value="AZ">Azerbaïdjan</option>
+    <option value="BA">Bosnie-Herzégovine</option>
+    <option value="BB">Barbade</option>
+    <option value="BD">Bangladesh</option>
+    <option value="BE">Belgique</option>
+    <option value="BF">Burkina Faso</option>
+    <option value="BG">Bulgarie</option>
+    <option value="BH">Bahreïn</option>
+    <option value="BI">Burundi</option>
+    <option value="BJ">Bénin</option>
+    <option value="BL">Saint-Barthélemy</option>
+    <option value="BM">Bermudes</option>
+    <option value="BN">Brunéi Darussalam</option>
+    <option value="BO">Bolivie</option>
+    <option value="BQ">Pays-Bas caribéens</option>
+    <option value="BR">Brésil</option>
+    <option value="BS">Bahamas</option>
+    <option value="BT">Bhoutan</option>
+    <option value="BV">Île Bouvet</option>
+    <option value="BW">Botswana</option>
+    <option value="BY">Biélorussie</option>
+    <option value="BZ">Belize</option>
+    <option value="CA">Canada</option>
+    <option value="CC">Îles Cocos (Keeling)</option>
+    <option value="CD">Congo-Kinshasa</option>
+    <option value="CF">République centrafricaine</option>
+    <option value="CG">Congo-Brazzaville</option>
+    <option value="CH">Suisse</option>
+    <option value="CI">Côte d’Ivoire</option>
+    <option value="CK">Îles Cook</option>
+    <option value="CL">Chili</option>
+    <option value="CM">Cameroun</option>
+    <option value="CN">Chine</option>
+    <option value="CO">Colombie</option>
+    <option value="CP">Île Clipperton</option>
+    <option value="CR">Costa Rica</option>
+    <option value="CU">Cuba</option>
+    <option value="CV">Cap-Vert</option>
+    <option value="CW">Curaçao</option>
+    <option value="CX">Île Christmas</option>
+    <option value="CY">Chypre</option>
+    <option value="CZ">République tchèque</option>
+    <option value="DE">Allemagne</option>
+    <option value="DG">Diego Garcia</option>
+    <option value="DJ">Djibouti</option>
+    <option value="DK">Danemark</option>
+    <option value="DM">Dominique</option>
+    <option value="DO">République dominicaine</option>
+    <option value="DZ">Algérie</option>
+    <option value="EA">Ceuta et Melilla</option>
+    <option value="EC">Équateur</option>
+    <option value="EE">Estonie</option>
+    <option value="EG">Égypte</option>
+    <option value="EH">Sahara occidental</option>
+    <option value="ER">Érythrée</option>
+    <option value="ES">Espagne</option>
+    <option value="ET">Éthiopie</option>
+    <option value="FI">Finlande</option>
+    <option value="FJ">Fidji</option>
+    <option value="FK">Îles Malouines</option>
+    <option value="FM">États fédérés de Micronésie</option>
+    <option value="FO">Îles Féroé</option>
+    <option value="FR">France</option>
+    <option value="GA">Gabon</option>
+    <option value="GB">Royaume-Uni</option>
+    <option value="GD">Grenade</option>
+    <option value="GE">Géorgie</option>
+    <option value="GF">Guyane française</option>
+    <option value="GG">Guernesey</option>
+    <option value="GH">Ghana</option>
+    <option value="GI">Gibraltar</option>
+    <option value="GL">Groenland</option>
+    <option value="GM">Gambie</option>
+    <option value="GN">Guinée</option>
+    <option value="GP">Guadeloupe</option>
+    <option value="GQ">Guinée équatoriale</option>
+    <option value="GR">Grèce</option>
+    <option value="GS">Géorgie du Sud et les Îles Sandwich du Sud</option>
+    <option value="GT">Guatemala</option>
+    <option value="GU">Guam</option>
+    <option value="GW">Guinée-Bissau</option>
+    <option value="GY">Guyana</option>
+    <option value="HK">R.A.S. chinoise de Hong Kong</option>
+    <option value="HM">Îles Heard et MacDonald</option>
+    <option value="HN">Honduras</option>
+    <option value="HR">Croatie</option>
+    <option value="HT">Haïti</option>
+    <option value="HU">Hongrie</option>
+    <option value="IC">Îles Canaries</option>
+    <option value="ID">Indonésie</option>
+    <option value="IE">Irlande</option>
+    <option value="IL">Israël</option>
+    <option value="IM">Île de Man</option>
+    <option value="IN">Inde</option>
+    <option value="IO">Territoire britannique de l’océan Indien</option>
+    <option value="IQ">Irak</option>
+    <option value="IR">Iran</option>
+    <option value="IS">Islande</option>
+    <option value="IT">Italie</option>
+    <option value="JE">Jersey</option>
+    <option value="JM">Jamaïque</option>
+    <option value="JO">Jordanie</option>
+    <option value="JP">Japon</option>
+    <option value="KE">Kenya</option>
+    <option value="KG">Kirghizistan</option>
+    <option value="KH">Cambodge</option>
+    <option value="KI">Kiribati</option>
+    <option value="KM">Comores</option>
+    <option value="KN">Saint-Kitts-et-Nevis</option>
+    <option value="KP">Corée du Nord</option>
+    <option value="KR">Corée du Sud</option>
+    <option value="KW">Koweït</option>
+    <option value="KY">Îles Caïmans</option>
+    <option value="KZ">Kazakhstan</option>
+    <option value="LA">Laos</option>
+    <option value="LB">Liban</option>
+    <option value="LC">Sainte-Lucie</option>
+    <option value="LI">Liechtenstein</option>
+    <option value="LK">Sri Lanka</option>
+    <option value="LR">Libéria</option>
+    <option value="LS">Lesotho</option>
+    <option value="LT">Lituanie</option>
+    <option value="LU">Luxembourg</option>
+    <option value="LV">Lettonie</option>
+    <option value="LY">Libye</option>
+    <option value="MA">Maroc</option>
+    <option value="MC">Monaco</option>
+    <option value="MD">Moldavie</option>
+    <option value="ME">Monténégro</option>
+    <option value="MF">Saint-Martin (partie française)</option>
+    <option value="MG">Madagascar</option>
+    <option value="MH">Îles Marshall</option>
+    <option value="MK">Macédoine</option>
+    <option value="ML">Mali</option>
+    <option value="MM">Myanmar</option>
+    <option value="MN">Mongolie</option>
+    <option value="MO">R.A.S. chinoise de Macao</option>
+    <option value="MP">Îles Mariannes du Nord</option>
+    <option value="MQ">Martinique</option>
+    <option value="MR">Mauritanie</option>
+    <option value="MS">Montserrat</option>
+    <option value="MT">Malte</option>
+    <option value="MU">Maurice</option>
+    <option value="MV">Maldives</option>
+    <option value="MW">Malawi</option>
+    <option value="MX">Mexique</option>
+    <option value="MY">Malaisie</option>
+    <option value="MZ">Mozambique</option>
+    <option value="NA">Namibie</option>
+    <option value="NC">Nouvelle-Calédonie</option>
+    <option value="NE">Niger</option>
+    <option value="NF">Île Norfolk</option>
+    <option value="NG">Nigéria</option>
+    <option value="NI">Nicaragua</option>
+    <option value="NL">Pays-Bas</option>
+    <option value="NO">Norvège</option>
+    <option value="NP">Népal</option>
+    <option value="NR">Nauru</option>
+    <option value="NU">Niue</option>
+    <option value="NZ">Nouvelle-Zélande</option>
+    <option value="OM">Oman</option>
+    <option value="PA">Panama</option>
+    <option value="PE">Pérou</option>
+    <option value="PF">Polynésie française</option>
+    <option value="PG">Papouasie-Nouvelle-Guinée</option>
+    <option value="PH">Philippines</option>
+    <option value="PK">Pakistan</option>
+    <option value="PL">Pologne</option>
+    <option value="PM">Saint-Pierre-et-Miquelon</option>
+    <option value="PN">Pitcairn</option>
+    <option value="PR">Porto Rico</option>
+    <option value="PS">Territoires palestiniens</option>
+    <option value="PT">Portugal</option>
+    <option value="PW">Palaos</option>
+    <option value="PY">Paraguay</option>
+    <option value="QA">Qatar</option>
+    <option value="RE">La Réunion</option>
+    <option value="RO">Roumanie</option>
+    <option value="RS">Serbie</option>
+    <option value="RU">Russie</option>
+    <option value="RW">Rwanda</option>
+    <option value="SA">Arabie saoudite</option>
+    <option value="SB">Îles Salomon</option>
+    <option value="SC">Seychelles</option>
+    <option value="SD">Soudan</option>
+    <option value="SE">Suède</option>
+    <option value="SG">Singapour</option>
+    <option value="SH">Sainte-Hélène</option>
+    <option value="SI">Slovénie</option>
+    <option value="SJ">Svalbard et Jan Mayen</option>
+    <option value="SK">Slovaquie</option>
+    <option value="SL">Sierra Leone</option>
+    <option value="SM">Saint-Marin</option>
+    <option value="SN">Sénégal</option>
+    <option value="SO">Somalie</option>
+    <option value="SR">Suriname</option>
+    <option value="SS">Soudan du Sud</option>
+    <option value="ST">Sao Tomé-et-Principe</option>
+    <option value="SV">El Salvador</option>
+    <option value="SX">Saint-Martin (partie néerlandaise)</option>
+    <option value="SY">Syrie</option>
+    <option value="SZ">Swaziland</option>
+    <option value="TA">Tristan da Cunha</option>
+    <option value="TC">Îles Turques-et-Caïques</option>
+    <option value="TD">Tchad</option>
+    <option value="TF">Terres australes françaises</option>
+    <option value="TG">Togo</option>
+    <option value="TH">Thaïlande</option>
+    <option value="TJ">Tadjikistan</option>
+    <option value="TK">Tokelau</option>
+    <option value="TL">Timor oriental</option>
+    <option value="TM">Turkménistan</option>
+    <option value="TN" selected="selected">Tunisie</option>
+    <option value="TO">Tonga</option>
+    <option value="TR">Turquie</option>
+    <option value="TT">Trinité-et-Tobago</option>
+    <option value="TV">Tuvalu</option>
+    <option value="TW">Taïwan</option>
+    <option value="TZ">Tanzanie</option>
+    <option value="UA">Ukraine</option>
+    <option value="UG">Ouganda</option>
+    <option value="UM">Îles mineures éloignées des États-Unis</option>
+    <option value="US">États-Unis</option>
+    <option value="UY">Uruguay</option>
+    <option value="UZ">Ouzbékistan</option>
+    <option value="VA">État de la Cité du Vatican</option>
+    <option value="VC">Saint-Vincent-et-les Grenadines</option>
+    <option value="VE">Venezuela</option>
+    <option value="VG">Îles Vierges britanniques</option>
+    <option value="VI">Îles Vierges des États-Unis</option>
+    <option value="VN">Vietnam</option>
+    <option value="VU">Vanuatu</option>
+    <option value="WF">Wallis-et-Futuna</option>
+    <option value="WS">Samoa</option>
+    <option value="XK">Kosovo</option>
+    <option value="YE">Yémen</option>
+    <option value="YT">Mayotte</option>
+    <option value="ZA">Afrique du Sud</option>
+    <option value="ZM">Zambie</option>
+    <option value="ZW">Zimbabwe</option>
+    <option value="ZZ">Région indéterminée</option>
+</select>      </div>
+  <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+    <div class="input-group">
+      <div id="phone-code" class="input-group-addon">
+        +216      </div>
+      
+<input type="text" name="smartphone" id="smartphone" value="53766737" placeholder="Entrer le numéro de mobile" class="form-control">      
+<input type="hidden" name="phone_code" value="216" id="phone_code">    </div>
+          </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="phone_bis" class="optional">Autre téléphone</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="phone_bis" id="phone_bis" value="" placeholder="Entrer le numéro de téléphone" class="form-control">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="origin_id" class="required">Provenance<i class="small text-danger"> (requis)</i></label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<select name="origin_id" id="origin_id" class="form-control">
+    <option value="">-- Sélectionner la provenance du client --</option>
+    <option value="27">connaissance</option>
+    <option value="30">Convention BH bank</option>
+    <option value="31">convention MAE</option>
+    <option value="29">convention OACA</option>
+    <option value="13" selected="selected">Facebook</option>
+    <option value="9">Foire</option>
+    <option value="20">Formulaire Site Internet</option>
+    <option value="21">Google</option>
+    <option value="19">Google Ads</option>
+    <option value="24">Instagram</option>
+    <option value="15">Média Radio</option>
+    <option value="7">Parrainage</option>
+    <option value="2">Passager</option>
+    <option value="14">Pub presse</option>
+    <option value="8">Réabonnement</option>
+    <option value="25">recommandation</option>
+    <option value="26">rencontre évènement</option>
+    <option value="5">Télémarketing</option>
+</select>            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="age_id" class="optional">Tranche d'âge</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<select name="age_id" id="age_id" class="form-control">
+    <option value="">-- Sélectionner une tranche d'âge --</option>
+    <option value="0" selected="selected">Non définit</option>
+    <option value="1">18 à 29 ans</option>
+    <option value="2">30 à 39 ans</option>
+    <option value="3">40 à 49 ans</option>
+    <option value="4">50 à 59 ans</option>
+    <option value="5">60 à 69 ans</option>
+    <option value="6">70 à 79 ans</option>
+</select>            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="birthday" class="optional">Date d'anniversaire</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="birthday" id="birthday" value="" placeholder="Entrer une date au format JJ/MM/AAAA" class="form-control">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+            <label for="fiabilite" class="optional">Fiabilité du client</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        <div class="radio">
+        
+<label><input type="radio" name="fiabilite" id="fiabilite-0" value="0" checked="checked">Non renseigné</label> <label><input type="radio" name="fiabilite" id="fiabilite-1" value="1">Pas fiable</label> <label><input type="radio" name="fiabilite" id="fiabilite-2" value="2">Moyennement fiable</label> <label><input type="radio" name="fiabilite" id="fiabilite-3" value="3">Très fiable</label>                </div>
+    </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+            <label for="vaccine" class="optional">Vaccination du client</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        <div class="radio">
+        
+<label><input type="radio" name="vaccine" id="vaccine-0" value="0" checked="checked">Non renseigné</label> <label><input type="radio" name="vaccine" id="vaccine-1" value="1">Oui</label> <label><input type="radio" name="vaccine" id="vaccine-2" value="2">Non</label>                </div>
+    </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+        <label for="satisfaction" class="optional">Satisfaction du client</label>
+<br>
+        
+<i class="text-danger">1 = pas satisfait, 5 = très satisfait</i>    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="satisfaction" id="satisfaction" value="0" class="form-control" min="0" max="5" placeholder="Laissez vide ou 0 si non renseigné">            </div>
+</div>
+
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="code" class="optional">Code comptabilité</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="code" id="code" value="" placeholder="Code comptabilité" class="form-control">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="constraint" class="optional">Contre-indication</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="constraint" id="constraint" value="" placeholder="Préciser si il y a une contre-indication" class="form-control">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="points" class="optional">Points de fidélité</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<input type="text" name="points" id="points" value="0" placeholder="Entrer le nombre de points de fidélité" class="form-control">            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="staff_id" class="optional">Employé</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<select name="staff_id" id="staff_id" class="form-control">
+    <option value="0" selected="selected">-- Sélectionner l'employé en charge du client --</option>
+    <option value="3">FAT Fat</option>
+    <option value="4">KALIA Haithem</option>
+    <option value="6">SOMAI Myriam</option>
+    <option value="7">MEZGHENNI Oumayma</option>
+    <option value="8">JENDOUBI Raoua</option>
+</select>            </div>
+</div>
+ <div class="form-row p-0 double" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="comment" class="optional">Commentaires</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        
+<textarea name="comment" id="comment" placeholder="Entrer un commentaire" class="form-control" rows="3" cols="80"></textarea>            </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="sms" class="optional">Sms</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        <div class="checkbox">
+        
+<input type="hidden" name="sms" value="0"><input type="checkbox" name="sms" id="sms" value="1" checked="checked"> <span>Accepter les sms</span>
+                </div>
+    </div>
+</div>
+<div class="form-row p-0" style="margin: 0px;">
+    <div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 pb-0 pt-0">
+         <label for="newsletter" class="optional">Newsletters</label>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-md-7 col-lg-8 p-0">
+        <div class="checkbox">
+        
+<input type="hidden" name="newsletter" value="0"><input type="checkbox" name="newsletter" id="newsletter" value="1" checked="checked"> <span>Accepter les newsletters</span>
+                </div>
+    </div>
+</div>
+        <div class="form-row-submit text-right">
+          
+<input type="submit" name="submit" id="submit" value="Modifier" class="btn btn-primary">          
+<input type="submit" name="record" id="record" value="Facturer" class="btn btn-record">                                    
+<input type="submit" name="quote" id="quote" value="Deviser" class="btn btn-info">                              </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-12 col-xs-12 col-md-6 col-lg-7">
+          <div id="exchanges" class="panel panel-default mt-20">
+      <div class="panel-heading page">
+  <h2 class="panel-title clearfix">
+    <a target="_blank" href="https://belvedere.crm.easy-beaute.com/account/slimness/prospects/user_id/794">
+      Echanges    </a>
+          <a href="https://belvedere.crm.easy-beaute.com/diffusion/sms/solo/id/794" class="btn btn-xs btn-info">
+        <span title="Écrire un SMS à ce client">Écrire un SMS à ce client</span>
+      </a>
+              </h2>
+</div>
+<div class="table-responsive">
+  <table class="table table-condensed table-striped table-bordered small">
+    <thead>
+      <tr>
+        <th class="col-lg-1">Date</th>
+        <th>Commentaire</th>
+        <th class="col-lg-5">Action</th>
+        <!-- <th></th> -->
+      </tr>
+      <tr class="bg-default">
+        <td>23/12/2026</td>
+        <td>
+          <textarea name="comment_exchange" id="comment-exchange" class="form-control"
+            data-from="user"
+            data-page=""
+            data-error="Vous devez saisir un commentaire"
+            placeholder="Saisissez un commentaire"></textarea>
+            <ul class="errors hide">
+              <li></li>
+            </ul>
+        </td>
+        <td>
+          <div style="display: inline-flex;">
+            <div class="input-group">
+              <div class="input-group-addon">
+                <span class="glyphicon glyphicon-calendar"></span>
+              </div>
+              <input id="date-exchange" data-format="dd/MM/YYYY"
+                data-url="/account/user/datexchange"
+                data-page=""
+                placeholder="Saisissez la date de contact"
+                data-error="Vous devez saisir la date de contact"
+                class="form-control" type="text" name="date_exchange">
+            </div>
+            <div class="input-group">
+              <div class="input-group-addon">
+                <span class="glyphicon glyphicon-time"></span>
+              </div>
+              <input id="time-exchange" class="form-control" type="time" name="time_exchange" value=21:52>
+            </div>
+            <ul class="errors hide">
+              <li></li>
+            </ul>
+            <button data-id="794" id="add-exchange"
+              type="button" title="Ajouter"
+              class="btn btn-default">
+              <span class="glyphicon glyphicon-plus"></span>
+            </button>
+          </div>
+        </td>
+      </tr>
+    </thead>
+    <tbody>
+          <tr>
+        <th class="info" colspan="4">
+          <span class="glyphicon glyphicon-info-sign"></span>
+          Aucun échange avec ce client        </th>
+      </tr>
+        </tbody>
+  </table>
+</div>
+    </div>
+              <div id="orders" class="panel panel-default mt-20">
+        <div class="panel-heading page">
+  <h2 class="panel-title clearfix">
+    <a href="https://belvedere.crm.easy-beaute.com/account/order/index/id/794">
+      Historique des factures    </a>
+    <ul class="pagination pagination-sm pull-right">
+      <li class="disabled"><span>&laquo;</span></li>
+              <li class="active"><span>1</span></li>
+            <li class="disabled"><span>&raquo;</span></li>
+  </ul>
+  </h2>
+</div>
+<div class="table-responsive">
+  <table class="table table-condensed table-striped table-bordered small">
+    <tr>
+      <th class="col-lg-1">Date</th>
+      <th>Employé</th>
+      <th>Ref N°</th>
+      <th>Articles</th>
+      <th class="col-lg-2 text-right">Total</th>
+      <th class="col-lg-1 text-right">Reste à payer</th>
+      <th>Commentaire</th>
+      <th class="col-lg-1 text-center">Action</th>
+    </tr>
+              <tr class="success">
+        <td>
+          11/05/2026          <br>
+          à 16:12:19        </td>
+        <td>
+                    <strong class="text-uppercase">Jendoubi</strong>
+          <span class="">Raoua</span>
+                  </td>
+        <td>793</td>
+        <td>
+                                                  <p>
+                                    <li>Bilan sans soins (x1)</li>
+                                                <li>BF pack2 (x1)</li>
+                                    </p>
+          
+                            </td>
+        <td class="text-right">
+                                                                      850,00 DT                  </td>
+        <td class="text-right">0,00 DT</td>
+        <td>Payée </td>
+        <td class="text-center">
+          <a class="btn btn-default"
+            href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/841">
+            <span title="Voir la facture" class="glyphicon glyphicon-search"></span>
+          </a>
+        </td>
+      </tr>
+          <tr class="success">
+        <td>
+          24/04/2025          <br>
+          à 10:52:18        </td>
+        <td>
+                    <strong class="text-uppercase">Mezghenni</strong>
+          <span class="">Oumayma</span>
+                  </td>
+        <td>612</td>
+        <td>
+                                                  <p>
+                                    <li>BF pack3 (x1)</li>
+                                    </p>
+          
+                            </td>
+        <td class="text-right">
+                                                                      1 080,00 DT                  </td>
+        <td class="text-right">0,00 DT</td>
+        <td>Sans avance</td>
+        <td class="text-center">
+          <a class="btn btn-default"
+            href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/640">
+            <span title="Voir la facture" class="glyphicon glyphicon-search"></span>
+          </a>
+        </td>
+      </tr>
+          <tr class="success">
+        <td>
+          24/02/2025          <br>
+          à 15:40:35        </td>
+        <td>
+                    <strong class="text-uppercase">Fat</strong>
+          <span class="">Fat</span>
+                  </td>
+        <td>585</td>
+        <td>
+                                                  <p>
+                                    <li>Bilan + soin  Offre Gratuite Privilège (x1)</li>
+                                                <li>BF pack2 (x1)</li>
+                                    </p>
+          
+                            </td>
+        <td class="text-right">
+                                                                      850,00 DT                  </td>
+        <td class="text-right">0,00 DT</td>
+        <td>1ere avance </td>
+        <td class="text-center">
+          <a class="btn btn-default"
+            href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/614">
+            <span title="Voir la facture" class="glyphicon glyphicon-search"></span>
+          </a>
+        </td>
+      </tr>
+          </table>
+</div>      </div>
+              <div id="events" class="panel panel-default">
+        <div class="panel-heading page">
+  <h2 class="panel-title clearfix">
+    <a href="https://belvedere.crm.easy-beaute.com/account/event/index/id/794">
+      Historique des RDV      <a target="_blank" href="https://belvedere.crm.easy-beaute.com/account/event/pdf/id/794">
+          <span title="Imprimer les RDV à venir" class="glyphicon glyphicon-print"></span>
+      </a>
+      <a href="https://belvedere.crm.easy-beaute.com/account/event/sendpdf/id/794">
+          <span title="Envoyer les RDV à venir par mail" class="glyphicon glyphicon-envelope"></span>
+      </a>
+    </a>
+    <ul class="pagination pagination-sm pull-right">
+      <li class="disabled"><span>&laquo;</span></li>
+              <li class="active"><span>1</span></li>
+                <li>
+                <a href="javascript:void(0);" data-url="/account/user/events" class="paginator-link" data-options='{"id":794,"per":4,"page":2}' data-target="#events">
+2
+</a>      </li>
+                <li>
+                <a href="javascript:void(0);" data-url="/account/user/events" class="paginator-link" data-options='{"id":794,"per":4,"page":3}' data-target="#events">
+3
+</a>      </li>
+            <li title="Suivant" class="next">
+            <a href="javascript:void(0);" data-url="/account/user/events" class="paginator-link" data-options='{"id":794,"per":4,"page":2}' data-target="#events">
+<span>&raquo;</span>
+</a>    </li>
+  </ul>
+  </h2>
+</div>
+<div class="table-responsive">
+  <table class="table table-condensed table-striped table-bordered small">
+    <tr>
+      <th class="col-lg-1">Date</th>
+      <th class="col-lg-1">Heure</th>
+      <th>Employé</th>
+      <th>Prestation</th>
+      <th class="col-lg-1">Séances</th>
+      <th class="col-lg-1">Cabine</th>
+      <th class="col-lg-2">Action</th>
+    </tr>
+                            <tr class="success">
+          <td>18/06/2026</td>
+          <td>15:00</td>
+          <td>
+                                      <ul class="list-unstyled">
+                                                      <li>
+                      <strong class="text-uppercase">Jendoubi</strong>
+                      <span class="">Raoua</span>
+                    </li>
+                                                </ul>
+                      </td>
+          <td>
+                          BF pack2                      </td>
+          <td class="text-left">
+                        nc / 20          </td>
+          <td>
+            Depil / radio fréquence/ cavitation          </td>
+          <td class="text-center">
+            <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12624/date/2026-06-18#row-150000">
+              <span title="Voir le RDV" class="glyphicon glyphicon-search"></span>
+            </a>
+                                                  <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/841">
+              <span title="Facture" class="glyphicon glyphicon-euro text-success"></span>
+            </a>
+          </td>
+        </tr>
+                        <tr class="success">
+          <td>15/06/2026</td>
+          <td>15:45</td>
+          <td>
+                                      <ul class="list-unstyled">
+                                                      <li>
+                      <strong class="text-uppercase">Jendoubi</strong>
+                      <span class="">Raoua</span>
+                    </li>
+                                                </ul>
+                      </td>
+          <td>
+                          BF pack2                      </td>
+          <td class="text-left">
+                        17 / 20          </td>
+          <td>
+            Depil / radio fréquence/ cavitation          </td>
+          <td class="text-center">
+            <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12623/date/2026-06-15#row-154500">
+              <span title="Voir le RDV" class="glyphicon glyphicon-search"></span>
+            </a>
+                                                  <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/841">
+              <span title="Facture" class="glyphicon glyphicon-euro text-success"></span>
+            </a>
+          </td>
+        </tr>
+                        <tr class="success">
+          <td>12/06/2026</td>
+          <td>10:15</td>
+          <td>
+                                      <ul class="list-unstyled">
+                                                      <li>
+                      <strong class="text-uppercase">Mezghenni</strong>
+                      <span class="">Oumayma</span>
+                    </li>
+                                                </ul>
+                      </td>
+          <td>
+                          BF pack2                      </td>
+          <td class="text-left">
+                        16 / 20          </td>
+          <td>
+            4 en 1          </td>
+          <td class="text-center">
+            <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12583/date/2026-06-12#row-101500">
+              <span title="Voir le RDV" class="glyphicon glyphicon-search"></span>
+            </a>
+                                                  <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/841">
+              <span title="Facture" class="glyphicon glyphicon-euro text-success"></span>
+            </a>
+          </td>
+        </tr>
+                        <tr class="success">
+          <td>10/06/2026</td>
+          <td>10:15</td>
+          <td>
+                                      <ul class="list-unstyled">
+                                                      <li>
+                      <strong class="text-uppercase">Jendoubi</strong>
+                      <span class="">Raoua</span>
+                    </li>
+                                                </ul>
+                      </td>
+          <td>
+                          BF pack2                      </td>
+          <td class="text-left">
+                        15 / 20          </td>
+          <td>
+            Depil / radio fréquence/ cavitation          </td>
+          <td class="text-center">
+            <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12549/date/2026-06-10#row-101500">
+              <span title="Voir le RDV" class="glyphicon glyphicon-search"></span>
+            </a>
+                                                  <a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/billing/index/see/id/841">
+              <span title="Facture" class="glyphicon glyphicon-euro text-success"></span>
+            </a>
+          </td>
+        </tr>
+            </table>
+</div>
+      </div>
+                
+  
+<input type="hidden" name="fid" value="729" id="fid">  
+<input type="hidden" name="user_id" value="794" id="user_id">  <div class="panel-custom rs-bottom">
+    <div class="panel-heading">
+      <h2 class="panel-title">
+        Fiche suivi pour              </h2>
+    </div>
+    <div class="panel-body panel-form">
+      <div class="row">
+        <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="str_age" class="col-sm-12 optional">Age du client</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="str_age" id="str_age" class="form-control">
+    <option value="">Sélectionner l'âge du client</option>
+    <option value="18">18 ans</option>
+    <option value="19">19 ans</option>
+    <option value="20">20 ans</option>
+    <option value="21">21 ans</option>
+    <option value="22">22 ans</option>
+    <option value="23">23 ans</option>
+    <option value="24">24 ans</option>
+    <option value="25">25 ans</option>
+    <option value="26">26 ans</option>
+    <option value="27">27 ans</option>
+    <option value="28">28 ans</option>
+    <option value="29">29 ans</option>
+    <option value="30">30 ans</option>
+    <option value="31">31 ans</option>
+    <option value="32">32 ans</option>
+    <option value="33">33 ans</option>
+    <option value="34">34 ans</option>
+    <option value="35">35 ans</option>
+    <option value="36" selected="selected">36 ans</option>
+    <option value="37">37 ans</option>
+    <option value="38">38 ans</option>
+    <option value="39">39 ans</option>
+    <option value="40">40 ans</option>
+    <option value="41">41 ans</option>
+    <option value="42">42 ans</option>
+    <option value="43">43 ans</option>
+    <option value="44">44 ans</option>
+    <option value="45">45 ans</option>
+    <option value="46">46 ans</option>
+    <option value="47">47 ans</option>
+    <option value="48">48 ans</option>
+    <option value="49">49 ans</option>
+    <option value="50">50 ans</option>
+    <option value="51">51 ans</option>
+    <option value="52">52 ans</option>
+    <option value="53">53 ans</option>
+    <option value="54">54 ans</option>
+    <option value="55">55 ans</option>
+    <option value="56">56 ans</option>
+    <option value="57">57 ans</option>
+    <option value="58">58 ans</option>
+    <option value="59">59 ans</option>
+    <option value="60">60 ans</option>
+    <option value="61">61 ans</option>
+    <option value="62">62 ans</option>
+    <option value="63">63 ans</option>
+    <option value="64">64 ans</option>
+    <option value="65">65 ans</option>
+    <option value="66">66 ans</option>
+    <option value="67">67 ans</option>
+    <option value="68">68 ans</option>
+    <option value="69">69 ans</option>
+    <option value="70">70 ans</option>
+    <option value="71">71 ans</option>
+    <option value="72">72 ans</option>
+    <option value="73">73 ans</option>
+    <option value="74">74 ans</option>
+    <option value="75">75 ans</option>
+    <option value="76">76 ans</option>
+    <option value="77">77 ans</option>
+    <option value="78">78 ans</option>
+    <option value="79">79 ans</option>
+    <option value="80">80 ans</option>
+    <option value="81">81 ans</option>
+    <option value="82">82 ans</option>
+    <option value="83">83 ans</option>
+    <option value="84">84 ans</option>
+    <option value="85">85 ans</option>
+    <option value="86">86 ans</option>
+    <option value="87">87 ans</option>
+    <option value="88">88 ans</option>
+    <option value="89">89 ans</option>
+    <option value="90">90 ans</option>
+    <option value="90+">90 ans et +</option>
+</select>                          </div>
+          </div>
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="height" class="col-sm-12 optional">Taille du client</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="height" id="height" class="form-control">
+    <option value="">Sélectionner la Taille du client</option>
+    <option value="140">140</option>
+    <option value="141">141</option>
+    <option value="142">142</option>
+    <option value="143">143</option>
+    <option value="144">144</option>
+    <option value="145">145</option>
+    <option value="146">146</option>
+    <option value="147">147</option>
+    <option value="148">148</option>
+    <option value="149">149</option>
+    <option value="150">150</option>
+    <option value="151">151</option>
+    <option value="152">152</option>
+    <option value="153">153</option>
+    <option value="154">154</option>
+    <option value="155">155</option>
+    <option value="156">156</option>
+    <option value="157">157</option>
+    <option value="158">158</option>
+    <option value="159">159</option>
+    <option value="160">160</option>
+    <option value="161">161</option>
+    <option value="162">162</option>
+    <option value="163">163</option>
+    <option value="164">164</option>
+    <option value="165">165</option>
+    <option value="166">166</option>
+    <option value="167">167</option>
+    <option value="168">168</option>
+    <option value="169">169</option>
+    <option value="170">170</option>
+    <option value="171">171</option>
+    <option value="172" selected="selected">172</option>
+    <option value="173">173</option>
+    <option value="174">174</option>
+    <option value="175">175</option>
+    <option value="176">176</option>
+    <option value="177">177</option>
+    <option value="178">178</option>
+    <option value="179">179</option>
+    <option value="180">180</option>
+    <option value="181">181</option>
+    <option value="182">182</option>
+    <option value="183">183</option>
+    <option value="184">184</option>
+    <option value="185">185</option>
+    <option value="186">186</option>
+    <option value="187">187</option>
+    <option value="188">188</option>
+    <option value="189">189</option>
+    <option value="190">190</option>
+    <option value="190+">190+</option>
+</select>                          </div>
+          </div>
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="activity" class="col-sm-12 optional">Activité</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="activity" id="activity" class="form-control">
+    <option value="">Sélectionner votre Actvité</option>
+    <option value="Travail debout" selected="selected">Travail debout</option>
+    <option value="Travail assis">Travail assis</option>
+    <option value="Inactive">Inactive</option>
+    <option value="En arrêt">En arrêt</option>
+    <option value="Enceinte">Enceinte</option>
+    <option value="Etudiante">Etudiante</option>
+</select>                          </div>
+          </div>
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="wish" class="col-sm-12 optional">Envie de mincir</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="wish" id="wish" class="form-control">
+    <option value="">Sélectionner votre objectif minceur</option>
+    <option value="Immédiate">Immédiate</option>
+    <option value="- 3 mois" selected="selected">En moins de 3 mois</option>
+    <option value="3 à 6 mois">De 3 à 6 mois</option>
+    <option value="+ 6 mois">Plus de 6 mois</option>
+</select>                          </div>
+          </div>
+        </div>
+        <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="size" class="col-sm-12 optional">Objectif taille</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="size" id="size" class="form-control">
+    <option value="">Sélectionner votre Objectif Taille</option>
+    <option value="- 1 taille" selected="selected">- 1 taille</option>
+    <option value="- 2 tailles">- 2 tailles</option>
+    <option value="- 3 tailles">- 3 tailles</option>
+    <option value="- 4 tailles">- 4 tailles</option>
+</select>                          </div>
+          </div>
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="weight" class="col-sm-12 optional">Objectif poids</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="weight" id="weight" class="form-control">
+    <option value="">Sélectionner votre Objectif Poids</option>
+    <option value="- 5 Kg" selected="selected">- 5 Kg</option>
+    <option value="- 10 Kg">- 10 Kg</option>
+    <option value="- 15 Kg">- 15 Kg</option>
+    <option value="- 20 Kg">- 20 Kg</option>
+    <option value="- 25 Kg">- 25 Kg</option>
+    <option value="- 30 Kg">- 30 Kg</option>
+</select>                          </div>
+          </div>
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="shape" class="col-sm-12 optional">Objectif silouhette</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="shape" id="shape" class="form-control">
+    <option value="">Sélectionner votre Objectif silouhette</option>
+    <option value="Haut du Corps">Haut du corps</option>
+    <option value="Bas du Corps">Bas du corps</option>
+    <option value="Les 2" selected="selected">Les 2</option>
+</select>                          </div>
+          </div>
+          <div class="form-row" style="margin: unset;">
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
+              <label for="skin" class="col-sm-12 optional">Objectif peau</label>
+            </div>
+            <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 col-border-left">
+              
+<select name="skin" id="skin" class="form-control">
+    <option value="">Sélectionner votre Objectif Peau</option>
+    <option value="Fermeté">Fermeté</option>
+    <option value="Cellulite" selected="selected">Cellulite</option>
+    <option value="Volume">Volume</option>
+</select>                          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+            <div class="panel panel-default panel-form">
+      <div class="panel-heading">Statistiques 2026</div>
+      <ul class="list-group">
+        <li class="list-group-item">
+          Nombre de produits achetés          <span class="badge">0</span>
+        </li>
+        <li class="list-group-item">
+          Nombre de RDV effectués          <span class="badge">18</span>
+        </li>
+        <li class="list-group-item">
+          Dernière visite                      <span class="badge">
+                              11/05/2026                          </span>
+                  </li>
+        <li class="list-group-item">
+          Chiffre d'affaire                      encaissé                    2026          <span class="badge">850,00 DT</span>
+        </li>
+        <li class="list-group-item">
+          Chiffre d'affaire total                      encaissé                    <span class="badge">2 780,00 DT</span>
+        </li>
+      </ul>
+    </div>
+          <a data-toggle="modal" data-target="#delete-user"
+      data-url="https://belvedere.crm.easy-beaute.com/account/user/delete"
+      data-id="794" href="javascript:void(0);" class="btn btn-danger tips api-delete pull-right">
+      <span class="glyphicon glyphicon-remove"></span>
+      Supprimer le client    </a>
+  </div>
+</div>
+</form>
+<div class="modal" id="commandes" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-md">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">
+            <span aria-hidden="true">&times;</span>
+            <span class="sr-only">Fermer</span>
+          </button>
+          <h4 class="modal-title">Générer une commande</h5>
+        </div>
+        <div class="modal-body">
+                  </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+<div id="delete-user" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="modal-label" aria-hidden="true">
+ <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">
+        <span aria-hidden="true">&times;</span><span class="sr-only">Fermer</span></button>
+        <h4 class="modal-title" id="modal-label">Suppression d'un client</h4>
+      </div>
+      <div class="modal-body">
+       <div class="alert alert-warning" role="alert">
+    <p><span class="glyphicon glyphicon-warning-sign"></span> Etes-vous sur de vouloir supprimer ce client?</p>
+</div>
+      </div>
+      <div class="modal-footer">
+        <form id="form-confirm" enctype="application/x-www-form-urlencoded" role="form" class="form-horizontal" method="post">
+
+<input type="hidden" name="id" value="" id="id">
+
+<input type="hidden" name="ok" value="1" id="ok">
+
+<input type="hidden" name="redirect" value="" id="redirect">
+<div><div class="pull-left">
+<input type="submit" name="confirm" id="confirm" value="Oui" class="btn btn-default"></div></div></form>
+        <button type="button" class="btn btn-default" data-dismiss="modal">Non</button>
+      </div>
+    </div>
+  </div>
+</div></div>
+</div>
+<noscript>
+  JavaScript est désactivé sur votre navigateur, l'application risque ne pas fonctionner correctement</noscript>
+</div>
+<span id="to-bottom"></span>
+<div id="tool-box" class="collapse" role="menu" aria-labelledby="tool-box-label">
+    <div class="container-fluid">
+    <h2 class="title-divider">Boite à outil</h2>
+    <div class="row">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <div class="panel panel-primary">
+              <div class="panel-heading">
+                <h3 class="panel-title">
+                  Boite à outils                </h3>
+              </div>
+              <div class="panel-body">
+
+                <h3>Rubrique Marketing</h3><br>
+                <ul><li><u><a href="https://www.rhonalpcom.fr/options/demande-creation-pub-facebook.html" target="_blank">Demande pub facebook</a></u></li></ul><br>
+                <ul><li><u><a href="https://www.rhonalpcom.fr/formulaires-sms/demande-achat-de-packs-sms.html" target="_blank">Crediter compte SMS</a></u></li></ul><br>
+
+                <h3>Rubrique Site Internet</h3><br>
+                <ul>
+                	<li><u><a href="https://www.rhonalpcom.fr/newsletter/aides-videos-site-internet-wordpress" target="_blank">Aides Site Internet</a></u></li><br>
+                                  	<li><u><a href="https://www.relooking-beaute-minceur.fr/centres-minceur/centre-relooking-alain-savary-tunis-belvedere.html" target="_blank">Visiter mon site internet</a></u></li><br>
+                                				</ul>
+                <h3>Rubrique Logiciels</h3><br>
+                <ul>
+                <li><u><a href="https://download.anydesk.com/AnyDesk.exe">Anydesk : Permet de prendre la main à distance sur votre ordinateur</a></u></li><br>
+                <li><u><a href="https://www.teamviewer.com/fr/" target="_blank">Team viewer : Permet de prendre la main à distance sur votre ordinateur</a></u></li><br>
+                <li><u><a href=" https://www.thunderbird.net/fr/" target="_blank">Thunderbird : Logiciel de Messagerie</a></u></li><br>
+                </ul>
+              </div>
+              <div class="panel-footer">
+                &nbsp;
+              </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<div id="viewbox" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="viewbox-label" aria-hidden="true">
+ <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">
+            <span aria-hidden="true">&times;</span>
+            <span class="sr-only">
+                Fermer            </span>
+        </button>
+        <h4 class="modal-title" id="viewbox-label"></h4>
+      </div>
+      <div id="viewbox-content" class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">
+            Fermer        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<nav id="nav-footer" class="navbar navbar-default navbar-fixed-bottom">
+  <div class="container-fluid">
+    <div class="navbar-header">	
+			 <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#my-footer">
+		       <span class="sr-only">Menu</span>
+		       <span class="icon-bar"></span>
+		       <span class="icon-bar"></span>
+		       <span class="icon-bar"></span>
+		    </button>	
+		</div>
+		<div id="my-footer" class="collapse navbar-collapse">
+		  <div class="row no-gutters">
+    		  <div class="col-sm-12 col-xs-12 col-md-5 col-lg-5">
+        		  <ul class="list-unstyled ps-top small support">
+    					<li>
+    					   En cas de difficulté : 
+    					   <a href="mailto:support@rhonalpcom.fr">support@rhonalpcom.fr</a>
+    					   ou 04 75 45 40 32.
+    					</li>
+    					<li>Horaires : du Lundi au jeudi de 9h à 12h et 14h00 à 17h30 - le vendredi de 8h30 à 12h.</li>
+    			  </ul>
+    		  </div>
+    		  <div class="col-sm-12 col-xs-12 col-md-7 col-lg-7">
+    		      <form class="navbar-form navbar-right">
+  <div class="btn-group">
+<a class="btn btn-default" href="https://belvedere.crm.easy-beaute.com/admin/index/clear"> 
+<span title="Nettoyer le cache" class="icon icon-wand"></span> 
+</a>
+<a id="tool-box-label" href="#tool-box" class="btn btn-pink" data-toggle="collapse" role="button" aria-controls="tool-box" aria-expanded="false">
+    <span class="icon icon-tools"></span> 
+    Boite à outils</a>
+</div>
+
+	<div class="input-group">
+		<div class="input-group-addon"><i class="glyphicon glyphicon-calendar"></i></div>
+		<input class="form-control text-center" readonly="readonly" size="10" id="swatch-date" value="23 déc. 2026">
+	</div>
+	<div class="input-group">
+		<div class="input-group-addon"><i class="glyphicon glyphicon-time"></i></div>
+		<input size="6" class="form-control text-center" readonly="readonly" id="swatch" value="">
+	</div>
+	<a href="#top" class="back-to-top" title="Remonter"> 
+		<strong class="text-up text-uppercase">Remonter</strong>	
+		<span class="glyphicon glyphicon-circle-arrow-up"></span>
+	</a>
+</form>
+    		  </div>	
+		  </div>
+		</div>
+  </div>
+</nav><script data-main="https://belvedere.crm.easy-beaute.com/js/main-built" src="https://belvedere.crm.easy-beaute.com/js/require.js"></script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+{
+  "url": "https://belvedere.crm.easy-beaute.com/admin/",
+  "title": "Rhonalpcom Logiciel : Gérer votre centre",
+  "clientLinks": [
+    {
+      "text": "Clients",
+      "href": "#"
+    },
+    {
+      "text": "Créer un client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/add"
+    },
+    {
+      "text": "Liste des clients",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user"
+    },
+    {
+      "text": "Suivi de client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness/prospects"
+    },
+    {
+      "text": "Fusion de client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/merge"
+    },
+    {
+      "text": "Avis clients",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/satisfaction"
+    },
+    {
+      "text": "Relance client",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/relance"
+    },
+    {
+      "text": "Stats CA par client",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/user"
+    },
+    {
+      "text": "Accéder au clients",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user"
+    }
+  ],
+  "allLinks": [
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/tva/split/mode/1"
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/tva/split/mode/0"
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/authenticate/logout"
+    },
+    {
+      "text": "Gestion",
+      "href": "#"
+    },
+    {
+      "text": "Gestion",
+      "href": "https://belvedere.crm.easy-beaute.com/admin"
+    },
+    {
+      "text": "Gestion des centres",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/center"
+    },
+    {
+      "text": "Ressources humaines",
+      "href": "https://belvedere.crm.easy-beaute.com/account/staff"
+    },
+    {
+      "text": "Provenances",
+      "href": "https://belvedere.crm.easy-beaute.com/account/origin"
+    },
+    {
+      "text": "Prestations",
+      "href": "https://belvedere.crm.easy-beaute.com/activity"
+    },
+    {
+      "text": "Produits",
+      "href": "https://belvedere.crm.easy-beaute.com/shop/stock"
+    },
+    {
+      "text": "Cabines",
+      "href": "https://belvedere.crm.easy-beaute.com/rooms"
+    },
+    {
+      "text": "Promotions",
+      "href": "https://belvedere.crm.easy-beaute.com/promotion"
+    },
+    {
+      "text": "Mode de paiement",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/paymode"
+    },
+    {
+      "text": "Clients",
+      "href": "#"
+    },
+    {
+      "text": "Créer un client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/add"
+    },
+    {
+      "text": "Liste des clients",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user"
+    },
+    {
+      "text": "Programme minceur",
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness"
+    },
+    {
+      "text": "Suivi de client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness/prospects"
+    },
+    {
+      "text": "Fusion de client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/merge"
+    },
+    {
+      "text": "Planning",
+      "href": "#"
+    },
+    {
+      "text": "Planning journée",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda"
+    },
+    {
+      "text": "Planning par employé",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agendastaff"
+    },
+    {
+      "text": "Planning semaine",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/calendar"
+    },
+    {
+      "text": "Liste des rendez-vous",
+      "href": "https://belvedere.crm.easy-beaute.com/planning"
+    },
+    {
+      "text": "Gestion des horaires",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/schedule"
+    },
+    {
+      "text": "Caisse",
+      "href": "#"
+    },
+    {
+      "text": "Caisse du jour",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk"
+    },
+    {
+      "text": "Caisse du mois",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk/index/month"
+    },
+    {
+      "text": "Détail caisse du mois",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk/index/detail"
+    },
+    {
+      "text": "CA du mois",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk/index/turnover"
+    },
+    {
+      "text": "Mouvement caisse",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk/index/cashdesk"
+    },
+    {
+      "text": "Detail espèces",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk/cashdetail"
+    },
+    {
+      "text": "Écritures comptables",
+      "href": "https://belvedere.crm.easy-beaute.com/cashdesk/index/accounting"
+    },
+    {
+      "text": "Facturer",
+      "href": "#"
+    },
+    {
+      "text": "Liste des factures",
+      "href": "https://belvedere.crm.easy-beaute.com/billing"
+    },
+    {
+      "text": "Facturer",
+      "href": "https://belvedere.crm.easy-beaute.com/billing/builder"
+    },
+    {
+      "text": "Non soldées",
+      "href": "https://belvedere.crm.easy-beaute.com/billing/unpaid"
+    },
+    {
+      "text": "Avoirs",
+      "href": "https://belvedere.crm.easy-beaute.com/billing/refund"
+    },
+    {
+      "text": "Liste des devis",
+      "href": "https://belvedere.crm.easy-beaute.com/billing/quotation/indexlist"
+    },
+    {
+      "text": "Deviser",
+      "href": "https://belvedere.crm.easy-beaute.com/billing/quotation"
+    },
+    {
+      "text": "Bon",
+      "href": "#"
+    },
+    {
+      "text": "Liste des bons",
+      "href": "https://belvedere.crm.easy-beaute.com/activity/bon"
+    },
+    {
+      "text": "Péremption",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/bon/peremption"
+    },
+    {
+      "text": "Statistiques",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/bon"
+    },
+    {
+      "text": "Marketing",
+      "href": "#"
+    },
+    {
+      "text": "Newsletters",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/newsletters/add"
+    },
+    {
+      "text": "Emails automatiques",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/email"
+    },
+    {
+      "text": "Liste des SMS",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/sms"
+    },
+    {
+      "text": "SMS automatiques",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/sms/auto"
+    },
+    {
+      "text": "Parrainages",
+      "href": "https://belvedere.crm.easy-beaute.com/account/parrainage"
+    },
+    {
+      "text": "Points fidelité",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/points"
+    },
+    {
+      "text": "Gestion prospects",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/budget"
+    },
+    {
+      "text": "Avis clients",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/satisfaction"
+    },
+    {
+      "text": "Relance client",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/relance"
+    },
+    {
+      "text": "Statistiques",
+      "href": "#"
+    },
+    {
+      "text": "Provenances",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/origin"
+    },
+    {
+      "text": "Statistiques",
+      "href": "https://belvedere.crm.easy-beaute.com/stats"
+    },
+    {
+      "text": "Stats facturées",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/bill"
+    },
+    {
+      "text": "Stats encaissées",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/paid"
+    },
+    {
+      "text": "Analyse des soins et bilans",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/analyse"
+    },
+    {
+      "text": "Stats prestations",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/prestation"
+    },
+    {
+      "text": "Stats employés",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/staff"
+    },
+    {
+      "text": "Stats chiffre d'affaires",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/turnover"
+    },
+    {
+      "text": "Prestations non consommées",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/session"
+    },
+    {
+      "text": "Stats CA par client",
+      "href": "https://belvedere.crm.easy-beaute.com/stats/user"
+    },
+    {
+      "text": "Messagerie",
+      "href": "#"
+    },
+    {
+      "text": "Boite mail",
+      "href": "https://webmail.webmo.fr/webmail-roundcube/"
+    },
+    {
+      "text": "Emails",
+      "href": "https://belvedere.crm.easy-beaute.com/diffusion/email"
+    },
+    {
+      "text": "Tableau de bord",
+      "href": "https://belvedere.crm.easy-beaute.com/admin"
+    },
+    {
+      "text": "Notifications",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/note"
+    },
+    {
+      "text": "Gestion des taux de tva",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/tva"
+    },
+    {
+      "text": "Prestation par URL",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/website"
+    },
+    {
+      "text": "A traiter",
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness/prospects"
+    },
+    {
+      "text": "Tout",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=all"
+    },
+    {
+      "text": "A relancer",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=0"
+    },
+    {
+      "text": "Message vocal",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=3"
+    },
+    {
+      "text": "Appel en absence",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=4"
+    },
+    {
+      "text": "SMS envoyé",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=5"
+    },
+    {
+      "text": "Email envoyé",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=6"
+    },
+    {
+      "text": "Pas venu RDV",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/index/show/all?status=7"
+    },
+    {
+      "text": "Accéder à la gestion",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/note"
+    },
+    {
+      "text": "Accéder au planning",
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda"
+    },
+    {
+      "text": "Accéder au clients",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user"
+    },
+    {
+      "text": "Demande pub facebook",
+      "href": "https://www.rhonalpcom.fr/options/demande-creation-pub-facebook.html"
+    },
+    {
+      "text": "Crediter compte SMS",
+      "href": "https://www.rhonalpcom.fr/formulaires-sms/demande-achat-de-packs-sms.html"
+    },
+    {
+      "text": "Aides Site Internet",
+      "href": "https://www.rhonalpcom.fr/newsletter/aides-videos-site-internet-wordpress"
+    },
+    {
+      "text": "Visiter mon site internet",
+      "href": "https://www.relooking-beaute-minceur.fr/centres-minceur/centre-relooking-alain-savary-tunis-belvedere.html"
+    },
+    {
+      "text": "Anydesk : Permet de prendre la main à distance sur votre ordinateur",
+      "href": "https://download.anydesk.com/AnyDesk.exe"
+    },
+    {
+      "text": "Team viewer : Permet de prendre la main à distance sur votre ordinateur",
+      "href": "https://www.teamviewer.com/fr/"
+    },
+    {
+      "text": "Thunderbird : Logiciel de Messagerie",
+      "href": " https://www.thunderbird.net/fr/"
+    },
+    {
+      "text": "support@rhonalpcom.fr",
+      "href": "mailto:support@rhonalpcom.fr"
+    },
+    {
+      "text": "",
+      "href": "https://belvedere.crm.easy-beaute.com/admin/index/clear"
+    },
+    {
+      "text": "Boite à outils",
+      "href": "#tool-box"
+    },
+    {
+      "text": "Remonter",
+      "href": "#top"
+    }
+  ]
+}

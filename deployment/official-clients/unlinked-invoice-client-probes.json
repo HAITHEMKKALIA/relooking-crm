@@ -1,0 +1,341 @@
+{
+  "count": 14,
+  "invoices": [
+    {
+      "officialUid": 941,
+      "number": "893",
+      "displayName": "Mme ARCHIVE KHADHRAOUI Archive sirine",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        1160
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1160",
+          "text": "Archive khadhraoui"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 940,
+      "number": "892",
+      "displayName": "Mme ARCHIVE KHADHRAOUI Archive sirine",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        1160
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1160",
+          "text": "Archive khadhraoui"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 775,
+      "number": "725",
+      "displayName": "ARCHIVE ELLOMI Archive faiza",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        996
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/996",
+          "text": "Archive ellomi"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 748,
+      "number": "698",
+      "displayName": "ARCHIVE DENGUIZLI Archive mariem",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        962
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/962",
+          "text": "Archive denguizli"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 620,
+      "number": "591",
+      "displayName": "Mme ARCHIVE ABDENNOUR Archive cyrine",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        775
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/775",
+          "text": "Archive abdennour"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 579,
+      "number": "551",
+      "displayName": "Mme ARCHIVE BOUSLEHI Archive fatma",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        728
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/728",
+          "text": "Archive bouslehi"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 551,
+      "number": "522",
+      "displayName": "Mlle ENNOURI Ghofrane",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        672
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/672",
+          "text": "Ennouri"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 550,
+      "number": "521",
+      "displayName": "Mlle ENNOURI Ghofrane",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        672
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/672",
+          "text": "Ennouri"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 549,
+      "number": "520",
+      "displayName": "Mlle ENNOURI Ghofrane",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        672
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/672",
+          "text": "Ennouri"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 301,
+      "number": "299",
+      "displayName": "Mr BARHOUMI BILEL Bilel",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        368
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/368",
+          "text": "Barhoumi bilel"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 290,
+      "number": "287",
+      "displayName": "Mr BARHOUMI BILEL Bilel",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        368
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/368",
+          "text": "Barhoumi bilel"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 77,
+      "number": "81",
+      "displayName": "Mme MECHRI Nedra",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        158
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/158",
+          "text": "mechri"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 76,
+      "number": "79",
+      "displayName": "Mme MECHRI Nedra",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        158
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/158",
+          "text": "mechri"
+        }
+      ],
+      "clientFields": []
+    },
+    {
+      "officialUid": 8,
+      "number": "8",
+      "displayName": "Mme ARCHIVE ARCHIVE LAMBOUBA Archive archive zohra",
+      "listingClientOfficialId": null,
+      "detailClientOfficialIds": [
+        39
+      ],
+      "clientLinks": [
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/add",
+          "text": "Créer un client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/merge",
+          "text": "Fusion de client"
+        },
+        {
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/39",
+          "text": "Archive archive lambouba"
+        }
+      ],
+      "clientFields": []
+    }
+  ]
+}

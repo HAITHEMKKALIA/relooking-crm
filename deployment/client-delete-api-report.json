@@ -1,0 +1,37 @@
+{
+  "marker": "TEST-CLIENT-SYNC-DELETE-20261225T221103242556Z",
+  "steps": [
+    {
+      "authentication": true,
+      "role": "admin"
+    },
+    {
+      "created": {
+        "ok": true,
+        "received": 1,
+        "created": 1,
+        "updated": 0,
+        "invoiceLinks": 0,
+        "totalOfficialClients": 1065
+      }
+    },
+    {
+      "deleteApi": true,
+      "id": 4240007
+    },
+    {
+      "detailAfterDelete": 404,
+      "absentFromActiveList": true
+    },
+    {
+      "cleanup": {
+        "ok": true,
+        "marker": "TEST-CLIENT-SYNC-DELETE-20261225T221103242556Z",
+        "deletedClients": 1,
+        "deletedAppointments": 0,
+        "markerCleared": true
+      }
+    }
+  ],
+  "cleaned": true
+}

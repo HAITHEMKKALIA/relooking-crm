@@ -1,0 +1,10 @@
+.git
+node_modules
+.env
+.env.*
+data/*.json
+data/.runtime-*.json
+database/managed-export.json
+database/schema.sql
+database/relooking_operations_classees.xlsx
+*.log

@@ -1,0 +1,14 @@
+{
+  "officialClients": 1063,
+  "devClients": 1060,
+  "missingClients": [
+    1168,
+    1169,
+    1167
+  ],
+  "identityDifferenceCount": 540,
+  "officialAppointments": 9,
+  "devAppointments": 3,
+  "officialInvoicesOnTargetDate": 3,
+  "devInvoicesTotal": 869
+}

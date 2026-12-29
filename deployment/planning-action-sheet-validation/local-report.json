@@ -1,0 +1,116 @@
+{
+  "appUrl": "http://127.0.0.1:7111/app.html#pj",
+  "marker": "TEST-ACTIONS-RDV-20261225191555848",
+  "checks": [
+    {
+      "name": "＋ ouvre la fiche avec horaires, client, prestation et statut",
+      "passed": true,
+      "detail": {
+        "text": "Horaires de 08:00 à 09:00\n▼ PRESSO\nTEST-ACTIONS-RDV-20261225191555848 Synthétique\n00000000\nPresso séance isolée\nChoisir un statut\n✔\n⎙\n⇄\n✖\nFERMER",
+        "print": true,
+        "move": true,
+        "cancel": true,
+        "close": true,
+        "status": "Choisir un statut"
+      }
+    },
+    {
+      "name": "La fiche contient impression, déplacement, croix rouge et fermeture",
+      "passed": true,
+      "detail": {
+        "text": "Horaires de 08:00 à 09:00\n▼ PRESSO\nTEST-ACTIONS-RDV-20261225191555848 Synthétique\n00000000\nPresso séance isolée\nChoisir un statut\n✔\n⎙\n⇄\n✖\nFERMER",
+        "print": true,
+        "move": true,
+        "cancel": true,
+        "close": true,
+        "status": "Choisir un statut"
+      }
+    },
+    {
+      "name": "L’imprimante prépare le bon rendez-vous avec date et prestation",
+      "passed": true
+    },
+    {
+      "name": "Le déplacement crée un rendez-vous distinct à la nouvelle date",
+      "passed": true,
+      "detail": {
+        "id": 296967,
+        "startsAt": "2026-12-27 10:15:00",
+        "status": "planned"
+      }
+    },
+    {
+      "name": "L’original reste à sa date de création avec le statut Annulé",
+      "passed": true,
+      "detail": {
+        "id": 296966,
+        "startsAt": "2026-12-26 08:00:00",
+        "status": "cancelled"
+      }
+    },
+    {
+      "name": "Les métadonnées relient l’original barré et son déplacement",
+      "passed": true,
+      "detail": {
+        "original": {
+          "date": "2026-12-27",
+          "start": 615,
+          "dur": 60,
+          "cab": "Presso",
+          "sourceRef": "LOCAL:MOVE:296966:1798226190530:2t2hkt"
+        },
+        "movedFrom": "LOCAL:TEST-ACTIONS-RDV-20261225191555848-ORIGINAL"
+      }
+    },
+    {
+      "name": "Le rendez-vous original demeure visible et barré dans le planning",
+      "passed": true,
+      "detail": {
+        "cancelled": true,
+        "decoration": "line-through",
+        "status": "cancelled"
+      }
+    },
+    {
+      "name": "La nouvelle date contient le rendez-vous déplacé actif",
+      "passed": true
+    },
+    {
+      "name": "Le sélecteur propose les statuts de la capture",
+      "passed": true,
+      "detail": [
+        "Présent",
+        "Pas venu, pas prévenu",
+        "Annulé",
+        "RDV offert"
+      ]
+    },
+    {
+      "name": "La coche verte enregistre le statut choisi",
+      "passed": true
+    },
+    {
+      "name": "La croix rouge annule le rendez-vous sans effacer son historique",
+      "passed": true,
+      "detail": {
+        "id": 296967,
+        "status": "cancelled",
+        "startsAt": "2026-12-27 10:15:00"
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "httpErrors": [],
+  "cleaned": true,
+  "ok": true,
+  "cleanupDetails": {
+    "remainingAppointments": [],
+    "remainingActiveClients": []
+  },
+  "finalChecks": {
+    "noExceptions": true,
+    "noConsoleErrors": true,
+    "noHttpErrors": true
+  }
+}

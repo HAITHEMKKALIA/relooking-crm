@@ -1,0 +1,787 @@
+{
+  "apply": true,
+  "expectedCount": 38,
+  "fetchedCount": 38,
+  "matchedCount": 38,
+  "missing": [],
+  "duplicates": [],
+  "nonVoided": [],
+  "selected": [
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225191815763",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 241391,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225191815763 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 19:19:22",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225191815763",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 241390,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225191815763 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 19:19:22",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225173855158",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211403,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225173855158 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:40:07",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225173855158",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211402,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225173855158 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:40:07",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225173425914",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211401,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225173425914 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:35:33",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225173425914",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211400,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225173425914 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:35:34",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225173121992",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211399,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225173121992 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:32:33",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225173121992",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211398,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225173121992 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:32:33",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225172631112",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211397,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225172631112 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:27:40",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225172631112",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211396,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225172631112 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:27:40",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225172232317",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211395,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225172232317 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:23:41",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225172232317",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211394,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225172232317 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:23:41",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225172048214",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211393,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225172048214 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:21:49",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225172048214",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211392,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225172048214 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:21:50",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225171008638",
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211391,
+        "date": "2026-12-25",
+        "amount": 21,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225171008638 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:11:24",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-EURO-20261225171008638",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 211390,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-EURO-20261225171008638 Synthétique",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-25 17:11:24",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225134140855",
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "invoice": "98206100855"
+      },
+      "row": {
+        "id": 181399,
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225134140855 Synthétique",
+        "description": "Règlement de la facture n° 98206100855",
+        "voidedAt": "2026-12-25 13:42:50",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225134140855",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "98206100855"
+      },
+      "row": {
+        "id": 181398,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225134140855 Synthétique",
+        "description": "Règlement de la facture n° 98206100855",
+        "voidedAt": "2026-12-25 13:42:50",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225133644148",
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "invoice": "98205804150"
+      },
+      "row": {
+        "id": 181397,
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225133644148 Synthétique",
+        "description": "Règlement de la facture n° 98205804150",
+        "voidedAt": "2026-12-25 13:37:46",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225133644148",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "98205804150"
+      },
+      "row": {
+        "id": 181396,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225133644148 Synthétique",
+        "description": "Règlement de la facture n° 98205804150",
+        "voidedAt": "2026-12-25 13:37:46",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225132233427",
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "invoice": "98204953427"
+      },
+      "row": {
+        "id": 181395,
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225132233427 Synthétique",
+        "description": "Règlement de la facture n° 98204953427",
+        "voidedAt": "2026-12-25 13:25:14",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225132233427",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "98204953427"
+      },
+      "row": {
+        "id": 181394,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225132233427 Synthétique",
+        "description": "Règlement de la facture n° 98204953427",
+        "voidedAt": "2026-12-25 13:25:15",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225131736588",
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "invoice": "98204656588"
+      },
+      "row": {
+        "id": 181393,
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225131736588 Synthétique",
+        "description": "Règlement de la facture n° 98204656588",
+        "voidedAt": "2026-12-25 13:18:44",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225131736588",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "98204656588"
+      },
+      "row": {
+        "id": 181392,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225131736588 Synthétique",
+        "description": "Règlement de la facture n° 98204656588",
+        "voidedAt": "2026-12-25 13:18:44",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225131501569",
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "invoice": "98204501569"
+      },
+      "row": {
+        "id": 181391,
+        "date": "2026-12-25",
+        "amount": 60,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225131501569 Synthétique",
+        "description": "Règlement de la facture n° 98204501569",
+        "voidedAt": "2026-12-25 13:16:00",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261225131501569",
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "invoice": "98204501569"
+      },
+      "row": {
+        "id": 181390,
+        "date": "2026-12-25",
+        "amount": 40,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261225131501569 Synthétique",
+        "description": "Règlement de la facture n° 98204501569",
+        "voidedAt": "2026-12-25 13:16:01",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261224105840877",
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 151393,
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261224105840877 Synthétique",
+        "description": "Règlement de la facture n° 99109920879",
+        "voidedAt": "2026-12-24 10:59:50",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261224105138273",
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 151392,
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261224105138273 Synthétique",
+        "description": "Règlement de la facture n° 99109498274",
+        "voidedAt": "2026-12-24 10:52:38",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261224104747898",
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 151391,
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261224104747898 Synthétique",
+        "description": "Règlement de la facture n° 99109267899",
+        "voidedAt": "2026-12-24 10:50:45",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-CLIENT-SYNC-20261224104341409",
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 151390,
+        "date": "2026-12-24",
+        "amount": 100,
+        "method": "espece",
+        "clientName": "TEST-CLIENT-SYNC-20261224104341409 Synthétique",
+        "description": "Règlement de la facture n° 99109021410",
+        "voidedAt": "2026-12-24 10:44:49",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "AAJROUDI Hanen",
+        "date": "2026-12-24",
+        "amount": 41,
+        "method": "espece",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 121391,
+        "date": "2026-12-24",
+        "amount": 41,
+        "method": "espece",
+        "clientName": "AAJROUDI Hanen",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-24 00:04:30",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "AAJROUDI Hanen",
+        "date": "2026-12-24",
+        "amount": 41,
+        "method": "carte",
+        "invoice": "903"
+      },
+      "row": {
+        "id": 121390,
+        "date": "2026-12-24",
+        "amount": 41,
+        "method": "carte",
+        "clientName": "AAJROUDI Hanen",
+        "description": "Règlement de la facture n° 903",
+        "voidedAt": "2026-12-24 00:03:20",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-FACTURE-20261223T214048176217Z",
+        "date": "2026-12-23",
+        "amount": 50,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 91390,
+        "date": "2026-12-23",
+        "amount": 50,
+        "method": "espece",
+        "clientName": "",
+        "description": "Facture TEST-FACTURE-20261223T214048176217Z",
+        "voidedAt": "2026-12-23 21:41:03",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-FACTURE-20261223T214048176217Z",
+        "date": "2026-12-23",
+        "amount": 25,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 91391,
+        "date": "2026-12-23",
+        "amount": 25,
+        "method": "espece",
+        "clientName": "",
+        "description": "TEST-FACTURE-20261223T214048176217Z second paiement",
+        "voidedAt": "2026-12-23 21:41:03",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-FACTURE-20261223T160407651633Z",
+        "date": "2026-12-23",
+        "amount": 50,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 61392,
+        "date": "2026-12-23",
+        "amount": 50,
+        "method": "espece",
+        "clientName": "",
+        "description": "Facture TEST-FACTURE-20261223T160407651633Z",
+        "voidedAt": "2026-12-23 16:04:24",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-FACTURE-20261223T160407651633Z",
+        "date": "2026-12-23",
+        "amount": 25,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 61393,
+        "date": "2026-12-23",
+        "amount": 25,
+        "method": "espece",
+        "clientName": "",
+        "description": "TEST-FACTURE-20261223T160407651633Z second paiement",
+        "voidedAt": "2026-12-23 16:04:24",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-FACTURE-20261223T160200055564Z",
+        "date": "2026-12-23",
+        "amount": 50,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 61390,
+        "date": "2026-12-23",
+        "amount": 50,
+        "method": "espece",
+        "clientName": "",
+        "description": "Facture TEST-FACTURE-20261223T160200055564Z",
+        "voidedAt": "2026-12-23 16:02:14",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    },
+    {
+      "signature": {
+        "marker": "TEST-FACTURE-20261223T160200055564Z",
+        "date": "2026-12-23",
+        "amount": 25,
+        "method": "espece",
+        "invoice": ""
+      },
+      "row": {
+        "id": 61391,
+        "date": "2026-12-23",
+        "amount": 25,
+        "method": "espece",
+        "clientName": "",
+        "description": "TEST-FACTURE-20261223T160200055564Z second paiement",
+        "voidedAt": "2026-12-23 16:02:14",
+        "paymentId": null,
+        "invoiceId": null
+      }
+    }
+  ],
+  "beforeSummary": {
+    "date": "2026-12-25",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "databaseConfigured": false,
+  "deleted": false,
+  "verified": false,
+  "safetyChecks": {
+    "anonymousStatus": 401,
+    "mismatchStatus": 409,
+    "mismatchError": "movement_cleanup_mismatch",
+    "targetSurvived": true
+  }
+}

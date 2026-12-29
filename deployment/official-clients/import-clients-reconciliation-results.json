@@ -1,0 +1,35 @@
+{
+  "kind": "clients-reconciliation",
+  "itemsSent": 2,
+  "batchCount": 1,
+  "batches": [
+    {
+      "batch": 1,
+      "count": 2,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "received": 2,
+        "created": 0,
+        "updated": 2,
+        "invoiceLinks": 2,
+        "totalOfficialClients": 122
+      }
+    }
+  ],
+  "cashUnchanged": true,
+  "cashBefore": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashAfter": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  }
+}

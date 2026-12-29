@@ -1,0 +1,1078 @@
+{
+  "uid": 794,
+  "url": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/794",
+  "headings": [
+    "Créer un client",
+    "Liste des clients",
+    "Programme minceur",
+    "Suivi de client",
+    "Fusion de client",
+    "Mode d'emploi",
+    "Modifier le client CA Total encaissé : 2 780,00 DT",
+    "Echanges Écrire un SMS à ce client",
+    "Historique des factures « 1 »",
+    "Historique des RDV « 1 2 3 »",
+    "Fiche suivi pour",
+    "Générer une commande",
+    "Suppression d'un client",
+    "Boite à outil",
+    "Boite à outils",
+    "Rubrique Marketing",
+    "Rubrique Site Internet",
+    "Rubrique Logiciels",
+    ""
+  ],
+  "forms": [
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "tag": "select",
+          "name": null,
+          "id": "center-change",
+          "type": null,
+          "value": {
+            "value": "1",
+            "text": "Relooking Alain Savary Tunis Belvédère"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "tag": "input",
+          "name": null,
+          "id": null,
+          "type": "text",
+          "value": "FAT Fat",
+          "checked": false,
+          "class": [
+            "form-control",
+            "text-primary",
+            "text-center",
+            "input-sm"
+          ]
+        }
+      ]
+    },
+    {
+      "action": "/account/user/edit",
+      "method": "get",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "q",
+          "id": "q",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control",
+            "input-lg",
+            "col-sm-12"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "uid",
+          "id": "uid",
+          "type": "hidden",
+          "value": "",
+          "checked": false,
+          "class": null
+        }
+      ]
+    },
+    {
+      "action": "/account/user/add",
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "id",
+          "id": "id",
+          "type": "hidden",
+          "value": "794",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "civility",
+          "id": "civility-Mlle",
+          "type": "radio",
+          "value": "Mlle",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "civility",
+          "id": "civility-Mr",
+          "type": "radio",
+          "value": "Mr",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "civility",
+          "id": "civility-Mme",
+          "type": "radio",
+          "value": "Mme",
+          "checked": true,
+          "class": null
+        },
+        {
+          "tag": "select",
+          "name": "type",
+          "id": "type",
+          "type": null,
+          "value": {
+            "value": "client",
+            "text": "Client"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "lastname",
+          "id": "lastname",
+          "type": "text",
+          "value": "ABESS",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "firstname",
+          "id": "firstname",
+          "type": "text",
+          "value": "Emna",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "address",
+          "id": "address",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "postal_code",
+          "id": "postal_code",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "city",
+          "id": "city",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "country",
+          "id": "country",
+          "type": "text",
+          "value": "TUNISIE",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "email",
+          "id": "email",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "phone",
+          "id": "phone",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "territory",
+          "id": "territory",
+          "type": null,
+          "value": {
+            "value": "TN",
+            "text": "Tunisie"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "smartphone",
+          "id": "smartphone",
+          "type": "text",
+          "value": "53766737",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "phone_code",
+          "id": "phone_code",
+          "type": "hidden",
+          "value": "216",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "phone_bis",
+          "id": "phone_bis",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "origin_id",
+          "id": "origin_id",
+          "type": null,
+          "value": {
+            "value": "13",
+            "text": "Facebook"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "age_id",
+          "id": "age_id",
+          "type": null,
+          "value": {
+            "value": "0",
+            "text": "Non définit"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "birthday",
+          "id": "birthday",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "fiabilite",
+          "id": "fiabilite-0",
+          "type": "radio",
+          "value": "0",
+          "checked": true,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "fiabilite",
+          "id": "fiabilite-1",
+          "type": "radio",
+          "value": "1",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "fiabilite",
+          "id": "fiabilite-2",
+          "type": "radio",
+          "value": "2",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "fiabilite",
+          "id": "fiabilite-3",
+          "type": "radio",
+          "value": "3",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "vaccine",
+          "id": "vaccine-0",
+          "type": "radio",
+          "value": "0",
+          "checked": true,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "vaccine",
+          "id": "vaccine-1",
+          "type": "radio",
+          "value": "1",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "vaccine",
+          "id": "vaccine-2",
+          "type": "radio",
+          "value": "2",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "satisfaction",
+          "id": "satisfaction",
+          "type": "text",
+          "value": "0",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "code",
+          "id": "code",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "constraint",
+          "id": "constraint",
+          "type": "text",
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "points",
+          "id": "points",
+          "type": "text",
+          "value": "0",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "staff_id",
+          "id": "staff_id",
+          "type": null,
+          "value": {
+            "value": "0",
+            "text": "-- Sélectionner l'employé en charge du client --"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "textarea",
+          "name": "comment",
+          "id": "comment",
+          "type": null,
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "sms",
+          "id": null,
+          "type": "hidden",
+          "value": "0",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "sms",
+          "id": "sms",
+          "type": "checkbox",
+          "value": "1",
+          "checked": true,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "newsletter",
+          "id": null,
+          "type": "hidden",
+          "value": "0",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "newsletter",
+          "id": "newsletter",
+          "type": "checkbox",
+          "value": "1",
+          "checked": true,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "submit",
+          "id": "submit",
+          "type": "submit",
+          "value": "Modifier",
+          "checked": false,
+          "class": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "record",
+          "id": "record",
+          "type": "submit",
+          "value": "Facturer",
+          "checked": false,
+          "class": [
+            "btn",
+            "btn-record"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "quote",
+          "id": "quote",
+          "type": "submit",
+          "value": "Deviser",
+          "checked": false,
+          "class": [
+            "btn",
+            "btn-info"
+          ]
+        },
+        {
+          "tag": "textarea",
+          "name": "comment_exchange",
+          "id": "comment-exchange",
+          "type": null,
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "date_exchange",
+          "id": "date-exchange",
+          "type": "text",
+          "value": null,
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "time_exchange",
+          "id": "time-exchange",
+          "type": "time",
+          "value": "21:52",
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": "fid",
+          "id": "fid",
+          "type": "hidden",
+          "value": "729",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "user_id",
+          "id": "user_id",
+          "type": "hidden",
+          "value": "794",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "select",
+          "name": "str_age",
+          "id": "str_age",
+          "type": null,
+          "value": {
+            "value": "36",
+            "text": "36 ans"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "height",
+          "id": "height",
+          "type": null,
+          "value": {
+            "value": "172",
+            "text": "172"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "activity",
+          "id": "activity",
+          "type": null,
+          "value": {
+            "value": "Travail debout",
+            "text": "Travail debout"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "wish",
+          "id": "wish",
+          "type": null,
+          "value": {
+            "value": "- 3 mois",
+            "text": "En moins de 3 mois"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "size",
+          "id": "size",
+          "type": null,
+          "value": {
+            "value": "- 1 taille",
+            "text": "- 1 taille"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "weight",
+          "id": "weight",
+          "type": null,
+          "value": {
+            "value": "- 5 Kg",
+            "text": "- 5 Kg"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "shape",
+          "id": "shape",
+          "type": null,
+          "value": {
+            "value": "Les 2",
+            "text": "Les 2"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        },
+        {
+          "tag": "select",
+          "name": "skin",
+          "id": "skin",
+          "type": null,
+          "value": {
+            "value": "Cellulite",
+            "text": "Cellulite"
+          },
+          "checked": false,
+          "class": [
+            "form-control"
+          ]
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": "post",
+      "fields": [
+        {
+          "tag": "input",
+          "name": "id",
+          "id": "id",
+          "type": "hidden",
+          "value": "",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "ok",
+          "id": "ok",
+          "type": "hidden",
+          "value": "1",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "redirect",
+          "id": "redirect",
+          "type": "hidden",
+          "value": "",
+          "checked": false,
+          "class": null
+        },
+        {
+          "tag": "input",
+          "name": "confirm",
+          "id": "confirm",
+          "type": "submit",
+          "value": "Oui",
+          "checked": false,
+          "class": [
+            "btn",
+            "btn-default"
+          ]
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "fields": [
+        {
+          "tag": "input",
+          "name": null,
+          "id": "swatch-date",
+          "type": null,
+          "value": "23 déc. 2026",
+          "checked": false,
+          "class": [
+            "form-control",
+            "text-center"
+          ]
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "id": "swatch",
+          "type": null,
+          "value": "",
+          "checked": false,
+          "class": [
+            "form-control",
+            "text-center"
+          ]
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Echanges Écrire un SMS à ce client",
+      "rows": [
+        [
+          "Date",
+          "Commentaire",
+          "Action"
+        ],
+        [
+          "23/12/2026",
+          "",
+          ""
+        ],
+        [
+          "Aucun échange avec ce client"
+        ]
+      ]
+    },
+    {
+      "title": "Historique des factures « 1 »",
+      "rows": [
+        [
+          "Date",
+          "Employé",
+          "Ref N°",
+          "Articles",
+          "Total",
+          "Reste à payer",
+          "Commentaire",
+          "Action"
+        ],
+        [
+          "11/05/2026 à 16:12:19",
+          "Jendoubi Raoua",
+          "793",
+          "Bilan sans soins (x1) BF pack2 (x1)",
+          "850,00 DT",
+          "0,00 DT",
+          "Payée",
+          ""
+        ],
+        [
+          "24/04/2025 à 10:52:18",
+          "Mezghenni Oumayma",
+          "612",
+          "BF pack3 (x1)",
+          "1 080,00 DT",
+          "0,00 DT",
+          "Sans avance",
+          ""
+        ],
+        [
+          "24/02/2025 à 15:40:35",
+          "Fat Fat",
+          "585",
+          "Bilan + soin Offre Gratuite Privilège (x1) BF pack2 (x1)",
+          "850,00 DT",
+          "0,00 DT",
+          "1ere avance",
+          ""
+        ]
+      ]
+    },
+    {
+      "title": "Historique des RDV « 1 2 3 »",
+      "rows": [
+        [
+          "Date",
+          "Heure",
+          "Employé",
+          "Prestation",
+          "Séances",
+          "Cabine",
+          "Action"
+        ],
+        [
+          "18/06/2026",
+          "15:00",
+          "Jendoubi Raoua",
+          "BF pack2",
+          "nc / 20",
+          "Depil / radio fréquence/ cavitation",
+          ""
+        ],
+        [
+          "15/06/2026",
+          "15:45",
+          "Jendoubi Raoua",
+          "BF pack2",
+          "17 / 20",
+          "Depil / radio fréquence/ cavitation",
+          ""
+        ],
+        [
+          "12/06/2026",
+          "10:15",
+          "Mezghenni Oumayma",
+          "BF pack2",
+          "16 / 20",
+          "4 en 1",
+          ""
+        ],
+        [
+          "10/06/2026",
+          "10:15",
+          "Jendoubi Raoua",
+          "BF pack2",
+          "15 / 20",
+          "Depil / radio fréquence/ cavitation",
+          ""
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Ressources humaines",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/staff"
+    },
+    {
+      "text": "Provenances",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/origin"
+    },
+    {
+      "text": "Créer un client",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/add"
+    },
+    {
+      "text": "Liste des clients",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/user"
+    },
+    {
+      "text": "Programme minceur",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness"
+    },
+    {
+      "text": "Suivi de client",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness/prospects"
+    },
+    {
+      "text": "Fusion de client",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/merge"
+    },
+    {
+      "text": "Planning journée",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda"
+    },
+    {
+      "text": "Planning par employé",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agendastaff"
+    },
+    {
+      "text": "Planning semaine",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/calendar"
+    },
+    {
+      "text": "Facturer",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/builder"
+    },
+    {
+      "text": "Non soldées",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/unpaid"
+    },
+    {
+      "text": "Avoirs",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/refund"
+    },
+    {
+      "text": "Liste des devis",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/quotation/indexlist"
+    },
+    {
+      "text": "Deviser",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/quotation"
+    },
+    {
+      "text": "Parrainages",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/parrainage"
+    },
+    {
+      "text": "Créer un client",
+      "title": "Créer un client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/add"
+    },
+    {
+      "text": "Liste des clients",
+      "title": "Liste des clients",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user"
+    },
+    {
+      "text": "Programme minceur",
+      "title": "Programme minceur",
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness"
+    },
+    {
+      "text": "Suivi de client",
+      "title": "Gestion des suivis de clients",
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness/prospects"
+    },
+    {
+      "text": "Fusion de client",
+      "title": "Fusion de client",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/merge"
+    },
+    {
+      "text": "Mode d'emploi",
+      "title": "Mode d'emploi",
+      "href": "https://belvedere.crm.easy-beaute.com/account/user/help"
+    },
+    {
+      "text": "BONS",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/bon/index/id/794"
+    },
+    {
+      "text": "RENDEZ-VOUS",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/event/index/id/794"
+    },
+    {
+      "text": "DEVIS",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/quotation/index/id/794"
+    },
+    {
+      "text": "FACTURES",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/order/index/id/794"
+    },
+    {
+      "text": "ÉCHANGES",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/exchange/index/uid/794"
+    },
+    {
+      "text": "Echanges",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/slimness/prospects/user_id/794"
+    },
+    {
+      "text": "Historique des factures",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/order/index/id/794"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/841"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/640"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/614"
+    },
+    {
+      "text": "Historique des RDV",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/event/index/id/794"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/event/pdf/id/794"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/account/event/sendpdf/id/794"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12624/date/2026-06-18#row-150000"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12623/date/2026-06-15#row-154500"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12583/date/2026-06-12#row-101500"
+    },
+    {
+      "text": "",
+      "title": null,
+      "href": "https://belvedere.crm.easy-beaute.com/planning/agenda/index/id/12549/date/2026-06-10#row-101500"
+    }
+  ],
+  "text": "Rhonalpcom Logiciel : Gérer votre centre Relooking Alain Savary Tunis Belvédère Clients : 1060 Menu Gestion Gestion Gestion des centres Ressources humaines Provenances Prestations Produits Cabines Promotions Mode de paiement Clients Créer un client Liste des clients Programme minceur Suivi de client Fusion de client Planning Planning journée Planning par employé Planning semaine Liste des rendez-vous Gestion des horaires Caisse Caisse du jour Caisse du mois Détail caisse du mois CA du mois Mouvement caisse Detail espèces Écritures comptables Facturer Liste des factures Facturer Non soldées Avoirs Liste des devis Deviser Bon Liste des bons Péremption Statistiques Marketing Newsletters Emails automatiques Liste des SMS SMS automatiques Parrainages Points fidelité Gestion prospects Avis clients Relance client Statistiques Provenances Statistiques Stats facturées Stats encaissées Analyse des soins et bilans Stats prestations Stats employés Stats chiffre d'affaires Prestations non consommées Stats CA par client Messagerie Boite mail Emails Créer un client Liste des clients Programme minceur Suivi de client Fusion de client Mode d'emploi Recherche rapide BONS RENDEZ-VOUS DEVIS FACTURES ÉCHANGES Modifier le client CA Total encaissé : 2 780,00 DT Civilité Mlle Mr Mme Statut Client Prospect Bénéficiaire Nom (requis) Prénom (requis) Adresse Code postal et ville Pays E-mail Téléphone Mobile Sélectionner l'indicatif téléphonique Île de l’Ascension Andorre Émirats arabes unis Afghanistan Antigua-et-Barbuda Anguilla Albanie Arménie Antilles néerlandaises Angola Antarctique Argentine Samoa américaines Autriche Australie Aruba Îles Åland Azerbaïdjan Bosnie-Herzégovine Barbade Bangladesh Belgique Burkina Faso Bulgarie Bahreïn Burundi Bénin Saint-Barthélemy Bermudes Brunéi Darussalam Bolivie Pays-Bas caribéens Brésil Bahamas Bhoutan Île Bouvet Botswana Biélorussie Belize Canada Îles Cocos (Keeling) Congo-Kinshasa République centrafricaine Congo-Brazzaville Suisse Côte d’Ivoire Îles Cook Chili Cameroun Chine Colombie Île Clipperton Costa Rica Cuba Cap-Vert Curaçao Île Christmas Chypre République tchèque Allemagne Diego Garcia Djibouti Danemark Dominique République dominicaine Algérie Ceuta et Melilla Équateur Estonie Égypte Sahara occidental Érythrée Espagne Éthiopie Finlande Fidji Îles Malouines États fédérés de Micronésie Îles Féroé France Gabon Royaume-Uni Grenade Géorgie Guyane française Guernesey Ghana Gibraltar Groenland Gambie Guinée Guadeloupe Guinée équatoriale Grèce Géorgie du Sud et les Îles Sandwich du Sud Guatemala Guam Guinée-Bissau Guyana R.A.S. chinoise de Hong Kong Îles Heard et MacDonald Honduras Croatie Haïti Hongrie Îles Canaries Indonésie Irlande Israël Île de Man Inde Territoire britannique de l’océan Indien Irak Iran Islande Italie Jersey Jamaïque Jordanie Japon Kenya Kirghizistan Cambodge Kiribati Comores Saint-Kitts-et-Nevis Corée du Nord Corée du Sud Koweït Îles Caïmans Kazakhstan Laos Liban Sainte-Lucie Liechtenstein Sri Lanka Libéria Lesotho Lituanie Luxembourg Lettonie Libye Maroc Monaco Moldavie Monténégro Saint-Martin (partie française) Madagascar Îles Marshall Macédoine Mali Myanmar Mongolie R.A.S. chinoise de Macao Îles Mariannes du Nord Martinique Mauritanie Montserrat Malte Maurice Maldives Malawi Mexique Malaisie Mozambique Namibie Nouvelle-Calédonie Niger Île Norfolk Nigéria Nicaragua Pays-Bas Norvège Népal Nauru Niue Nouvelle-Zélande Oman Panama Pérou Polynésie française Papouasie-Nouvelle-Guinée Philippines Pakistan Pologne Saint-Pierre-et-Miquelon Pitcairn Porto Rico Territoires palestiniens Portugal Palaos Paraguay Qatar La Réunion Roumanie Serbie Russie Rwanda Arabie saoudite Îles Salomon Seychelles Soudan Suède Singapour Sainte-Hélène Slovénie Svalbard et Jan Mayen Slovaquie Sierra Leone Saint-Marin Sénégal Somalie Suriname Soudan du Sud Sao Tomé-et-Principe El Salvador Saint-Martin (partie néerlandaise) Syrie Swaziland Tristan da Cunha Îles Turques-et-Caïques Tchad Terres australes françaises Togo Thaïlande Tadjikistan Tokelau Timor oriental Turkménistan Tunisie Tonga Turquie Trinité-et-Tobago Tuvalu Taïwan Tanzanie Ukraine Ouganda Îles mineures éloignées des États-Unis États-Unis Uruguay Ouzbékistan État de la Cité du Vatican Saint-Vincent-et-les Grenadines Venezuela Îles Vierges britanniques Îles Vierges des États-Unis Vietnam Vanuatu Wallis-et-Futuna Samoa Kosovo Yémen Mayotte Afrique du Sud Zambie Zimbabwe Région indéterminée +216 Autre téléphone Provenance (requis) -- Sélectionner la provenance du client -- connaissance Convention BH bank convention MAE convention OACA Facebook Foire Formulaire Site Internet Google Google Ads Instagram Média Radio Parrainage Passager Pub presse Réabonnement recommandation rencontre évènement Télémarketing Tranche d'âge -- Sélectionner une tranche d'âge -- Non définit 18 à 29 ans 30 à 39 ans 40 à 49 ans 50 à 59 ans 60 à 69 ans 70 à 79 ans Date d'anniversaire Fiabilité du client Non renseigné Pas fiable Moyennement fiable Très fiable Vaccination du client Non renseigné Oui Non Satisfaction du client 1 = pas satisfait, 5 = très satisfait Code comptabilité Contre-indication Points de fidélité Employé -- Sélectionner l'employé en charge du client -- FAT Fat KALIA Haithem SOMAI Myriam MEZGHENNI Oumayma JENDOUBI Raoua Commentaires Sms Accepter les sms Newsletters Accepter les newsletters Echanges Écrire un SMS à ce client Date Commentaire Action 23/12/2026 Aucun échange avec ce client Historique des factures « 1 » Date Employé Ref N° Articles Total Reste à payer Commentaire Action 11/05/2026 à 16:12:19 Jendoubi Raoua 793 Bilan sans soins (x1) BF pack2 (x1) 850,00 DT 0,00 DT Payée 24/04/2025 à 10:52:18 Mezghenni Oumayma 612 BF pack3 (x1) 1 080,00 DT 0,00 DT Sans avance 24/02/2025 à 15:40:35 Fat Fat 585 Bilan + soin Offre Gratuite Privilège (x1) BF pack2 (x1) 850,00 DT 0,00 DT 1ere avance Historique des RDV « 1 2 3 » Date Heure Employé Prestation Séances Cabine Action 18/06/2026 15:00 Jendoubi Raoua BF pack2 nc / 20 Depil / radio fréquence/ cavitation 15/06/2026 15:45 Jendoubi Raoua BF pack2 17 / 20 Depil / radio fréquence/ cavitation 12/06/2026 10:15 Mezghenni Oumayma BF pack2 16 / 20 4 en 1 10/06/2026 10:15 Jendoubi Raoua BF pack2 15 / 20 Depil / radio fréquence/ cavitation Fiche suivi pour Age du client Sélectionner l'âge du client 18 ans 19 ans 20 ans 21 ans 22 ans 23 ans 24 ans 25 ans 26 ans 27 ans 28 ans 29 ans 30 ans 31 ans 32 ans 33 ans 34 ans 35 ans 36 ans 37 ans 38 ans 39 ans 40 ans 41 ans 42 ans 43 ans 44 ans 45 ans 46 ans 47 ans 48 ans 49 ans 50 ans 51 ans 52 ans 53 ans 54 ans 55 ans 56 ans 57 ans 58 ans 59 ans 60 ans 61 ans 62 ans 63 ans 64 ans 65 ans 66 ans 67 ans 68 ans 69 ans 70 ans 71 ans 72 ans 73 ans 74 ans 75 ans 76 ans 77 ans 78 ans 79 ans 80 ans 81 ans 82 ans 83 ans 84 ans 85 ans 86 ans 87 ans 88 ans 89 ans 90 ans 90 ans et + Taille du client Sélectionner la Taille du client 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 190+ Activité Sélectionner votre Actvité Travail debout Travail assis Inactive En arrêt Enceinte Etudiante Envie de mincir Sélectionner votre objectif minceur Immédiate En moins de 3 mois De 3 à 6 mois Plus de 6 mois Objectif taille Sélectionner votre Objectif Taille - 1 taille - 2 tailles - 3 tailles - 4 tailles Objectif poids Sélectionner votre Objectif Poids - 5 Kg - 10 Kg - 15 Kg - 20 Kg - 25 Kg - 30 Kg Objectif silouhette Sélectionner votre Objectif silouhette Haut du corps Bas du corps Les 2 Objectif peau Sélectionner votre Objectif Peau Fermeté Cellulite Volume Statistiques 2026 Nombre de produits achetés 0 Nombre de RDV effectués 18 Dernière visite 11/05/2026 Chiffre d'affaire encaissé 2026 850,00 DT Chiffre d'affaire total encaissé 2 780,00 DT Supprimer le client × Fermer Générer une commande Fermer × Fermer Suppression d'un client Etes-vous sur de vouloir supprimer ce client? Non JavaScript est désactivé sur votre navigateur, l'application risque ne pas fonctionner correctement Boite à outil Boite à outils Rubrique Marketing Demande pub facebook Crediter compte SMS Rubrique Site Internet Aides Site Internet Visiter mon site internet Rubrique Logiciels Anydesk : Permet de prendre la main à distance sur votre ordinateur Team viewer : Permet de prendre la main à distance sur votre ordinateur Thunderbird : Logiciel de Messagerie × Fermer Fermer Menu En cas de difficulté : support@rhonalpcom.fr ou 04 75 45 40 32. Horaires : du Lundi au jeudi de 9h à 12h et 14h00 à 17h30 - le vendredi de 8h30 à 12h. Boite à outils Remonter"
+}

@@ -1,0 +1,159 @@
+{
+  "ABDENNOUR": [
+    {
+      "id": 90004,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "ARCHIVE",
+      "first_name": "ABDENNOUR Archive cyrine",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ],
+  "LAMBOUBA": [
+    {
+      "id": 90007,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "ARCHIVE",
+      "first_name": "ARCHIVE LAMBOUBA Archive archive zohra",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ],
+  "BOUSLEHI": [
+    {
+      "id": 90005,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "ARCHIVE",
+      "first_name": "BOUSLEHI Archive fatma",
+      "phone": null,
+      "email": null,
+      "active": 1
+    },
+    {
+      "id": 322,
+      "source_ref": "CL:322",
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "BOUSLEHI",
+      "first_name": "Fatma",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ],
+  "DENGUIZLI": [
+    {
+      "id": 90003,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "",
+      "last_name": "ARCHIVE",
+      "first_name": "DENGUIZLI Archive mariem",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ],
+  "ELLOMI": [
+    {
+      "id": 90002,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "",
+      "last_name": "ARCHIVE",
+      "first_name": "ELLOMI Archive faiza",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ],
+  "KHADHRAOUI": [
+    {
+      "id": 90001,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "ARCHIVE",
+      "first_name": "KHADHRAOUI Archive sirine",
+      "phone": null,
+      "email": null,
+      "active": 1
+    },
+    {
+      "id": 663,
+      "source_ref": "CL:663",
+      "kind": "Client",
+      "civility": "Mr",
+      "last_name": "KHADHRAOUI",
+      "first_name": "Mohamed",
+      "phone": null,
+      "email": null,
+      "active": 1
+    },
+    {
+      "id": 662,
+      "source_ref": "CL:662",
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "KHADHRAOUI",
+      "first_name": "Sirine",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ],
+  "BARHOUMI": [
+    {
+      "id": 90006,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "Mr",
+      "last_name": "BARHOUMI",
+      "first_name": "BILEL Bilel",
+      "phone": null,
+      "email": null,
+      "active": 1
+    },
+    {
+      "id": 135,
+      "source_ref": "CL:135",
+      "kind": "Client",
+      "civility": "Mr",
+      "last_name": "BARHOUMI",
+      "first_name": "Bilel",
+      "phone": null,
+      "email": null,
+      "active": 1
+    },
+    {
+      "id": 134,
+      "source_ref": "CL:134",
+      "kind": "Client",
+      "civility": "Mme",
+      "last_name": "BARHOUMI",
+      "first_name": "Marwa",
+      "phone": null,
+      "email": null,
+      "active": 1
+    },
+    {
+      "id": 60001,
+      "source_ref": null,
+      "kind": "Client",
+      "civility": "Mr",
+      "last_name": "BARHOUMI",
+      "first_name": "Radhouene",
+      "phone": null,
+      "email": null,
+      "active": 1
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "invoicesSent": 869,
+  "batches": [
+    {
+      "batch": 1,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 52,
+          "payments": 48,
+          "sessions": 202,
+          "histories": 175,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 59,
+          "payments": 52,
+          "sessions": 301,
+          "histories": 134,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 3,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 55,
+          "payments": 52,
+          "sessions": 229,
+          "histories": 176,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 40,
+          "payments": 47,
+          "sessions": 239,
+          "histories": 153,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 5,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 46,
+          "payments": 57,
+          "sessions": 202,
+          "histories": 153,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 6,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 36,
+          "payments": 41,
+          "sessions": 130,
+          "histories": 139,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 7,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 34,
+          "payments": 54,
+          "sessions": 182,
+          "histories": 144,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 37,
+          "payments": 51,
+          "sessions": 170,
+          "histories": 156,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 9,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 36,
+          "payments": 54,
+          "sessions": 171,
+          "histories": 151,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 10,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 49,
+          "payments": 61,
+          "sessions": 285,
+          "histories": 224,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 11,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 46,
+          "payments": 51,
+          "sessions": 283,
+          "histories": 166,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 12,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 49,
+          "payments": 68,
+          "sessions": 406,
+          "histories": 254,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 13,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 54,
+          "payments": 66,
+          "sessions": 316,
+          "histories": 236,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 14,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 64,
+          "payments": 63,
+          "sessions": 416,
+          "histories": 228,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 15,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 67,
+          "payments": 77,
+          "sessions": 273,
+          "histories": 264,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 16,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 66,
+          "payments": 69,
+          "sessions": 348,
+          "histories": 247,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 17,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 48,
+          "payments": 55,
+          "sessions": 281,
+          "histories": 145,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 18,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 71,
+          "payments": 71,
+          "sessions": 348,
+          "histories": 234,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 19,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 58,
+          "payments": 65,
+          "sessions": 261,
+          "histories": 212,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 20,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 43,
+          "payments": 46,
+          "sessions": 158,
+          "histories": 160,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 21,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 36,
+          "payments": 44,
+          "sessions": 181,
+          "histories": 111,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 22,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 48,
+          "payments": 53,
+          "sessions": 218,
+          "histories": 151,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 23,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 35,
+          "payments": 58,
+          "sessions": 184,
+          "histories": 175,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 24,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 38,
+          "payments": 56,
+          "sessions": 196,
+          "histories": 150,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 25,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 47,
+          "payments": 50,
+          "sessions": 203,
+          "histories": 125,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 26,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 52,
+          "payments": 56,
+          "sessions": 346,
+          "histories": 153,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 27,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 44,
+          "payments": 74,
+          "sessions": 258,
+          "histories": 215,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 28,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 39,
+          "payments": 60,
+          "sessions": 256,
+          "histories": 178,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 29,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 46,
+          "payments": 70,
+          "sessions": 365,
+          "histories": 192,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 30,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 42,
+          "payments": 58,
+          "sessions": 245,
+          "histories": 167,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 31,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 37,
+          "payments": 79,
+          "sessions": 325,
+          "histories": 268,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 32,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 40,
+          "payments": 69,
+          "sessions": 300,
+          "histories": 222,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 33,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 31,
+          "payments": 43,
+          "sessions": 210,
+          "histories": 139,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 34,
+      "count": 25,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": false,
+        "counts": {
+          "invoices": 25,
+          "lines": 34,
+          "payments": 49,
+          "sessions": 167,
+          "histories": 152,
+          "vouchers": 0
+        }
+      }
+    },
+    {
+      "batch": 35,
+      "count": 19,
+      "status": 201,
+      "response": {
+        "ok": true,
+        "finalized": true,
+        "counts": {
+          "invoices": 19,
+          "lines": 25,
+          "payments": 40,
+          "sessions": 94,
+          "histories": 131,
+          "vouchers": 0
+        }
+      }
+    }
+  ],
+  "cashUnchanged": true,
+  "cashBefore": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  },
+  "cashAfter": {
+    "date": "2026-12-23",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "newClientRows": [
+    {
+      "id": 4210004,
+      "official_uid": 1168,
+      "source_ref": "OFFICIAL_CLIENT:1168",
+      "last_name": "ABED ELHAK",
+      "first_name": "Maryem",
+      "phone": null,
+      "mobile": null,
+      "created_at": "2026-12-25 20:55:14"
+    },
+    {
+      "id": 4210005,
+      "official_uid": 1169,
+      "source_ref": "OFFICIAL_CLIENT:1169",
+      "last_name": "BOU ZIDEN",
+      "first_name": "Aicha",
+      "phone": null,
+      "mobile": "94332002",
+      "created_at": "2026-12-25 20:55:14"
+    },
+    {
+      "id": 4210003,
+      "official_uid": 1167,
+      "source_ref": "OFFICIAL_CLIENT:1167",
+      "last_name": "KALIA",
+      "first_name": "Haithem",
+      "phone": "54372272",
+      "mobile": null,
+      "created_at": "2026-12-25 20:55:14"
+    }
+  ],
+  "duplicateTargetIdentities": {},
+  "appointments": {
+    "same": [
+      13919,
+      13932,
+      13975,
+      13908,
+      13963,
+      13964,
+      13939,
+      13965,
+      13967
+    ],
+    "different": [],
+    "missing": []
+  },
+  "invoices": {
+    "same": [
+      905,
+      909,
+      934,
+      935,
+      950,
+      951,
+      952
+    ],
+    "different": [],
+    "missing": []
+  },
+  "cashUnchanged": true,
+  "verifiedWithoutDuplicateReview": true
+}

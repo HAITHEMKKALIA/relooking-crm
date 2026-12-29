@@ -1,0 +1,499 @@
+{
+  "count": 11,
+  "same": [
+    949,
+    950
+  ],
+  "different": [
+    {
+      "officialUid": 905,
+      "number": "857",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 857 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "15/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 857 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "26/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 857 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "13/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].label",
+          "official": "Facture 857 - Règlement n° 4",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].paidAtLabel",
+          "official": "29/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].label",
+          "official": "Facture 857 - Règlement n° 5",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].paidAtLabel",
+          "official": "10/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "sessions[34].sessionNumber",
+          "official": 9,
+          "dev": 10
+        },
+        {
+          "path": "sessions[34].startsAt",
+          "official": "2026-12-23 16:15:00",
+          "dev": "2026-12-23 16:30:00"
+        },
+        {
+          "path": "sessions[34].startsAtLabel",
+          "official": "23/12/2026 - 16:15",
+          "dev": "23/12/2026 - 16:30"
+        },
+        {
+          "path": "sessions[34].room",
+          "official": "Presso",
+          "dev": "4 en 1"
+        },
+        {
+          "path": "sessions[35].startsAt",
+          "official": "2026-12-25 09:30:00",
+          "dev": "2026-12-30 16:30:00"
+        },
+        {
+          "path": "sessions[35].startsAtLabel",
+          "official": "25/12/2026 - 09:30",
+          "dev": "30/12/2026 - 16:30"
+        },
+        {
+          "path": "sessions[35].room",
+          "official": "4 en 1",
+          "dev": "Cryo + bilan"
+        }
+      ]
+    },
+    {
+      "officialUid": 907,
+      "number": "859",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 859 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "16/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 859 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "24/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 859 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "12/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].label",
+          "official": "Facture 859 - Règlement n° 4",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].paidAtLabel",
+          "official": "29/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].label",
+          "official": "Facture 859 - Règlement n° 5",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].paidAtLabel",
+          "official": "17/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].label",
+          "official": "Facture 859 - Règlement n° 6",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].paidAtLabel",
+          "official": "23/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[6].label",
+          "official": "Facture 859 - Règlement n° 7",
+          "dev": ""
+        },
+        {
+          "path": "payments[6].paidAtLabel",
+          "official": "10/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "sessions[30].startsAt",
+          "official": "2026-12-24 13:15:00",
+          "dev": "2026-12-24 13:00:00"
+        },
+        {
+          "path": "sessions[30].startsAtLabel",
+          "official": "24/12/2026 - 13:15",
+          "dev": "24/12/2026 - 13:00"
+        },
+        {
+          "path": "sessions[30].room",
+          "official": "4 en 1",
+          "dev": "Presso"
+        }
+      ]
+    },
+    {
+      "officialUid": 909,
+      "number": "861",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 861 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "19/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 861 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "21/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 861 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "19/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].label",
+          "official": "Facture 861 - Règlement n° 4",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].paidAtLabel",
+          "official": "14/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].label",
+          "official": "Facture 861 - Règlement n° 5",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].paidAtLabel",
+          "official": "04/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].label",
+          "official": "Facture 861 - Règlement n° 6",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].paidAtLabel",
+          "official": "14/12/2026",
+          "dev": ""
+        }
+      ]
+    },
+    {
+      "officialUid": 912,
+      "number": "864",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 864 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "29/09/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 864 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "08/10/2026",
+          "dev": ""
+        },
+        {
+          "path": "sessions.length",
+          "official": 8,
+          "dev": 9
+        }
+      ]
+    },
+    {
+      "officialUid": 929,
+      "number": "881",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 881 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "06/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 881 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "17/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 881 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "28/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].label",
+          "official": "Facture 881 - Règlement n° 4",
+          "dev": ""
+        },
+        {
+          "path": "payments[3].paidAtLabel",
+          "official": "05/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].label",
+          "official": "Facture 881 - Règlement n° 5",
+          "dev": ""
+        },
+        {
+          "path": "payments[4].paidAtLabel",
+          "official": "15/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].label",
+          "official": "Facture 881 - Règlement n° 6",
+          "dev": ""
+        },
+        {
+          "path": "payments[5].paidAtLabel",
+          "official": "22/12/2026",
+          "dev": ""
+        }
+      ]
+    },
+    {
+      "officialUid": 930,
+      "number": "882",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 882 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "12/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 882 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "18/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 882 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "16/12/2026",
+          "dev": ""
+        }
+      ]
+    },
+    {
+      "officialUid": 935,
+      "number": "887",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 887 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "23/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 887 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "25/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 887 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "08/12/2026",
+          "dev": ""
+        }
+      ]
+    },
+    {
+      "officialUid": 937,
+      "number": "889",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 889 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "23/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 889 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "25/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 889 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "14/12/2026",
+          "dev": ""
+        }
+      ]
+    },
+    {
+      "officialUid": 938,
+      "number": "890",
+      "differences": [
+        {
+          "path": "payments[0].label",
+          "official": "Facture 890 - Règlement n° 1",
+          "dev": ""
+        },
+        {
+          "path": "payments[0].paidAtLabel",
+          "official": "27/11/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].label",
+          "official": "Facture 890 - Règlement n° 2",
+          "dev": ""
+        },
+        {
+          "path": "payments[1].paidAtLabel",
+          "official": "01/12/2026",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].label",
+          "official": "Facture 890 - Règlement n° 3",
+          "dev": ""
+        },
+        {
+          "path": "payments[2].paidAtLabel",
+          "official": "09/12/2026",
+          "dev": ""
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

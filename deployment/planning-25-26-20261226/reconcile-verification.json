@@ -1,0 +1,54 @@
+{
+  "status": "CONFORME_BACKEND",
+  "anonymousStatus": 401,
+  "preflightStatus": 204,
+  "reconcileResponse": {
+    "ok": true,
+    "date": "2026-12-26",
+    "received": 3,
+    "created": 0,
+    "updated": 3,
+    "invoiceLinks": 3,
+    "removed": 1,
+    "removedOfficialEventIds": [
+      13926
+    ]
+  },
+  "removedOfficialEventIds": [
+    13926
+  ],
+  "counts": {
+    "2026-12-25": 9,
+    "2026-12-26": 3,
+    "2026-12-30": 1
+  },
+  "officialEventIds": {
+    "2026-12-25": [
+      13908,
+      13919,
+      13932,
+      13939,
+      13963,
+      13964,
+      13965,
+      13967,
+      13975
+    ],
+    "2026-12-26": [
+      13922,
+      13923,
+      13934
+    ],
+    "2026-12-30": [
+      13925
+    ]
+  },
+  "cashUnchanged": true,
+  "cashSummary": {
+    "date": "2026-12-26",
+    "caisse": 4210.963,
+    "banque": 3399.615,
+    "total": 7610.578,
+    "advancesOpen": 85160.786
+  }
+}

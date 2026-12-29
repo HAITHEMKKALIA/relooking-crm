@@ -1,0 +1,220 @@
+{
+  "count": 3,
+  "rows": [
+    {
+      "officialUid": 952,
+      "cells": [
+        "",
+        "Créer le : 25/12/2026",
+        "904",
+        "JENDOUBI Raoua",
+        "Mr HAMMOUDI Sofiene",
+        "Prestations Pack radiofrequence visage (x1)",
+        "Espèce",
+        "600,00 DT",
+        "Ouverture Modifier",
+        ""
+      ],
+      "links": [
+        {
+          "text": "904",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/952",
+          "title": "Non soldée"
+        },
+        {
+          "text": "Mr HAMMOUDI Sofiene",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1159",
+          "title": null
+        },
+        {
+          "text": "Pack radiofrequence visage",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/580",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/952",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/952",
+          "title": "Solder, ajouter un paiement"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/refund/create/id/952",
+          "title": "Faire un avoir / annuler la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/duplicate/id/952",
+          "title": "Dupliquer la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/952",
+          "title": "Facture pdf"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/send/id/952",
+          "title": "Envoyer par mail"
+        }
+      ],
+      "rowClass": [
+        "menu-col"
+      ]
+    },
+    {
+      "officialUid": 951,
+      "cells": [
+        "",
+        "Créer le : 25/12/2026",
+        "903",
+        "FAT Fat",
+        "ABED ELHAK Maryem",
+        "Prestations Bilan + soin offre gratuite privilège (x1) Cure minceur 3 taille 15 kg (x1) 10 séances offertes (x1)",
+        "Espèce",
+        "1 500,01 DT",
+        "Ouverture facture Modifier",
+        ""
+      ],
+      "links": [
+        {
+          "text": "903",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951",
+          "title": "Non soldée"
+        },
+        {
+          "text": "ABED ELHAK Maryem",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1168",
+          "title": null
+        },
+        {
+          "text": "Bilan + soin offre gratuite privilège",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/296",
+          "title": null
+        },
+        {
+          "text": "Cure minceur 3 taille 15 kg",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/280",
+          "title": null
+        },
+        {
+          "text": "10 séances offertes",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/395",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/951",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/951",
+          "title": "Solder, ajouter un paiement"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/refund/create/id/951",
+          "title": "Faire un avoir / annuler la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/duplicate/id/951",
+          "title": "Dupliquer la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/951",
+          "title": "Facture pdf"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/send/id/951",
+          "title": "Envoyer par mail"
+        }
+      ],
+      "rowClass": [
+        "menu-col"
+      ]
+    },
+    {
+      "officialUid": 950,
+      "cells": [
+        "",
+        "Créer le : 22/12/2026 Modifier le : 25/12/2026",
+        "902",
+        "FAT Fat",
+        "Mr BARHOUMI Radhouene",
+        "Prestations Bilan + soin offre gratuite privilège (x1) Cure minceur 3 taille 15 kg (x1) 10 séances offertes (x1)",
+        "Espèce",
+        "1 500,00 DT",
+        "pas d'avance Modifier",
+        ""
+      ],
+      "links": [
+        {
+          "text": "902",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/950",
+          "title": "Non soldée"
+        },
+        {
+          "text": "Mr BARHOUMI Radhouene",
+          "href": "https://belvedere.crm.easy-beaute.com/account/user/edit/id/1165",
+          "title": null
+        },
+        {
+          "text": "Bilan + soin offre gratuite privilège",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/296",
+          "title": null
+        },
+        {
+          "text": "Cure minceur 3 taille 15 kg",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/280",
+          "title": null
+        },
+        {
+          "text": "10 séances offertes",
+          "href": "https://belvedere.crm.easy-beaute.com/activity/index/edit/id/395",
+          "title": null
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/index/see/id/950",
+          "title": "Voir la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/correct/id/950",
+          "title": "Solder, ajouter un paiement"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/refund/create/id/950",
+          "title": "Faire un avoir / annuler la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/duplicate/id/950",
+          "title": "Dupliquer la facture"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/pdf/process/950",
+          "title": "Facture pdf"
+        },
+        {
+          "text": "",
+          "href": "https://belvedere.crm.easy-beaute.com/billing/builder/send/id/950",
+          "title": "Envoyer par mail"
+        }
+      ],
+      "rowClass": [
+        "menu-col"
+      ]
+    }
+  ]
+}

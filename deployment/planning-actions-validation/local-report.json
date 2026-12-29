@@ -1,0 +1,155 @@
+{
+  "appUrl": "http://127.0.0.1:7111/app.html#pj",
+  "marker": "TEST-CLIENT-SYNC-20261224105138273",
+  "invoiceRef": "99109498274",
+  "checks": [
+    {
+      "name": "€ rouge initialement : aucune facture liée",
+      "passed": true,
+      "detail": "red"
+    },
+    {
+      "name": "Les boutons €, Modifier, Ajouter et Supprimer sont visibles",
+      "passed": true,
+      "detail": [
+        {
+          "action": "pay",
+          "exists": true,
+          "title": "Paiement — Consulter / gérer le paiement"
+        },
+        {
+          "action": "ed",
+          "exists": true,
+          "title": "Modifier — Modifier le rendez-vous"
+        },
+        {
+          "action": "add",
+          "exists": true,
+          "title": "Ajouter — Ajouter un élément"
+        },
+        {
+          "action": "del",
+          "exists": true,
+          "title": "Supprimer le rendez-vous"
+        }
+      ]
+    },
+    {
+      "name": "✎ ouvre le vrai formulaire de modification",
+      "passed": true
+    },
+    {
+      "name": "Facture déjà établie = Oui donne immédiatement € orange, sans paiement",
+      "passed": true
+    },
+    {
+      "name": "Le serveur conserve Oui et le numéro de facture",
+      "passed": true,
+      "detail": {
+        "client": "TEST-CLIENT-SYNC-20261224105138273 Synthétique",
+        "type": "Rendez-vous",
+        "pt": "Minceur",
+        "presta": "Bilan sans soins",
+        "fac": "Oui",
+        "facn": "99109498274",
+        "ent": false,
+        "mail": "Non"
+      }
+    },
+    {
+      "name": "€ ouvre la facture et la gestion des paiements",
+      "passed": true
+    },
+    {
+      "name": "Le paiement total fait passer € au vert",
+      "passed": true,
+      "detail": "green"
+    },
+    {
+      "name": "La sélection Non efface immédiatement le numéro résiduel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Facture déjà établie = Non ramène € au rouge",
+      "passed": true
+    },
+    {
+      "name": "Non est enregistré sans numéro de facture résiduel",
+      "passed": true,
+      "detail": {
+        "client": "TEST-CLIENT-SYNC-20261224105138273 Synthétique",
+        "type": "Rendez-vous",
+        "pt": "Minceur",
+        "presta": "Bilan sans soins",
+        "fac": "Non",
+        "facn": "",
+        "ent": false,
+        "mail": "Non"
+      }
+    },
+    {
+      "name": "€ sans facture affiche une explication au lieu d’une action morte",
+      "passed": true
+    },
+    {
+      "name": "＋ préremplit le client sans facture ni identifiant de l’original",
+      "passed": true
+    },
+    {
+      "name": "＋ crée un nouvel enregistrement sans écraser l’original",
+      "passed": true,
+      "detail": [
+        {
+          "id": 167610,
+          "sourceRef": "LOCAL:TEST-CLIENT-SYNC-20261224105138273-RDV-ORIGINAL",
+          "meta": {
+            "client": "TEST-CLIENT-SYNC-20261224105138273 Synthétique",
+            "type": "Rendez-vous",
+            "pt": "Minceur",
+            "presta": "Bilan sans soins",
+            "fac": "Non",
+            "facn": "",
+            "ent": false,
+            "mail": "Non"
+          }
+        },
+        {
+          "id": 167611,
+          "sourceRef": "LOCAL:my1fzzowk92",
+          "meta": {
+            "client": "TEST-CLIENT-SYNC-20261224105138273 Synthétique",
+            "type": "Rendez-vous",
+            "pt": "Minceur",
+            "presta": "Bilan sans soins",
+            "fac": "Non",
+            "facn": "",
+            "ent": false,
+            "mail": "Non"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Le rendez-vous ajouté peut être supprimé",
+      "passed": true
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "httpErrors": [],
+  "cleaned": true,
+  "ok": true,
+  "auditNote": "Mouvement de règlement annulé conservé pour audit ; suppression du client actif appliquée séparément.",
+  "cleanupDetails": {
+    "remainingAppointments": [],
+    "remainingInvoices": [],
+    "remainingActiveClients": [],
+    "cashReturnedToBaseline": true
+  },
+  "finalChecks": {
+    "noExceptions": true,
+    "noConsoleErrors": true,
+    "noHttpErrors": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "deleted": [
+    {
+      "id": 90001,
+      "last_name": "ARCHIVE",
+      "first_name": "KHADHRAOUI Archive sirine"
+    },
+    {
+      "id": 90002,
+      "last_name": "ARCHIVE",
+      "first_name": "ELLOMI Archive faiza"
+    },
+    {
+      "id": 90003,
+      "last_name": "ARCHIVE",
+      "first_name": "DENGUIZLI Archive mariem"
+    },
+    {
+      "id": 90004,
+      "last_name": "ARCHIVE",
+      "first_name": "ABDENNOUR Archive cyrine"
+    },
+    {
+      "id": 90005,
+      "last_name": "ARCHIVE",
+      "first_name": "BOUSLEHI Archive fatma"
+    },
+    {
+      "id": 90006,
+      "last_name": "BARHOUMI",
+      "first_name": "BILEL Bilel"
+    },
+    {
+      "id": 90007,
+      "last_name": "ARCHIVE",
+      "first_name": "ARCHIVE LAMBOUBA Archive archive zohra"
+    }
+  ],
+  "preserved": [
+    {
+      "id": 322,
+      "last_name": "BOUSLEHI",
+      "first_name": "Fatma",
+      "active": 1
+    },
+    {
+      "id": 662,
+      "last_name": "KHADHRAOUI",
+      "first_name": "Sirine",
+      "active": 1
+    },
+    {
+      "id": 135,
+      "last_name": "BARHOUMI",
+      "first_name": "Bilel",
+      "active": 1
+    }
+  ],
+  "verification": [
+    {
+      "id": 90001,
+      "status": 404
+    },
+    {
+      "id": 90002,
+      "status": 404
+    },
+    {
+      "id": 90003,
+      "status": 404
+    },
+    {
+      "id": 90004,
+      "status": 404
+    },
+    {
+      "id": 90005,
+      "status": 404
+    },
+    {
+      "id": 90006,
+      "status": 404
+    },
+    {
+      "id": 90007,
+      "status": 404
+    }
+  ]
+}
